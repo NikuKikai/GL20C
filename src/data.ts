@@ -1,0 +1,52 @@
+import { parse } from 'smol-toml'
+import raw from '../data/catalog.toml?raw'
+import type { Catalog, Work } from './types'
+
+export const sourceCatalog = parse(raw) as unknown as Catalog
+export const catalog: Catalog = { ...sourceCatalog, works: sourceCatalog.works.filter((work) => !work.start || Number(work.start.slice(0, 4)) <= 2000) }
+const knownYears = catalog.works.map((w) => w.start.slice(0, 4)).filter(Boolean).sort()
+export const catalogRange = { start: knownYears[0] || '—', end: knownYears.at(-1) || '—' }
+
+export function validateCatalog(data: Catalog) {
+  const ids = new Set<string>()
+  const magazines = new Set(data.magazines.map((m) => m.id))
+  const groups = new Set(data.groups.map((g) => g.id))
+  for (const magazine of data.magazines) {
+    if (!groups.has(magazine.group)) throw new Error(`Unknown group: ${magazine.group}`)
+  }
+  for (const work of data.works) {
+    if (ids.has(work.id)) throw new Error(`Duplicate work ID: ${work.id}`)
+    ids.add(work.id)
+    if (!magazines.has(work.magazine)) throw new Error(`Unknown magazine: ${work.magazine}`)
+    for (const date of [work.start, work.end, ...work.chapters.map((c) => c.date)]) {
+      if (date && !/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/.test(date)) throw new Error(`Invalid date in ${work.id}: ${date}`)
+    }
+  }
+}
+validateCatalog(sourceCatalog)
+
+export const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
+export const formatDate = (date: string) => date ? date.replace('-', '.') : '年代不明'
+export const flag = (value: string) => value.trim().replace('？', '?').toUpperCase()
+
+export const relationshipGroups = [
+  { id: 'main', label: '恋爱 · 主角', color: '#b54472' },
+  { id: 'support', label: '恋爱 · 非主角', color: '#b57724' },
+  { id: 'romance', label: '恋爱 · 主役待确认', color: '#8b60a8' },
+  { id: 'ambiguous', label: '恋爱 △', color: '#277b6e' },
+  { id: 'no', label: '恋爱 ×', color: '#427ba3' },
+  { id: 'unknown', label: '待确认', color: '#687db0' },
+]
+
+export function relationship(work: Pick<Work, 'romance' | 'protagonist'>) {
+  const romance = flag(work.romance)
+  const main = flag(work.protagonist)
+  if (romance === 'O') return main === 'O' ? 'main' : main === 'X' ? 'support' : 'romance'
+  if (romance === '△') return 'ambiguous'
+  if (romance === 'X') return 'no'
+  return 'unknown'
+}
+
+export function chapterDates(work: Work) {
+  return [...new Set([work.start, ...work.chapters.map((c) => c.date)].filter(Boolean))]
+}

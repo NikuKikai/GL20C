@@ -1,0 +1,71 @@
+[
+  {
+    "title": "ガラスの城",
+    "file": "covers/work-003.png",
+    "page": "https://mangal-db.com/manga/garasu-no-shiro",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1812/9784834271812.jpg?_ex=300x300",
+    "width": 139,
+    "height": 200,
+    "bytes": 25244,
+    "original_bytes": 12868
+  },
+  {
+    "title": "摩耶の葬列",
+    "file": "covers/work-008.png",
+    "page": "https://mangal-db.com/manga/maya-no-souretsu",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0861/08618393.jpg?_ex=200x200",
+    "width": 120,
+    "height": 180,
+    "bytes": 18770,
+    "original_bytes": 12100
+  },
+  {
+    "title": "ベルサイユのばら",
+    "file": "covers/work-009.png",
+    "page": "https://mangal-db.com/manga/onii-sama-e",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1062/9784088501062_1_2.jpg?_ex=300x300",
+    "width": 189,
+    "height": 300,
+    "bytes": 41882
+  },
+  {
+    "title": "花のようなリリベット",
+    "file": "covers/work-013.png",
+    "page": "https://mangal-db.com/manga/hana-no-youna-lilibeth",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5167/2000012265167.jpg?_ex=300x300",
+    "width": 207,
+    "height": 300,
+    "bytes": 43960,
+    "original_bytes": 25838
+  },
+  {
+    "title": "おにいさまへ…",
+    "file": "covers/work-015.png",
+    "page": "https://mangal-db.com/manga/onii-sama-e",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2120/2000002272120.jpg?_ex=300x300",
+    "width": 213,
+    "height": 300,
+    "bytes": 50632,
+    "original_bytes": 31854
+  },
+  {
+    "title": "櫻の園",
+    "file": "covers/work-039.png",
+    "page": "https://mangal-db.com/manga/sakura-no-sono",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8602/2000000108602.jpg?_ex=300x300",
+    "width": 189,
+    "height": 300,
+    "bytes": 29155,
+    "original_bytes": 14329
+  },
+  {
+    "title": "ピエタ",
+    "file": "covers/work-101.png",
+    "page": "https://mangal-db.com/manga/piet",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4875/9784088644875.jpg?_ex=200x200",
+    "width": 140,
+    "height": 200,
+    "bytes": 17811,
+    "original_bytes": 4727
+  }
+]
