@@ -1,4 +1,13 @@
-export interface Chapter { date: string; title: string }
+export interface Chapter { date: string; title: string; release_date?: string; sources?: string[] }
+export type InformationField = 'title' | 'author' | 'start' | 'release_date' | 'magazine_label' | 'issue_start' | 'end' | 'volumes' | 'chapter_count' | 'collection' | 'summary' | 'publication_details' | 'notes' | 'debut_notes' | 'romance' | 'protagonist' | 'adult' | 'cover'
+export interface Debut {
+  status: 'release_confirmed' | 'issue_confirmed' | 'partial' | 'conflict' | 'not_applicable'
+  issue_date: string
+  release_date: string
+  checked_at: string
+  notes: string
+  sources: string[]
+}
 export interface Work {
   id: string
   title: string
@@ -23,6 +32,10 @@ export interface Work {
   cover: string
   cover_source: string
   cover_image_url: string
+  cover_edition?: string
+  debut?: Debut
+  original?: Record<string, string>
+  sources?: Partial<Record<InformationField, string[]>>
   links: string[]
   chapters: Chapter[]
 }

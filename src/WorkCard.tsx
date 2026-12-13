@@ -56,7 +56,6 @@ export default function WorkCard({ position, active, faded, expanded, closing, r
     <div className="card-flipper" style={{ transform: expanded ? undefined : 'rotateY(0rad)' }}>
       <div className="card-front" aria-hidden={expanded ? true : undefined}><div className="card-surface">
         <img src={assetUrl(work.cover)} alt="" draggable={false} onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} />
-        <span className="card-date">{date(work.start)}</span>
         {!work.cover_source && <span className="placeholder-mark" aria-hidden="true">✳</span>}
         <div className="card-caption" lang="ja"><h2>{work.title}</h2><p>{work.author}</p></div>
         <span className="card-open" aria-hidden="true"><ArrowUpRight size={17} /></span>

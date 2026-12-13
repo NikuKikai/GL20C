@@ -3,7 +3,10 @@ import raw from '../data/catalog.toml?raw'
 import type { Catalog, Work } from './types'
 
 export const sourceCatalog = parse(raw) as unknown as Catalog
-export const catalog: Catalog = { ...sourceCatalog, works: sourceCatalog.works.filter((work) => !work.start || Number(work.start.slice(0, 4)) <= 2000) }
+export function timelineCatalog(data: Catalog): Catalog {
+  return { ...data, works: data.works.map((work) => ({ ...work, start: work.debut?.release_date.slice(0, 7) || work.start, date_basis: work.debut?.release_date ? 'release' : work.date_basis })).filter((work) => !work.start || Number(work.start.slice(0, 4)) <= 2000) }
+}
+export const catalog = timelineCatalog(sourceCatalog)
 const knownYears = catalog.works.map((w) => w.start.slice(0, 4)).filter(Boolean).sort()
 export const catalogRange = { start: knownYears[0] || '—', end: knownYears.at(-1) || '—' }
 
@@ -21,6 +24,11 @@ export function validateCatalog(data: Catalog) {
     for (const date of [work.start, work.end, ...work.chapters.map((c) => c.date)]) {
       if (date && !/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/.test(date)) throw new Error(`Invalid date in ${work.id}: ${date}`)
     }
+    for (const date of [work.debut?.release_date, work.debut?.issue_date, ...work.chapters.map((c) => c.release_date)]) {
+      if (date && !/^\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?)?$/.test(date)) throw new Error(`Invalid publication date in ${work.id}: ${date}`)
+      if (date?.length === 10 && new Date(`${date}T00:00:00Z`).toISOString().slice(0, 10) !== date) throw new Error(`Invalid calendar date in ${work.id}: ${date}`)
+    }
+    if (work.debut?.status === 'release_confirmed' && (!work.debut.release_date || !work.debut.sources.length)) throw new Error(`Release evidence missing in ${work.id}`)
   }
 }
 validateCatalog(sourceCatalog)
@@ -48,5 +56,7 @@ export function relationship(work: Pick<Work, 'romance' | 'protagonist'>) {
 }
 
 export function chapterDates(work: Work) {
-  return [...new Set([work.start, ...work.chapters.map((c) => c.date)].filter(Boolean))]
+  // Once using release time, never mix unverified cover dates into the same highlights.
+  const dates = work.chapters.map((chapter) => chapter.release_date?.slice(0, 7) || (work.date_basis === 'release' ? '' : chapter.date))
+  return [...new Set([work.start, ...dates].filter(Boolean))]
 }

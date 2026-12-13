@@ -1,0 +1,569 @@
+# Search outcomes are not claims that a debut date was verified.
+
+[[attempts]]
+id = "work-012"
+title = "青い鳥飛ばそ!"
+checked_at = "2026-12-13"
+search_terms = [ "青い鳥飛ばそ!", "福原ヒロ子" ]
+outcome = "partial_evidence_only"
+notes = "作品と作者は書誌・作家紹介で確認。原表の1973年28号開始は独立した初出目次が見つからず暫定保持。"
+
+[[attempts]]
+id = "work-016"
+title = "裸足のメイ"
+checked_at = "2026-12-13"
+search_terms = [ "裸足のメイ", "福原ヒロ子" ]
+outcome = "partial_evidence_only"
+notes = "週刊セブンティーン掲載を確認。現在の電子配信レーベル「ホラーM」は初出誌とは扱わない。1974年31号開始と発売日は未確認。"
+
+[[attempts]]
+id = "work-017"
+title = "天使の園"
+checked_at = "2026-12-13"
+search_terms = [ "天使の園", "庄司陽子", "愛のあらし" ]
+outcome = "partial_evidence_only"
+notes = "電子書店の版元紹介で「愛のあらし」に対象短編「天使の園」が収録されることを確認。同じ本の表題作の初出と対象短編の初出は別で、原表の1975年6月25日号増刊は未確認。"
+
+[[attempts]]
+id = "work-021"
+title = "真紅に燃ゆ"
+checked_at = "2026-12-13"
+search_terms = [ "真紅に燃ゆ", "福原ヒロ子" ]
+outcome = "partial_evidence_only"
+notes = "1979年7月24日号の現物出品に掲載を確認。ただし途中の掲載号であり、原表の開始19号の根拠にはしない。実売日は未確認。"
+
+[[attempts]]
+id = "work-028"
+title = "彼女たち"
+checked_at = "2026-12-13"
+search_terms = [ "彼女たち", "樫みちよ" ]
+outcome = "conflicting_evidence"
+notes = "原表は1981年14号開始、まんがseekは15〜35号と記録。独立した現物目次が未確認のため原表14号を保持し、15号を候補として記録。"
+
+[[attempts]]
+id = "work-029"
+title = "アプローズ―喝采"
+checked_at = "2026-12-13"
+search_terms = [ "アプローズ―喝采", "有吉京子" ]
+outcome = "issue_evidence_found"
+notes = "第1部は週刊マーガレット1981年33号開始。講談社収録作品の初出欄にも同じ番号があるが「秘話」名義のため、作品単体の目録とも照合。後続誌を開始誌と混同しない。実売日未確認。"
+
+[[attempts]]
+id = "work-032"
+title = "イブたちの部屋"
+checked_at = "2026-12-13"
+search_terms = [ "イブたちの部屋", "長浜幸子" ]
+outcome = "issue_evidence_found"
+notes = "当年の雑誌別リスト原頁（印刷頁170、PDF49頁）を目視確認。9月号「前」、11月号「後」。原表の主婦の友社は出版社名なので初出誌を月刊ギャルコミに修正。1984年は単行本年で、原表終了年は別エピソードの有無を未確認のため保持。実売日未確認。"
+
+[[attempts]]
+id = "work-033"
+title = "北側校舎の桃色階段"
+checked_at = "2026-12-13"
+search_terms = [ "北側校舎の桃色階段", "坂井久仁江", "できそこないの赤毛のアン" ]
+outcome = "partial_evidence_only"
+notes = "「できそこないの赤毛のアン」の著者と書誌は確認。対象短編の題名表記、1983年の初出誌・期次は未確認。類似題名から推測して修正しない。"
+
+[[attempts]]
+id = "work-036"
+title = "だまし絵の街"
+checked_at = "2026-12-13"
+search_terms = [ "だまし絵の街", "佐伯かよの", "熱帯椿(カトレア)" ]
+outcome = "partial_evidence_only"
+notes = "対象短編の書評はあるが初出期次の独立確認は未了。原表のエレガンスイブ1984年9月号を暫定保持。"
+
+[[attempts]]
+id = "work-037"
+title = "ひとりぼっちのパンドラ"
+checked_at = "2026-12-13"
+search_terms = [ "ひとりぼっちのパンドラ", "島津郷子" ]
+outcome = "issue_evidence_found"
+notes = "1982年度の雑誌別リスト原頁（印刷頁107、PDF20頁）に週刊セブンティーン47号開始と明記。1984年は単行本年。週刊の47号を月に換算しない。実売日未確認。"
+
+[[attempts]]
+id = "work-038"
+title = "イブたちのバレンタイン"
+checked_at = "2026-12-13"
+search_terms = [ "イブたちのバレンタイン", "長浜幸子" ]
+outcome = "issue_evidence_found"
+notes = "1985年度作家別リスト原頁（印刷頁131、PDF12頁）を目視確認。3月号に本編、5月号に続編。原表の主婦の友社は出版社名で、初出誌はギャルコミ。実売日未確認。"
+
+[[attempts]]
+id = "work-040"
+title = "純愛はジゴロの愉しみ"
+checked_at = "2026-12-13"
+search_terms = [ "純愛はジゴロの愉しみ", "名香智子", "純愛はジゴロの愉しみ" ]
+outcome = "issue_evidence_found"
+notes = "1985年度作家別リスト原頁（印刷頁131、PDF12頁）にプチフラワー8月号と明記。原表の1985年8月を確認。単行本1986年とは区別し、実売日は未確認。"
+
+[[attempts]]
+id = "work-041"
+title = "明の明星学院の初夏"
+checked_at = "2026-12-13"
+search_terms = [ "明の明星学院の初夏", "坂井久仁江", "バッドコネクション" ]
+outcome = "partial_evidence_only"
+notes = "収録集「バッドコネクション」の著者は確認。対象短編の正確な題名と初出期次は独立資料を得られず、原表を保持。"
+
+[[attempts]]
+id = "work-044"
+title = "アポローンは嫉妬する"
+checked_at = "2026-12-13"
+search_terms = [ "アポローンは嫉妬する", "名香智子", "アポローンは嫉妬する" ]
+outcome = "partial_evidence_only"
+notes = "小学館公式で作品と著者、続編関係を確認。電子書籍日付を初出には使わず、原表のプチフラワー1986年11月号を暫定保持。"
+
+[[attempts]]
+id = "work-046"
+title = "天使たちの午後II"
+checked_at = "2026-12-13"
+search_terms = [ "天使たちの午後II", "SABE" ]
+outcome = "partial_evidence_only"
+notes = "SABEのゲーム原作漫画で、1988年12月刊の同名本が存在。ゲーム自体の発売年と混同しない。雑誌初出の有無・期次と実売日は未確認。"
+
+[[attempts]]
+id = "work-047"
+title = "唇"
+checked_at = "2026-12-13"
+search_terms = [ "唇", "花村えい子" ]
+outcome = "partial_evidence_only"
+notes = "京都精華大学の原画資料目録が「唇」1988年・ミステリーJourと記録。年と掲載誌は確認、開始号と実売日は未確認。"
+
+[[attempts]]
+id = "work-048"
+title = "Moonlight Flowers 月下美人"
+checked_at = "2026-12-13"
+search_terms = [ "Moonlight Flowers 月下美人", "津雲むつみ" ]
+outcome = "issue_evidence_found"
+notes = "Office YOU1989年11月号〜1990年1月号を作品目録で確認。原表の期間を維持。毎話の実売日は未確認。"
+
+[[attempts]]
+id = "work-049"
+title = "好 SUKI"
+checked_at = "2026-12-13"
+search_terms = [ "好 SUKI", "奥浩哉" ]
+outcome = "partial_evidence_only"
+notes = "集英社公式目次で「好」全7編の収録を確認。「HEN」との関連も公式に明記。1989年の雑誌初出期次・実売日は未確認で、1999年の短編集発売日とは区別。"
+
+[[attempts]]
+id = "work-050"
+title = "夢の降る夜"
+checked_at = "2026-12-13"
+search_terms = [ "夢の降る夜", "福原ヒロ子", "花がたり" ]
+outcome = "partial_evidence_only"
+notes = "「花がたり」の単行本・電子書誌は存在するが、対象短編の1991年の初出期次は独立確認できていない。"
+
+[[attempts]]
+id = "work-051"
+title = "10回目の十戒"
+checked_at = "2026-12-13"
+search_terms = [ "10回目の十戒", "秋里和国" ]
+outcome = "partial_evidence_only"
+notes = "作品目録と収録本書誌で「おだまり！」収録を確認。1993年は同本の刊行年で、原表の初出1991年の裏付けには使わない。開始号・実売日は未確認。"
+
+[[attempts]]
+id = "work-052"
+title = "危険な二人"
+checked_at = "2026-12-13"
+search_terms = [ "危険な二人", "岡崎京子" ]
+outcome = "issue_evidence_found"
+notes = "作家書誌はヤングロゼ1991年5月号〜1992年5月号初出と記録。1992年は単行本年。現物と実売日は今後再確認。"
+
+[[attempts]]
+id = "work-054"
+title = "オータムラブ"
+checked_at = "2026-12-13"
+search_terms = [ "オータムラブ", "矢野礼子" ]
+outcome = "partial_evidence_only"
+notes = "単行本初出表示の転記はアップル花組No.1、年は1992?と疑問符付き。巻号・収録集を記録し、原表の1992年は暫定保持。実売日未確認。"
+
+[[attempts]]
+id = "work-055"
+title = "イヴたちの午後"
+checked_at = "2026-12-13"
+search_terms = [ "イヴたちの午後", "みさと美之", "綺麗" ]
+outcome = "partial_evidence_only"
+notes = "書評で「綺麗」収録のGIRLS（前編）とイヴたちの午後（後編）の関係を確認。対象短編の雑誌初出年・号は未確認で原表1992年を保持。"
+
+[[attempts]]
+id = "work-056"
+title = "GIRLS"
+checked_at = "2026-12-13"
+search_terms = [ "GIRLS", "みさと美之", "綺麗" ]
+outcome = "partial_evidence_only"
+notes = "書評で「綺麗」収録のGIRLS（前編）とイヴたちの午後（後編）の関係を確認。対象短編の雑誌初出年・号は未確認で原表1992年を保持。"
+
+[[attempts]]
+id = "work-057"
+title = "へ長のメロディ"
+checked_at = "2026-12-13"
+search_terms = [ "へ長のメロディ", "矢野礼子" ]
+outcome = "issue_evidence_found"
+notes = "単行本初出表示の転記がアップル花組1993年No.4と記録。No.4を4月とは扱わない。実売日未確認。"
+
+[[attempts]]
+id = "work-058"
+title = "ありみっくす"
+checked_at = "2026-12-13"
+search_terms = [ "ありみっくす", "西村有未" ]
+outcome = "partial_evidence_only"
+notes = "1993年3月刊の富士美コミックス単行本を確認。ただし雑誌初出号・発売日は未確認なので書籍日付で原表を上書きしない。"
+
+[[attempts]]
+id = "work-059"
+title = "だから僕はため息をつく"
+checked_at = "2026-12-13"
+search_terms = [ "だから僕はため息をつく", "一条ゆかり", "うそつきな唇" ]
+outcome = "issue_evidence_found"
+notes = "1993年度の作家別リストに一条ゆかり「だからぼくはため息をつく」、コーラス2号、55頁と記録。番号を2月とは解釈しない。実売日未確認。"
+
+[[attempts]]
+id = "work-060"
+title = "花井ちゃんのレッスン"
+checked_at = "2026-12-13"
+search_terms = [ "花井ちゃんのレッスン", "矢野礼子" ]
+outcome = "issue_evidence_found"
+notes = "初出転記はアップル花組No.8、10〜13、15〜17、1993〜95年の8回。No.8を8月とは扱わない。1996年は単行本年。実売日未確認。"
+
+[[attempts]]
+id = "work-061"
+title = "あなたとスキャンダル"
+checked_at = "2026-12-13"
+search_terms = [ "あなたとスキャンダル", "椎名あゆみ" ]
+outcome = "issue_evidence_found"
+notes = "MADB目次由来の一覧で1993年5月号巻頭の第1回を確認。5月1日という号標を実際の発売日として使わない。終載期次は4月号・6月号説があるため未変更。"
+
+[[attempts]]
+id = "work-062"
+title = "プリティ・タフ"
+checked_at = "2026-12-13"
+search_terms = [ "プリティ・タフ", "佐野タカシ" ]
+outcome = "partial_evidence_only"
+notes = "国立美術館メディア芸術データベースの単行本書誌で作者・作品を確認。原表の1993〜94年が雑誌初出期間かは未確認。"
+
+[[attempts]]
+id = "work-063"
+title = "STAINLESS NIGHT―2010 LINEAR"
+checked_at = "2026-12-13"
+search_terms = [ "STAINLESS NIGHT―2010 LINEAR", "小野塚カホリ" ]
+outcome = "partial_evidence_only"
+notes = "2010 LINEARの書籍資料が漫画を亜麻木硅と明記。原表の小野塚カホリを修正。1996年4月25日の本は再版の可能性があり、1994年の雑誌初出の証拠にはしない。"
+
+[[attempts]]
+id = "work-064"
+title = "わがままジュリエット"
+checked_at = "2026-12-13"
+search_terms = [ "わがままジュリエット", "飯塚修子" ]
+outcome = "partial_evidence_only"
+notes = "国会図書館の書誌と書評で前後編2巻・1994年刊を確認。原表のヤングロゼ1994年1月号開始は独立した現物目次で未確認。既存各話年月は原表由来のまま保持。"
+
+[[attempts]]
+id = "work-065"
+title = "モグモグちゅうりっぷ"
+checked_at = "2026-12-13"
+search_terms = [ "モグモグちゅうりっぷ", "そうめぐみ" ]
+outcome = "partial_evidence_only"
+notes = "1994年4月の第1巻と10月の第2巻を確認。バーガーSCは書籍レーベルなので初出誌と断定しない。原表1994年の雑誌初出は未確認。"
+
+[[attempts]]
+id = "work-066"
+title = "街角花だより（明石版）"
+checked_at = "2026-12-13"
+search_terms = [ "街角花だより（明石版）", "こうの史代", "街角花だより" ]
+outcome = "partial_evidence_only"
+notes = "文化庁の作家紹介が1995〜1996年を確認。明石版と後年の日和版を混同しない。原表の開始10号の独立確認・実売日は未了。"
+
+[[attempts]]
+id = "work-068"
+title = "ハトシェプスト"
+checked_at = "2026-12-13"
+search_terms = [ "ハトシェプスト", "山岸涼子" ]
+outcome = "issue_evidence_found"
+notes = "デジタル大辞泉プラスはセリエミステリー1995年10月号〜1996年4月号と記録。実売日未確認。"
+
+[[attempts]]
+id = "work-069"
+title = "STAINLESS NIGHT―2021 SAYAKA"
+checked_at = "2026-12-13"
+search_terms = [ "STAINLESS NIGHT―2021 SAYAKA", "亜麻木硅" ]
+outcome = "partial_evidence_only"
+notes = "2021 SAYAKAの著者と2003年再版を確認。1995年の初版本・雑誌初出号は未確認。再版年月を初出へ流用しない。"
+
+[[attempts]]
+id = "work-070"
+title = "ラブタンバリン"
+checked_at = "2026-12-13"
+search_terms = [ "ラブタンバリン", "後藤羽矢子" ]
+outcome = "partial_evidence_only"
+notes = "1999年文庫版と2003年復刻版を確認。これらを原表1995年の雑誌初出の根拠には使わない。初出誌・号は未確認。"
+
+[[attempts]]
+id = "work-071"
+title = "リカって感じ！？"
+checked_at = "2026-12-13"
+search_terms = [ "リカって感じ！？", "高嶋りか" ]
+outcome = "issue_evidence_found"
+notes = "創刊号目次転記で掲載を確認。1995年6月15日は号標・発行表示の可能性があるため実際の発売日には採用しない。1996年以降のanise移籍と区別。"
+
+[[attempts]]
+id = "work-072"
+title = "続けるためのいくつかの方法"
+checked_at = "2026-12-13"
+search_terms = [ "続けるためのいくつかの方法", "山村路" ]
+outcome = "partial_evidence_only"
+notes = "二次一覧に同題と1995年の記載はあるが、原表と独立した現物初出資料は特定できず。年・期次と実売日は未検証として原表を保持。"
+
+[[attempts]]
+id = "work-073"
+title = "小さな願い"
+checked_at = "2026-12-13"
+search_terms = [ "小さな願い", "南Q太" ]
+outcome = "partial_evidence_only"
+notes = "読者の収録作品紹介で「デイト」収録を確認。後年の傑作選再録と区別し、原表1995年の雑誌初出号・実売日は未確認。"
+
+[[attempts]]
+id = "work-075"
+title = "ラブ・ヴァイブス"
+checked_at = "2026-12-13"
+search_terms = [ "ラブ・ヴァイブス", "桜沢エリカ" ]
+outcome = "partial_evidence_only"
+notes = "集英社刊Love Vibesと後年の合本を確認。合本のFEEL YOUNG表記だけから本作初出誌を推定しない。原表1996年の初出号は未確認。"
+
+[[attempts]]
+id = "work-076"
+title = "シーツの隙間"
+checked_at = "2026-12-13"
+search_terms = [ "シーツの隙間", "桜沢エリカ" ]
+outcome = "issue_evidence_found"
+notes = "作品目録はFEEL YOUNG1995年8月号開始。原表1996年は単行本刊行年。実売日未確認で8月1日を発売日とは断定しない。"
+
+[[attempts]]
+id = "work-077"
+title = "君にムラムラ"
+checked_at = "2026-12-13"
+search_terms = [ "君にムラムラ", "南Q太", "かみさまお願い" ]
+outcome = "issue_evidence_found"
+notes = "作品目録はまんがジャパンダ1996年No.4と記録。No.4を4月とは扱わない。収録集は原表の「かみさまお願い」を確認。実売日未確認。"
+
+[[attempts]]
+id = "work-078"
+title = "楽しい放課後"
+checked_at = "2026-12-13"
+search_terms = [ "楽しい放課後", "南Q太" ]
+outcome = "partial_evidence_only"
+notes = "収録作品紹介で「楽しい放課後」2編の収録を確認。1997年の単行本書誌は原表1996年の初出を証明しない。雑誌開始号・実売日は未確認。"
+
+[[attempts]]
+id = "work-080"
+title = "にくらしいあなたへ"
+checked_at = "2026-12-13"
+search_terms = [ "にくらしいあなたへ", "森永みるく", "にくらしいあなたへ" ]
+outcome = "partial_evidence_only"
+notes = "同名収録集の書評・書籍の存在を確認。2000年の単行本刊行を1996年の雑誌初出と混同しない。原表1996〜97年の開始号・実売日は未確認。"
+
+[[attempts]]
+id = "work-081"
+title = "エンジェル・ブレス"
+checked_at = "2026-12-13"
+search_terms = [ "エンジェル・ブレス", "桜沢エリカ" ]
+outcome = "issue_evidence_found"
+notes = "デジタル大辞泉プラスと作品目録がFEEL YOUNG1993年8月号で一致。原表1997年は単行本刊行年。実売日未確認。"
+
+[[attempts]]
+id = "work-083"
+title = "First Kiss"
+checked_at = "2026-12-13"
+search_terms = [ "First Kiss", "松原香織" ]
+outcome = "partial_evidence_only"
+notes = "単行本First kissの作者と出版社は確認。1997〜98年の雑誌初出期間・期号と実売日は未確認。"
+
+[[attempts]]
+id = "work-084"
+title = "麗人な女性"
+checked_at = "2026-12-13"
+search_terms = [ "麗人な女性", "小林拓己" ]
+outcome = "partial_evidence_only"
+notes = "当時の読者記録が美粋掲載と明記。1999年単行本年とは区別。原表1997年開始の具体的な号は未確認。"
+
+[[attempts]]
+id = "work-085"
+title = "GIRL FRIEND"
+checked_at = "2026-12-13"
+search_terms = [ "GIRL FRIEND", "森永みるく" ]
+outcome = "partial_evidence_only"
+notes = "単行本初出表示の転記でCOMICアリスくらぶVol.1と確認。1997年12月は収録集刊行で、雑誌初出年は未確認。原表1997年を暫定保持し、後年のGIRL FRIENDSとは区別。"
+
+[[attempts]]
+id = "work-086"
+title = "リベルラ"
+checked_at = "2026-12-13"
+search_terms = [ "リベルラ", "松原香織" ]
+outcome = "partial_evidence_only"
+notes = "2000年当時の書評で、のえるとモナミの物語がエスケープへ続くことを確認。1997年の雑誌初出期次は未確認。"
+
+[[attempts]]
+id = "work-087"
+title = "あたしの女に手を出すな"
+checked_at = "2026-12-13"
+search_terms = [ "あたしの女に手を出すな", "南Q太" ]
+outcome = "partial_evidence_only"
+notes = "単行本書誌と著者は確認。1999年の単行本日付を1998年の対象短編の初出に使わない。雑誌初出・実売日は未確認。"
+
+[[attempts]]
+id = "work-088"
+title = "メア"
+checked_at = "2026-12-13"
+search_terms = [ "メア", "森永みるく" ]
+outcome = "partial_evidence_only"
+notes = "2003年刊単行本と作品を確認。原表1998年の連載開始号は未確認であり、単行本2003年を初出へ上書きしない。"
+
+[[attempts]]
+id = "work-089"
+title = "電波ブギ 1,2"
+checked_at = "2026-12-13"
+search_terms = [ "電波ブギ 1,2", "森永みるく" ]
+outcome = "issue_evidence_found"
+notes = "初出転記と現物目次で第1作は漫画ホットミルク1998年3月号。第2作はコミックメガキューブ2002年4月号で、2作とも1998年ではない。初出が2000年以前の第1作を残し続編は各話記録へ。実売日未確認。"
+
+[[attempts]]
+id = "work-090"
+title = "綺蹟御殿"
+checked_at = "2026-12-13"
+search_terms = [ "綺蹟御殿", "WAKO / パピヨン如月" ]
+outcome = "partial_evidence_only"
+notes = "当時の読者記録が美粋掲載と明記。1999年2月は単行本書誌。原表1998年の開始号・実売日は未確認。"
+
+[[attempts]]
+id = "work-091"
+title = "Dystopia"
+checked_at = "2026-12-13"
+search_terms = [ "Dystopia", "桂木すずし" ]
+outcome = "partial_evidence_only"
+notes = "作品目録と当時の雑誌感想でコミックガム掲載を確認。1998年の第1話掲載号は未確認で、2001年単行本年とは区別。"
+
+[[attempts]]
+id = "work-092"
+title = "上級生"
+checked_at = "2026-12-13"
+search_terms = [ "上級生", "咲香里" ]
+outcome = "partial_evidence_only"
+notes = "書評でSweet & Bitter収録の全4話と確認。1998年1月は収録集書誌で、対象4話の雑誌初出期次・実売日は未確認。"
+
+[[attempts]]
+id = "work-093"
+title = "禁断の口づけ"
+checked_at = "2026-12-13"
+search_terms = [ "禁断の口づけ", "ももち麗子", "いたみ" ]
+outcome = "issue_evidence_found"
+notes = "講談社公式「いたみ」の作品別初出欄が1997年春号と明記。題名は「口づけ」ではなく「くちづけ」。1998年7月9日は収録単行本発売日であり雑誌初出ではない。春号を特定月には変換しない。実売日未確認。"
+
+[[attempts]]
+id = "work-094"
+title = "トレモロ"
+checked_at = "2026-12-13"
+search_terms = [ "トレモロ", "中井芽菜" ]
+outcome = "partial_evidence_only"
+notes = "作品目録と復刊情報で中井芽菜「DIVE」収録を確認。初出誌・号と実売日は未確認。"
+
+[[attempts]]
+id = "work-095"
+title = "天井の下 4話"
+checked_at = "2026-12-13"
+search_terms = [ "天井の下 4話", "南Q太" ]
+outcome = "issue_evidence_found"
+notes = "祥伝社公式初出欄はシリーズ第1〜4話を1997年12月、1998年8月、1999年1月・3月と列挙。原表の対象は「4話」なので第4話の1999年3月号へ定位し、シリーズ開始1997年へは変更しない。実売日未確認。"
+
+[[attempts]]
+id = "work-096"
+title = "恋愛物語"
+checked_at = "2026-12-13"
+search_terms = [ "恋愛物語", "南Q太" ]
+outcome = "issue_evidence_found"
+notes = "同題の読切版はFEEL YOUNG1999年7月号。後の連載版は同年9月号からであり、原表の短編作品として読切版を対象とする。実売日未確認。"
+
+[[attempts]]
+id = "work-097"
+title = "デッサン"
+checked_at = "2026-12-13"
+search_terms = [ "デッサン", "小野塚カホリ" ]
+outcome = "partial_evidence_only"
+notes = "小野塚カホリの単行本dessinは1999年刊。表題短編の雑誌初出は未確認なので単行本年の一致だけで確認済みにはしない。"
+
+[[attempts]]
+id = "work-098"
+title = "秘密の花園"
+checked_at = "2026-12-13"
+search_terms = [ "秘密の花園", "藤井みほな" ]
+outcome = "issue_evidence_found"
+notes = "MADB由来目次と実物商品目次・作家年譜で藤井みほなの作品と確認。同名の和泉かねよし作品とは別。原表1999年は単行本年。実売日未確認。"
+
+[[attempts]]
+id = "work-100"
+title = "エスケープ"
+checked_at = "2026-12-13"
+search_terms = [ "エスケープ", "松原香織" ]
+outcome = "partial_evidence_only"
+notes = "2000年当時の書評で、リベルラの後続作品としてエスケープの単行本を確認。対象の雑誌開始号と実売日は未確認。"
+
+[[attempts]]
+id = "work-102"
+title = "温室舞踏会"
+checked_at = "2026-12-13"
+search_terms = [ "温室舞踏会", "藤田貴美" ]
+outcome = "issue_evidence_found"
+notes = "2000年度漫画家作品リストは「温室舞踏会」きみぼく6月号と記録。著者名OCRに誤りがあるため収録集の書評と著者名を照合。実売日未確認。"
+
+[[attempts]]
+id = "work-103"
+title = "散らない花"
+checked_at = "2026-12-13"
+search_terms = [ "散らない花", "高尾滋" ]
+outcome = "issue_evidence_found"
+notes = "当年作品目録と収録単行本情報でザ・花とゆめ3月1日号掲載を照合。3月1日は号標日で発売日としては未採用。ディアマイン本編とは別の収録短編。"
+
+[[attempts]]
+id = "work-104"
+title = "ガールズ・ガーデン"
+checked_at = "2026-12-13"
+search_terms = [ "ガールズ・ガーデン", "へっぽこくん" ]
+outcome = "partial_evidence_only"
+notes = "2000年刊と2002年刊の書籍情報が混在。初出誌・掲載号が未確認なので、後年の日付で範囲外にせず原表2000年を暫定保持。"
+
+[[attempts]]
+id = "work-109"
+title = "時が許す夢の罪"
+checked_at = "2026-12-13"
+search_terms = [ "時が許す夢の罪", "森永みるく", "にくらしいあなたへ" ]
+outcome = "partial_evidence_only"
+notes = "書評で同名短編が「にくらしいあなたへ」に収録されていることを確認。収録集2000年を短編初出年とは扱わず、原表の年代不明を保持。"
+
+[[attempts]]
+id = "work-110"
+title = "サユリさんの悩み"
+checked_at = "2026-12-13"
+search_terms = [ "サユリさんの悩み", "南Q太" ]
+outcome = "issue_evidence_found"
+notes = "作品目録は受付のマリちゃん1996年Vol.03と記録。まんがガウディ1996年11月号は再録であり初出と区別。Vol.03を3月とは扱わない。実売日未確認。"
+
+[[attempts]]
+id = "work-111"
+title = "シークレットガーデン"
+checked_at = "2026-12-13"
+search_terms = [ "シークレットガーデン", "江川広美" ]
+outcome = "partial_evidence_only"
+notes = "公式配信・著者作品一覧で筆名「江川広実」を確認し、原表の「広美」を修正。1995年の同名単行本はあるが、雑誌初出か書き下ろしか未確認のため年代不明を維持。"
+
+[[attempts]]
+id = "work-112"
+title = "初恋　～ういらぶ～"
+checked_at = "2026-12-13"
+search_terms = [ "初恋　～ういらぶ～", "江川広美" ]
+outcome = "partial_evidence_only"
+notes = "著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。"
+
+[[attempts]]
+id = "work-113"
+title = "バージンショック"
+checked_at = "2026-12-13"
+search_terms = [ "バージンショック", "江川広美" ]
+outcome = "partial_evidence_only"
+notes = "著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。"

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { catalog, chapterDates, relationship, sourceCatalog, validateCatalog } from './data'
+import { catalog, chapterDates, relationship, sourceCatalog, timelineCatalog, validateCatalog } from './data'
 import { buildLayout, CARD_HEIGHT, CARD_WIDTH, COLLAPSED_DECADE_HEIGHT, dateY, LANE_WIDTH, timeSections, YEAR_HEIGHT } from './layout'
 import { scaleAt } from './useCanvas'
 import { dimensions } from './dimensions'
@@ -9,11 +9,11 @@ describe('source integrity', () => {
     expect(sourceCatalog.works).toHaveLength(113)
     expect(catalog.works).toHaveLength(109)
     expect(catalog.works.every((w) => !w.start || Number(w.start.slice(0, 4)) <= 2000)).toBe(true)
-    expect(catalog.works.filter((w) => !w.start)).toHaveLength(5)
+    expect(catalog.works.filter((w) => !w.start)).toHaveLength(4)
     expect(() => validateCatalog(catalog)).not.toThrow()
   })
   it('never treats a weekly issue number as a month', () => {
-    const work = catalog.works.find((w) => w.title === 'ふたりぼっち')!
+    const work = catalog.works.find((w) => w.id === 'work-007')!
     expect(work.issue_start).toBe('23')
     expect(work.start).toBe('1971')
   })
@@ -31,6 +31,83 @@ describe('source integrity', () => {
     expect(relationship({ romance: '？', protagonist: 'O' })).toBe('unknown')
     expect(relationship({ romance: 'O', protagonist: 'X' })).toBe('support')
     expect(relationship({ romance: '△', protagonist: 'O' })).toBe('ambiguous')
+  })
+  it('distinguishes the first issue label from its actual on-sale date', () => {
+    const alice = catalog.works.find((w) => w.id === 'work-018')!
+    expect(alice.debut?.issue_date).toBe('1976-09')
+    expect(alice.debut?.release_date).toBe('1976-07-28')
+    expect(alice.start).toBe('1976-07')
+    expect(alice.original?.start).toBe('1976-01')
+    const whiteRoom = catalog.works.find((w) => w.id === 'work-006')!
+    expect(whiteRoom.magazine_label).toBe('りぼんコミック')
+    expect(whiteRoom.debut?.release_date).toBe('')
+    expect(whiteRoom.date_basis).toBe('issue')
+  })
+  it('filters by actual release year when an issue crosses the century boundary', () => {
+    const template = catalog.works.find((w) => w.debut?.release_date)!
+    const data = { ...catalog, works: [{ ...template, start: '2000-12', debut: { ...template.debut!, release_date: '2001-01-02' } }, { ...template, id: 'still-in-scope', start: '2001-02', debut: { ...template.debut!, release_date: '2000-12-28' } }] }
+    const result = timelineCatalog(data).works
+    expect(result.map((w) => w.id)).toEqual(['still-in-scope'])
+    expect(result[0].start).toBe('2000-12')
+  })
+  it('links release evidence separately from the first issue contents', () => {
+    const alice = catalog.works.find((w) => w.id === 'work-018')!
+    expect(alice.sources?.release_date).toContain('https://prtimes.jp/main/html/rd/p/000001568.000046848.html')
+    expect(alice.sources?.issue_start).toContain('https://comich.vivian.jp/mg/lala/1976/lala197609.php')
+    expect(alice.sources?.issue_start).not.toEqual(alice.sources?.release_date)
+    const sailor = catalog.works.find((w) => w.id === 'work-053')!
+    expect(sailor.sources?.release_date).toEqual(['https://omc.obta.al.uw.edu.pl/myth-survey/item-export/1404'])
+    expect(sailor.sources?.issue_start).toEqual(['https://www.kodansha.co.jp/comic/products/0000041607'])
+  })
+  it('preserves original values when correcting a first chapter or book-year mixup', () => {
+    const period = catalog.works.find((w) => w.id === 'work-030')!
+    expect(period.original?.start).toBe('1981-05')
+    expect(period.start).toBe('1981-04')
+    expect(period.chapters.map((c) => c.date)).toEqual(['1981-04', '1981-05'])
+    expect(period.debut?.release_date).toBe('')
+    const stairs = catalog.works.find((w) => w.id === 'work-082')!
+    expect(stairs.original?.start).toBe('1997')
+    expect(stairs.start).toBe('1995-05')
+    expect(stairs.debut?.release_date).toBe('')
+    expect(stairs.end).toBe(stairs.original?.end)
+  })
+  it('keeps spring issues and numbered volumes at their proven date precision', () => {
+    const kiss = catalog.works.find((w) => w.id === 'work-093')!
+    expect(kiss.original?.start).toBe('1998')
+    expect(kiss.start).toBe('1997')
+    expect(kiss.issue_start).toBe('1997年春号')
+    expect(kiss.debut?.release_date).toBe('')
+    const sayuri = catalog.works.find((w) => w.id === 'work-110')!
+    expect(sayuri.original?.start).toBe('')
+    expect(sayuri.start).toBe('1996')
+    expect(sayuri.issue_start).toBe('1996年 Vol.03')
+    expect(sayuri.debut?.release_date).toBe('')
+  })
+  it('preserves a specific chapter scope and distinguishes later sequels', () => {
+    const ceiling = catalog.works.find((w) => w.id === 'work-095')!
+    expect(ceiling.start).toBe('1999-03')
+    expect(ceiling.issue_start).toContain('第4話')
+    const denpa = catalog.works.find((w) => w.id === 'work-089')!
+    expect(denpa.start).toBe('1998-03')
+    expect(denpa.chapters.map((chapter) => chapter.date)).toEqual(['1998-03', '2002-04'])
+    expect(catalog.works.some((work) => work.id === denpa.id)).toBe(true)
+  })
+  it('keeps conflicting issue numbers and unsupported imported years provisional', () => {
+    const girlfriends = catalog.works.find((w) => w.id === 'work-028')!
+    expect(girlfriends.debut?.status).toBe('conflict')
+    expect(girlfriends.issue_start).toBe(girlfriends.original?.issue_start)
+    expect(girlfriends.sources?.issue_start).toBeUndefined()
+    const girlFriend = catalog.works.find((w) => w.id === 'work-085')!
+    expect(girlFriend.debut?.status).toBe('partial')
+    expect(girlFriend.sources?.start).toBeUndefined()
+    expect(girlFriend.issue_start).toBe('Vol.1')
+  })
+  it('does not highlight unverified issue months as actual chapter release months', () => {
+    const template = catalog.works.find((w) => w.debut?.release_date)!
+    const work = { ...template, start: '1976-07', date_basis: 'release', chapters: [{ date: '1976-09', title: 'First' }, { date: '1976-11', title: 'Second', release_date: '1976-09-24' }] }
+    expect(chapterDates(work)).toEqual(['1976-07', '1976-09'])
+    const invalid = { ...catalog, works: [{ ...template, debut: { ...template.debut!, release_date: '1976-02-30' } }] }
+    expect(() => validateCatalog(invalid)).toThrow('Invalid calendar date')
   })
 })
 

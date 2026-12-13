@@ -12,6 +12,7 @@ import { projectLayouts, QUARTER_TURN } from './projection'
 import { useLocale } from './i18n'
 import type { Locale } from './i18n'
 import WorkCard from './WorkCard'
+import { avoidTimeAxis } from './axisAvoidance'
 
 const colorStyle = (color: string): CSSProperties => ({ '--group-color': color } as CSSProperties)
 const toggle = <T,>(set: ReadonlySet<T>, value: T) => { const next = new Set(set); if (next.has(value)) next.delete(value); else next.add(value); return next }
@@ -41,7 +42,9 @@ export default function Timeline() {
   const sceneLayout = { ...layout, minX: Math.min(layouts[rotation.from].minX, layouts[rotation.to].minX), maxX: Math.max(layouts[rotation.from].maxX, layouts[rotation.to].maxX) }
   const canvas = useCanvas(sceneLayout)
   const { camera, size } = canvas
-  const active = !canvas.dragging && !rotation.running ? projectedWorks.find((p) => p.work.id === activeId) : undefined
+  const axisX = (size.width / 2 - camera.x) / camera.zoom
+  const displayedWorks = projectedWorks.map((position) => ({ ...position, x: avoidTimeAxis(position.x, axisX, camera.zoom) }))
+  const active = !canvas.dragging && !rotation.running ? displayedWorks.find((p) => p.work.id === activeId) : undefined
   const activeDates = active ? chapterDates(active.work) : []
   const activeYears = new Set(activeDates.map((date) => Number(date.slice(0, 4))))
   const headerDimension = rotation.angle < QUARTER_TURN / 2 ? rotation.from : rotation.to
@@ -136,7 +139,7 @@ export default function Timeline() {
           </div>
         })}
         {headerLayout.lanes.filter((lane, index, all) => !headerCollapsed.has(lane.group) || all.findIndex((l) => l.group === lane.group) === index).map((lane) => <button className={`lane-header ${activeColumn === lane.id || headerCollapsed.has(lane.group) && activeGroup === lane.group ? 'active' : ''}`} data-column-id={lane.id} key={lane.id} style={{ left: camera.x + lane.x * camera.zoom, width: lane.width * camera.zoom, opacity: headerOpacity, ...colorStyle(lane.color) }} onClick={() => canvas.move({ ...camera, x: size.width / 2 - (lane.x + lane.width / 2) * camera.zoom })}><span>{headerCollapsed.has(lane.group) ? loc.group(lane.group, lane.label) : loc.lane(lane.id, lane.label, headerDimension)}</span><small>{headerCollapsed.has(lane.group) ? '' : lane.count}</small></button>)}
-        <div className="axis-header" style={{ left: camera.x }}><span>{t('firstAppearance')}</span><ArrowDown size={14} /></div>
+        <div className="axis-header" style={{ left: size.width / 2 }}><span>{t('firstAppearance')}</span><ArrowDown size={14} /></div>
       </div>
 
       <div className="world" style={{ transform: `translate(${camera.x}px, ${camera.y}px) scale(${camera.zoom})` }}>
@@ -151,22 +154,28 @@ export default function Timeline() {
         {layout.sections.map((section, index) => <div key={section.decade} className={`decade-band ${index % 2 ? 'alternate' : ''} ${section.collapsed ? 'collapsed' : ''}`} style={{ left: sceneLayout.minX, top: section.y, width: sceneLayout.maxX - sceneLayout.minX, height: section.height }}><span className="decade-watermark" style={{ left: -sceneLayout.minX + AXIS_GAP / 2 + 18 }}>{section.decade}<small>s</small></span></div>)}
         <div className="unknown-band" style={{ left: sceneLayout.minX, top: layout.height - 550, width: sceneLayout.maxX - sceneLayout.minX, height: 550 }} />
         <svg className="connections" width="1" height="1" aria-hidden="true">
+          {displayedWorks.filter((p) => p.y > viewportTop - 350 && p.y < viewportBottom + 350 || p.work.id === active?.work.id).map((position) => {
+            const isActive = position.work.id === active?.work.id
+            const endpoint = position.x + CARD_WIDTH / 2 < axisX ? position.x + CARD_WIDTH : position.x
+            return <g key={position.work.id} className={`connection ${isActive ? 'active' : ''} ${term && !matches.has(position.work.id) ? 'faded' : ''}`} style={colorStyle(position.color)}><path d={`M ${axisX} ${position.anchorY} C ${axisX + (endpoint - axisX) * 0.4} ${position.anchorY}, ${axisX + (endpoint - axisX) * 0.6} ${position.y}, ${endpoint} ${position.y}`} /><circle cx={axisX} cy={position.anchorY} r={isActive ? 5 : 3} className={position.work.start.length === 4 ? 'approximate-point' : ''} /><circle cx={endpoint} cy={position.y} r="2" /></g>
+          })}
+        </svg>
+        <div className="cards">{displayedWorks.map((position) => <WorkCard key={position.work.id} position={position} zIndex={position.zIndex} active={position.work.id === active?.work.id} faded={!!term && !matches.has(position.work.id)} expanded={selected?.id === position.work.id} closing={selected?.id === position.work.id && detailClosing} rotating={rotation.running} onHover={setActiveId} onOpen={openWork} onClose={closeDetail} onClosed={finishDetail} onProgress={detailProgress} />)}</div>
+      </div>
+
+      <div className="axis-gutter" aria-hidden="true" />
+      <div className="world fixed-time-axis" style={{ transform: `translate(${size.width / 2}px, ${camera.y}px) scale(${camera.zoom})` }}>
+        <svg className="connections" width="1" height="1" aria-hidden="true">
           <line className="time-spine" x1="0" x2="0" y1="0" y2={layout.height} />
           {layout.sections.flatMap((section) => section.collapsed ? [] : Array.from({ length: 120 }, (_, index) => {
             const y = section.y + 74 + index / 12 * YEAR_HEIGHT
             return <line key={`${section.decade}-${index}`} className={index % 12 === 0 ? 'year-tick' : 'month-tick'} x1={index % 12 === 0 ? -12 : -4} x2={index % 12 === 0 ? 12 : 4} y1={y} y2={y} />
           }))}
-          {projectedWorks.filter((p) => p.y > viewportTop - 350 && p.y < viewportBottom + 350 || p.work.id === active?.work.id).map((position) => {
-            const isActive = position.work.id === active?.work.id
-            const endpoint = position.x < 0 ? position.x + CARD_WIDTH : position.x
-            return <g key={position.work.id} className={`connection ${isActive ? 'active' : ''} ${term && !matches.has(position.work.id) ? 'faded' : ''}`} style={colorStyle(position.color)}><path d={`M 0 ${position.anchorY} C ${endpoint * 0.4} ${position.anchorY}, ${endpoint * 0.6} ${position.y}, ${endpoint} ${position.y}`} /><circle cx="0" cy={position.anchorY} r={isActive ? 5 : 3} className={position.work.start.length === 4 ? 'approximate-point' : ''} /><circle cx={endpoint} cy={position.y} r="2" /></g>
-          })}
           {activeDates.map((date) => <g key={date} className="chapter-marker" transform={`translate(0 ${dateY(date, layout.sections)})`}><circle className="chapter-halo" r="11" /><circle r="4" /></g>)}
         </svg>
         <div className="year-labels">{layout.sections.flatMap((section) => section.collapsed
           ? [<button key={section.decade} data-ui className={`year-label collapsed-year ${[...activeYears].some((year) => year >= section.decade && year < section.decade + 10) ? 'active' : ''}`} style={{ top: section.y + 82 }} onClick={() => collapseDecade(section.decade)} aria-label={loc.action(true, loc.decade(section.decade))}>{section.decade}s<Plus size={12} /></button>]
           : Array.from({ length: 10 }, (_, index) => <span key={section.decade + index} data-year={section.decade + index} className={`year-label ${index === 0 ? 'decade-year' : ''} ${activeYears.has(section.decade + index) ? 'active' : ''}`} style={{ top: section.y + 74 + index * YEAR_HEIGHT }}>{section.decade + index}</span>))}<span className={`year-label unknown-label ${active && !active.work.start ? 'active' : ''}`} style={{ top: layout.height - 460 }}>{t('unknownDate')}</span></div>
-        <div className="cards">{projectedWorks.map((position) => <WorkCard key={position.work.id} position={position} zIndex={position.zIndex} active={position.work.id === active?.work.id} faded={!!term && !matches.has(position.work.id)} expanded={selected?.id === position.work.id} closing={selected?.id === position.work.id && detailClosing} rotating={rotation.running} onHover={setActiveId} onOpen={openWork} onClose={closeDetail} onClosed={finishDetail} onProgress={detailProgress} />)}</div>
       </div>
 
       <nav className="decade-nav" data-ui aria-label={t('decades')}><span className="nav-label">{t('decades')}</span>{layout.sections.map(({ decade: value }) => <div className={`decade-nav-item ${decade === value ? 'current' : ''}`} key={value}><button className="decade-jump" aria-current={decade === value ? 'date' : undefined} onClick={() => jump(value)}>{value}<small>s</small></button><button className="decade-toggle" aria-label={loc.action(collapsedDecades.has(value), loc.decade(value))} aria-expanded={!collapsedDecades.has(value)} onClick={() => collapseDecade(value)}>{collapsedDecades.has(value) ? <Plus size={13} /> : <Minus size={13} />}</button></div>)}<button className={`unknown-jump ${decade === -1 ? 'current' : ''}`} onClick={() => jump(-1)}>{t('unknownDecade')}</button></nav>
