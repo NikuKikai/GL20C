@@ -2,7 +2,6 @@ import { useRef } from 'react'
 import type { CSSProperties } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { assetUrl } from './data'
-import { CARD_HEIGHT, CARD_WIDTH } from './layout'
 import type { PositionedWork } from './layout'
 import type { Work } from './types'
 import { useCardExpansion } from './useCardExpansion'
@@ -11,6 +10,9 @@ import Detail from './Detail'
 
 interface Props {
   position: PositionedWork
+  cardWidth: number
+  cardHeight: number
+  cardScale: number
   active: boolean
   faded: boolean
   expanded: boolean
@@ -24,7 +26,7 @@ interface Props {
   onProgress: (progress: number) => void
 }
 
-export default function WorkCard({ position, active, faded, expanded, closing, rotating, zIndex, onHover, onOpen, onClose, onClosed, onProgress }: Props) {
+export default function WorkCard({ position, cardWidth, cardHeight, cardScale, active, faded, expanded, closing, rotating, zIndex, onHover, onOpen, onClose, onClosed, onProgress }: Props) {
   const { work, x, y, color } = position
   const { date } = useLocale()
   const ref = useRef<HTMLDivElement>(null)
@@ -34,7 +36,7 @@ export default function WorkCard({ position, active, faded, expanded, closing, r
     ref={ref} role={expanded ? 'dialog' : 'button'} tabIndex={0} draggable={expanded ? undefined : false} popover={expanded ? 'manual' : undefined} data-ui={expanded ? true : undefined} data-work-id={work.id}
     aria-modal={expanded ? true : undefined} aria-labelledby={expanded ? 'detail-title' : undefined}
     className={`work-card ${active ? 'active' : ''} ${faded && !expanded ? 'faded' : ''} ${expanded ? 'expanded' : ''} ${work.cover_source ? 'has-cover' : 'placeholder'}`}
-    style={{ '--group-color': color, left: expanded ? undefined : x, top: expanded ? undefined : y, width: expanded ? undefined : CARD_WIDTH, height: expanded ? undefined : CARD_HEIGHT, zIndex: active && !rotating ? 500 : zIndex } as CSSProperties}
+    style={{ '--group-color': color, '--card-scale': cardScale, left: expanded ? undefined : x, top: expanded ? undefined : y, width: expanded ? undefined : cardWidth, height: expanded ? undefined : cardHeight, zIndex: active && !rotating ? 500 : zIndex } as CSSProperties}
     aria-label={expanded ? undefined : `${work.title}，${work.author}，${date(work.start)}`}
     onPointerEnter={(event) => { if (!expanded && event.pointerType !== 'touch') onHover(work.id) }}
     onPointerLeave={(event) => { if (!expanded && event.pointerType !== 'touch') onHover(null) }}

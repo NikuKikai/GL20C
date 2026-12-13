@@ -1,25 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import { catalog } from './data'
-import { buildLayout, CARD_WIDTH } from './layout'
-import { detailFrame, detailTarget, projectLayouts, QUARTER_TURN, rotateY } from './projection'
+import { buildLayout } from './layout'
+import { detailFrame, detailTarget, projectLayouts, QUARTER_TURN } from './projection'
 
 const source = buildLayout(catalog, 'magazine', new Set(), new Set())
 const target = buildLayout(catalog, 'relationship', new Set(), new Set())
 
-describe('rigid Y-axis rotation and orthographic projection', () => {
-  it('preserves each point radius, its vertical coordinate, and pairwise distances', () => {
-    const first = { x: -240, y: 100, z: 730 }
-    const second = { x: 550, y: 320, z: -90 }
-    const distance = (a: typeof first, b: typeof first) => Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z)
-    for (const angle of [0, 0.17, 0.6, 1.1, QUARTER_TURN]) {
-      const a = rotateY(first, angle)
-      const b = rotateY(second, angle)
-      expect(a.y).toBe(first.y)
-      expect(Math.hypot(a.x, a.z)).toBeCloseTo(Math.hypot(first.x, first.z))
-      expect(distance(a, b)).toBeCloseTo(distance(first, second))
-    }
-  })
-  it('matches both layouts exactly without changing any card height during the turn', () => {
+describe('direct horizontal dimension transition', () => {
+  it('matches both layouts exactly without changing any card height during the transition', () => {
     const initial = projectLayouts(source, target, 0)
     const final = projectLayouts(source, target, QUARTER_TURN)
     for (let i = 0; i < source.works.length; i++) {
@@ -29,18 +17,16 @@ describe('rigid Y-axis rotation and orthographic projection', () => {
       expect(initial[i].y).toBe(final[i].y)
     }
   })
-  it('uses the same angle for all works and retraces the identical orbit when reversed', () => {
+  it('moves every card linearly from source to target and retraces the identical path when reversed', () => {
     for (const angle of [0.1, 0.4, 0.8, 1.2]) {
+      const t = angle / QUARTER_TURN
       const projected = projectLayouts(source, target, angle)
       for (let i = 0; i < projected.length; i++) {
-        const x = source.works[i].x + CARD_WIDTH / 2
-        const z = target.works[i].x + CARD_WIDTH / 2
-        expect(projected[i].x + CARD_WIDTH / 2).toBeCloseTo(x * Math.cos(angle) + z * Math.sin(angle))
+        expect(projected[i].x).toBeCloseTo(source.works[i].x + (target.works[i].x - source.works[i].x) * t)
       }
       const reversed = projectLayouts(source, target, QUARTER_TURN - (QUARTER_TURN - angle))
       reversed.forEach((position, index) => {
         expect(position.x).toBeCloseTo(projected[index].x, 9)
-        expect(position.depth).toBeCloseTo(projected[index].depth, 9)
         expect(position.y).toBe(projected[index].y)
       })
     }
@@ -50,7 +36,7 @@ describe('rigid Y-axis rotation and orthographic projection', () => {
     const b = buildLayout(catalog, 'relationship', new Set(['unknown']), new Set([1970]))
     expect(a.works.map((w) => w.y)).toEqual(b.works.map((w) => w.y))
   })
-  it('returns to the original coordinates after repeated turns and group folding', () => {
+  it('returns to the original coordinates after repeated switches and group folding', () => {
     for (const folded of [false, true, false, true, false]) {
       const a = buildLayout(catalog, 'magazine', new Set(folded ? ['shojo'] : []), new Set([1970]))
       const b = buildLayout(catalog, 'relationship', new Set(folded ? ['unknown'] : []), new Set([1970]))

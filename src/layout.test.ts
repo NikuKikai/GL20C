@@ -168,7 +168,9 @@ describe('timeline geometry', () => {
     const collapsed = timeSections(new Set([1970]))
     expect(dateY('1980', sections) - dateY('1980', collapsed)).toBe(10 * YEAR_HEIGHT - COLLAPSED_DECADE_HEIGHT)
     expect(dateY('1970', collapsed)).toBe(dateY('1979-12', collapsed))
-    expect(dateY('', sections)).toBeGreaterThan(dateY('2009-12', sections))
+    expect(dateY('', sections)).toBeGreaterThan(dateY('2000-12', sections))
+    expect(sections[0].startYear).toBe(1957)
+    expect(sections.at(-1)?.years).toBe(1)
   })
   it('keeps every card and its true time anchor across dimensions and collapses', () => {
     const normal = buildLayout(catalog, 'magazine', new Set(), new Set())

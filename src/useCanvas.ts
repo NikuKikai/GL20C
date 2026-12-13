@@ -12,27 +12,36 @@ export function scaleAt(camera: Camera, zoom: number, point: Point): Camera {
   return { x: point.x - (point.x - camera.x) * ratio, y: point.y - (point.y - camera.y) * ratio, zoom: next }
 }
 
-export function useCanvas(layout: Layout) {
+export function useCanvas() {
   const ref = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState({ width: 1200, height: 700 })
-  const [camera, setCamera] = useState<Camera>({ x: 600, y: -3700, zoom: 0.85 })
+  const [camera, setCamera] = useState<Camera>({ x: 600, y: -3700, zoom: 0.9 })
   const current = useRef(camera)
   const [dragging, setDragging] = useState(false)
   const suppressClick = useRef(false)
   const pointers = useRef(new Map<number, Point>())
   const origins = useRef(new Map<number, Point>())
   const initialized = useRef(false)
-  const bounds = useRef({ layout, size })
-  bounds.current = { layout, size }
+  const bounds = useRef<{ layout: Layout | null; size: { width: number; height: number } }>({ layout: null, size })
+  bounds.current.size = size
+  const syncLayout = (layout: Layout) => { bounds.current.layout = layout }
 
   const move = useCallback((next: Camera, nextLayout?: Layout) => {
     const { layout: previousLayout, size: s } = bounds.current
     const l = nextLayout ?? previousLayout
-    const clamped = {
-      ...next,
-      x: Math.min(s.width - 72 - l.minX * next.zoom, Math.max(72 - l.maxX * next.zoom, next.x)),
-      y: Math.min(180, Math.max(s.height * 0.45 - l.height * next.zoom, next.y)),
+    const zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, next.zoom))
+    let x = next.x
+    let y = next.y
+    if (l) {
+      const spanX = l.maxX - l.minX
+      x = spanX <= s.width
+        ? (s.width - (l.minX + l.maxX)) / 2
+        : Math.min(-l.minX, Math.max(s.width - l.maxX, next.x))
+      const headerOffset = 74
+      const minY = Math.min(headerOffset, s.height - l.height)
+      y = Math.min(headerOffset, Math.max(minY, next.y))
     }
+    const clamped = { zoom, x, y }
     current.current = clamped
     setCamera(clamped)
   }, [])
@@ -57,7 +66,8 @@ export function useCanvas(layout: Layout) {
       if (!initialized.current) {
         initialized.current = true
         const zoom = width < 640 ? 0.72 : 0.9
-        move({ x: width / 2, y: 112 - dateY('1971', bounds.current.layout.sections) * zoom, zoom })
+        const l = bounds.current.layout
+        if (l) move({ x: width / 2, y: 112 - dateY('1971', l.sections, l.yearHeight), zoom })
       } else {
         move({ ...current.current, x: current.current.x + (width - bounds.current.size.width) / 2 })
       }
@@ -72,8 +82,8 @@ export function useCanvas(layout: Layout) {
       if ((event.target as HTMLElement).closest('[data-ui]')) return
       event.preventDefault()
       if (event.ctrlKey || event.metaKey) {
-        const rect = element.getBoundingClientRect()
-        move(scaleAt(current.current, current.current.zoom * Math.exp(-event.deltaY * 0.006), { x: event.clientX - rect.left, y: event.clientY - rect.top }))
+        const nextZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, current.current.zoom * Math.exp(-event.deltaY * 0.006)))
+        move({ ...current.current, zoom: nextZoom })
       } else {
         const multiplier = event.deltaMode === 1 ? 20 : event.deltaMode === 2 ? bounds.current.size.height : 1
         move({ ...current.current, x: current.current.x - (event.shiftKey ? event.deltaY : event.deltaX) * multiplier, y: current.current.y - (event.shiftKey ? 0 : event.deltaY) * multiplier })
@@ -113,8 +123,8 @@ export function useCanvas(layout: Layout) {
       const distance = (points: Point[]) => Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y)
       const oldCenter = center(oldPoints)
       const newCenter = center(newPoints)
-      const scaled = scaleAt(current.current, current.current.zoom * distance(newPoints) / Math.max(1, distance(oldPoints)), oldCenter)
-      move({ ...scaled, x: scaled.x + newCenter.x - oldCenter.x, y: scaled.y + newCenter.y - oldCenter.y })
+      const nextZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, current.current.zoom * distance(newPoints) / Math.max(1, distance(oldPoints))))
+      move({ zoom: nextZoom, x: current.current.x + newCenter.x - oldCenter.x, y: current.current.y + newCenter.y - oldCenter.y })
     } else {
       move({ ...current.current, x: current.current.x + next.x - previous.x, y: current.current.y + next.y - previous.y })
     }
@@ -128,11 +138,15 @@ export function useCanvas(layout: Layout) {
       window.setTimeout(() => { suppressClick.current = false }, 100)
     }
   }
-  const zoomTo = (zoom: number) => move(scaleAt(current.current, zoom, { x: size.width / 2, y: size.height / 2 }))
-  const goToDate = (date: string) => move({ ...current.current, y: 150 - dateY(date, bounds.current.layout.sections) * current.current.zoom })
-  const reset = () => {
-    const zoom = size.width < 640 ? 0.72 : 0.9
-    move({ x: size.width / 2, y: 112 - dateY('1971', bounds.current.layout.sections) * zoom, zoom })
+  const zoomTo = (zoom: number) => move({ ...current.current, zoom })
+  const goToDate = (date: string) => {
+    const l = bounds.current.layout
+    if (l) move({ ...current.current, y: 150 - dateY(date, l.sections, l.yearHeight) })
   }
-  return { ref, camera, size, move, zoomTo, goToDate, reset, dragging, suppressClick, handlers: { onPointerDown, onPointerMove, onPointerUp, onPointerCancel: onPointerUp } }
+  const reset = (nextLayout?: Layout) => {
+    const zoom = size.width < 640 ? 0.72 : 0.9
+    const l = nextLayout ?? bounds.current.layout
+    if (l) move({ x: size.width / 2, y: 112 - dateY('1971', l.sections, l.yearHeight), zoom }, l)
+  }
+  return { ref, camera, size, move, zoomTo, goToDate, reset, syncLayout, dragging, suppressClick, handlers: { onPointerDown, onPointerMove, onPointerUp, onPointerCancel: onPointerUp } }
 }
