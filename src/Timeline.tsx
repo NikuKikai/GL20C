@@ -10,11 +10,12 @@ import { useCanvas } from './useCanvas'
 import { useAxisRotation } from './useAxisRotation'
 import { projectLayouts, QUARTER_TURN } from './projection'
 import { useLocale } from './i18n'
-import type { Locale } from './i18n'
 import WorkCard from './WorkCard'
 import { adaptLayoutToAxis, avoidTimeAxis, AXIS_CLEARANCE } from './axisAvoidance'
 import { useJumpAnimation } from './useJumpAnimation'
 import { clampHorizontalPan, horizontalPanEnvelope } from './panBounds'
+import InfoPanel from './InfoPanel'
+import LanguageMenu from './LanguageMenu'
 
 const colorStyle = (color: string): CSSProperties => ({ '--group-color': color } as CSSProperties)
 const toggle = <T,>(set: ReadonlySet<T>, value: T) => { const next = new Set(set); if (next.has(value)) next.delete(value); else next.add(value); return next }
@@ -206,9 +207,7 @@ export default function Timeline() {
         <a className="brand" draggable={false} href="./" onClick={(event) => { event.preventDefault(); resetView() }} aria-label={`${t('title')} — ${t('reset')}`}><strong>{t('title')}</strong></a>
         <span className="archive-count"><b>{term ? matches.size : catalog.works.length}</b> {t('works')}</span>
       </div>
-      <div className="dimension-switch" role="group" aria-label={t('dimensions')}>{dimensions.filter((item) => item.id !== 'relationship').map((item) => <button key={item.id} disabled={rotation.running && item.id !== rotation.from && item.id !== rotation.to} className={dimension === item.id ? 'selected' : ''} aria-pressed={dimension === item.id} onClick={() => changeDimension(item.id)}>{item.id === 'magazine' ? t('magazine') : item.id === 'relationship' ? t('relationship') : item.label}</button>)}</div>
-      <div className="header-actions">
-        <button className={`icon-button ${searchOpen ? 'selected' : ''}`} aria-label={t('search')} aria-expanded={searchOpen} onClick={() => { setSearchOpen(!searchOpen); setColumnsOpen(false); setDecadesOpen(false) }}><Search size={17} /></button>
+      <div className="axis-controls">
         <div className="columns-control" ref={decadesRef}>
           <button className={`icon-button ${decadesOpen ? 'selected' : ''}`} aria-label={t('decades')} aria-expanded={decadesOpen} onClick={() => { setDecadesOpen(!decadesOpen); setColumnsOpen(false); setSearchOpen(false) }}><Calendar size={17} /></button>
           {decadesOpen && <div className="columns-popover decades-popover">
@@ -225,13 +224,18 @@ export default function Timeline() {
             </div>
           </div>}
         </div>
+        <div className="dimension-switch" role="group" aria-label={t('dimensions')}>{dimensions.filter((item) => item.id !== 'relationship').map((item) => <button key={item.id} disabled={rotation.running && item.id !== rotation.from && item.id !== rotation.to} className={dimension === item.id ? 'selected' : ''} aria-pressed={dimension === item.id} onClick={() => changeDimension(item.id)}>{item.id === 'magazine' ? t('magazine') : item.id === 'relationship' ? t('relationship') : item.label}</button>)}</div>
         <div className="columns-control" ref={columnsRef}>
           <button className={`icon-button ${columnsOpen ? 'selected' : ''}`} aria-label={t('columns')} aria-expanded={columnsOpen} onClick={() => { setColumnsOpen(!columnsOpen); setSearchOpen(false); setDecadesOpen(false) }}><Columns3 size={17} /></button>
           {columnsOpen && <div className="columns-popover">{groups.map((group) => <section key={group.id}><div className="column-group-heading"><button onClick={() => { goToGroup(group.id); setColumnsOpen(false) }}><i style={{ background: group.color }} />{loc.group(group.id, group.label)}</button><button className="icon-button small" aria-label={loc.action(collapsedGroups.has(group.id), loc.group(group.id, group.label))} aria-expanded={!collapsedGroups.has(group.id)} onClick={() => collapseGroup(group.id)}>{collapsedGroups.has(group.id) ? <Plus size={16} /> : <Minus size={16} />}</button></div>{!collapsedGroups.has(group.id) && layout.lanes.filter((l) => l.group === group.id).map((lane) => <button className="column-link" key={lane.id} onClick={() => { const l = samplePolyline(layout.ys, lane.leftXs, viewportCenterY); const r = samplePolyline(layout.ys, lane.rightXs, viewportCenterY); canvas.move({ ...camera, x: size.width / 2 - (l + r) / 2 }); setColumnsOpen(false) }}><span>{loc.lane(lane.id, lane.label, dimension)}</span><small>{lane.count}</small></button>)}</section>)}</div>}
         </div>
+      </div>
+      <div className="header-actions">
+        <button className={`icon-button ${searchOpen ? 'selected' : ''}`} aria-label={t('search')} aria-expanded={searchOpen} onClick={() => { setSearchOpen(!searchOpen); setColumnsOpen(false); setDecadesOpen(false) }}><Search size={17} /></button>
         <button className="zoom-value" aria-label={t('resetZoom')} onClick={() => canvas.zoomTo(1)}>{Math.round(camera.zoom * 100)}<small>%</small></button>
         <button className="icon-button" aria-label={t('reset')} onClick={resetView}><Focus size={17} /></button>
-        <label className="language-switch"><select aria-label={t('language')} value={loc.locale} onChange={(event) => loc.setLocale(event.target.value as Locale)}><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></label>
+        <LanguageMenu />
+        <InfoPanel />
       </div>
     </header>
 

@@ -12,4 +12,4 @@ The catalog collects:
 
 This is an ongoing compilation. Some entries are incomplete, provisional, or disputed; inclusion does not imply a confirmed romantic relationship. Cover images may show a later edition or a collection containing the story.
 
-[Catalog data](data/works/) · [Research notes](data/research.md) · [Corrections to the original list](data/changes.md)
+[Timeline](https://nikukikai.art/GL20C/) · [Catalog data](data/works/) · [Research notes](data/research.md) · [Corrections to the original list](data/changes.md)

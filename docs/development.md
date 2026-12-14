@@ -144,3 +144,5 @@ node scripts/fetch-covers.mjs
 横向平移范围依据源布局的真实折线坐标、卡片宽度、悬停与避让余量生成稳定范围，左右极限留有空隙。切换横轴、折叠、缩放或窗口变更时更新；持续拖动不会用相机相关的动态避让结果反向重算极限，避免震荡。
 
 发布阶段暂时隐藏“关系分类”横轴切换按钮；相关数据、维度定义、布局和切换逻辑保留。默认显示杂志维度，恢复入口只需移除Timeline.tsx中按钮列表对relationship的过滤。本文中的代码和数据路径均相对于仓库根目录。
+
+GitHub Pages发布：`npm run deploy`会先构建，再将dist发布到gh-pages分支。个人信息在data/profile.toml维护；浏览器图标为public/favicon.png和favicon.ico。
