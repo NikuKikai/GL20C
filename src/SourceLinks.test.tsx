@@ -1,9 +1,14 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import SourceLinks, { sourceUrls } from './SourceLinks'
 import Detail from './Detail'
 import { LocaleProvider } from './i18n'
 import { catalog } from './data'
+
+beforeEach(() => {
+  vi.stubGlobal('localStorage', { getItem: () => 'zh', setItem: () => {} })
+})
+afterEach(() => vi.unstubAllGlobals())
 
 describe('field source links', () => {
   it('rejects unsafe URLs, removes duplicates, and keeps evidence order', () => {

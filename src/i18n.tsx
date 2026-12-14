@@ -31,14 +31,23 @@ const groupKeys: Record<string, Message> = { shojo: 'shojo', josei: 'josei', oth
 const LocaleContext = createContext<{ locale: Locale; setLocale: (locale: Locale) => void } | null>(null)
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>(() => {
-    try { const stored = localStorage.getItem('gl20c.language'); if (stored === 'en' || stored === 'ja') return stored } catch { /* Storage can be unavailable in private browsing. */ }
-    return 'zh'
+  const [locale, setCurrentLocale] = useState<Locale>(() => {
+    try { const stored = localStorage.getItem('gl20c.language'); if (stored === 'zh' || stored === 'en' || stored === 'ja') return stored } catch { /* Storage can be unavailable in private browsing. */ }
+    if (typeof navigator !== 'undefined') {
+      for (const language of navigator.languages?.length ? navigator.languages : [navigator.language]) {
+        const primary = language.toLowerCase().split(/[-_]/)[0]
+        if (primary === 'zh' || primary === 'en' || primary === 'ja') return primary
+      }
+    }
+    return 'en'
   })
+  const setLocale = (next: Locale) => {
+    setCurrentLocale(next)
+    try { localStorage.setItem('gl20c.language', next) } catch { /* Keep the manual choice in memory when storage is unavailable. */ }
+  }
   useEffect(() => {
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale
     document.title = messages[locale].title
-    try { localStorage.setItem('gl20c.language', locale) } catch { /* Keep the current language in memory. */ }
   }, [locale])
   return <LocaleContext.Provider value={{ locale, setLocale }}>{children}</LocaleContext.Provider>
 }

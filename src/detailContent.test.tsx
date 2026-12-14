@@ -1,9 +1,14 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Detail from './Detail'
 import { LocaleProvider } from './i18n'
 import { sourceCatalog } from './data'
 import { collectionTitle, relatedLinkGroups } from './detailContent'
+
+beforeEach(() => {
+  vi.stubGlobal('localStorage', { getItem: () => 'zh', setItem: () => {} })
+})
+afterEach(() => vi.unstubAllGlobals())
 
 describe('detail content', () => {
   it('quotes collection names without adding a second pair', () => {
