@@ -145,4 +145,4 @@ node scripts/fetch-covers.mjs
 
 发布阶段暂时隐藏“关系分类”横轴切换按钮；相关数据、维度定义、布局和切换逻辑保留。默认显示杂志维度，恢复入口只需移除Timeline.tsx中按钮列表对relationship的过滤。本文中的代码和数据路径均相对于仓库根目录。
 
-GitHub Pages发布：`npm run deploy`会先构建，再将dist发布到gh-pages分支。个人信息在data/profile.toml维护；浏览器图标为public/favicon.png和favicon.ico。
+GitHub Pages由CI自动发布：push到main后先测试和构建，再直接部署dist；PR只检查。个人信息在data/profile.toml维护；浏览器图标为public/favicon.png和favicon.ico。

@@ -167,6 +167,6 @@ npm.cmd exec --cache .npm-cache vite build
 
 ## 当前状态（2026-12-15）
 
-- gh-pages已接入；当前源码包含顶栏信息面板、居中轴菜单、自定义语言菜单及亮色百合favicon，完整TypeScript／Vite构建通过。最新提交和线上版本以git及部署记录为准。
+- GitHub Pages改为官方Actions自动部署：push到main后测试、构建并发布同一份dist，PR不发布；不再需要本地gh-pages依赖或npm run deploy。Cloudflare继续独立按push构建。最新部署状态以Actions记录为准。
 - 个人资料在data/profile.toml：中日文肉機械、英文NikuKikai，邮箱nikukikai@gmail.com；头像使用用户指定a30.png。
 - 严格TypeScript检查通过。按用户要求移除临时冷构建副本、测试日志及冗余检查文档，不再扩展Cloudflare构建配置。
