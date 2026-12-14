@@ -1,0 +1,64 @@
+# Works in the 1950s.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-001"
+title = "さくら並木"
+author = "高橋真琴"
+start = "1957"
+end = ""
+date_basis = "book"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-001.png"
+cover_source = "https://www.amazon.co.jp/dp/4778030230"
+cover_image_url = "https://m.media-amazon.com/images/I/51Dt1aaYRnL._SY385_.jpg"
+chapters = []
+cover_edition = "完全復刻版「パリー東京」「さくら並木」・小学館クリエイティブ（2006）"
+
+[[works.links]]
+url = "http://supekuri.shop-pro.jp/?pid=152440321"
+label = "すぺくり古本舎"
+category = "shop"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4778030230"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "さくら並木"
+author = "高橋真琴"
+start = "1957"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+summary = "http://supekuri.shop-pro.jp/?pid=152440321, mdrk"
+links = "[\"http://supekuri.shop-pro.jp/?pid=152440321\"]"
+
+[works.debut]
+status = "not_applicable"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "貸本単行本「痛快漫画文庫46」。雑誌連載ではないため初出雑誌号・発売日は該当なし。原表の1957年は暫定保持。2006年復刻版の発売日を初出日には使わない。"
+sources = [ "https://ci.nii.ac.jp/ncid/BA80036920", "https://www.shogakukan.co.jp/books/77803023" ]
+
+[works.sources]
+debut_notes = [ "https://ci.nii.ac.jp/ncid/BA80036920", "https://www.shogakukan.co.jp/books/77803023" ]

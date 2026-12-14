@@ -1,0 +1,1214 @@
+# Works in the 1970s.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-004"
+title = "シークレット・ラブ"
+author = "矢代まさこ"
+start = "1970-11"
+end = ""
+date_basis = "issue"
+magazine = "mag-02"
+magazine_label = "デラックスマーガレット"
+issue_start = "11月冬の号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "シークレット・ラブ"
+summary = ""
+notes = ""
+publication_details = ""
+romance = "O"
+protagonist = "O"
+adult = "X"
+verified = "O"
+scan = "O"
+owned = "O"
+read = "O"
+cover = "covers/work-004.png"
+cover_source = "https://www.amazon.co.jp/dp/B000J8PYR2"
+cover_image_url = "https://m.media-amazon.com/images/I/51EUpsM6+FL._SY445_SX342_ML2_.jpg"
+chapters = []
+cover_edition = "シークレット・ラブ・サンコミックス／矢代まさこ名作シリーズ（1978）"
+
+[[works.links]]
+url = "https://tokami.hatenablog.com/entry/20100718/p1"
+label = "tokami.hatenablog.com"
+category = "review"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B000J8PYR2"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "シークレット・ラブ"
+author = "矢代まさこ"
+start = "1970-11"
+date_basis = "issue"
+magazine = "mag-02"
+magazine_label = "デラックスマーガレット"
+issue_start = "11月冬の号"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1970-11"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "デラックスマーガレット昭和45年11月冬の号。1978年の単行本刊行と区別。実際の発売月日は未確認。"
+sources = [ "https://tokami.hatenablog.com/entry/20100718/p1" ]
+
+[works.sources]
+debut_notes = [ "https://tokami.hatenablog.com/entry/20100718/p1" ]
+start = [ "https://tokami.hatenablog.com/entry/20100718/p1" ]
+issue_start = [ "https://tokami.hatenablog.com/entry/20100718/p1" ]
+magazine_label = [ "https://tokami.hatenablog.com/entry/20100718/p1" ]
+
+[[works]]
+id = "work-005"
+title = "マリア"
+author = "上村一夫"
+start = "1971-09"
+end = "1972"
+date_basis = "issue"
+magazine = "mag-28"
+magazine_label = "漫画アクション"
+issue_start = "1971年9月2日号"
+issue_end = ""
+volumes = "2"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "?"
+protagonist = "X"
+adult = "X"
+verified = "X"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-005.png"
+cover_source = "https://www.amazon.co.jp/dp/B00AOJIEC8"
+cover_image_url = "https://m.media-amazon.com/images/I/713jIWpzrDL._SY385_.jpg"
+chapters = []
+cover_edition = "マリア 上・マンガの金字塔／グループ・ゼロ・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B00AOJIEC8"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "マリア"
+author = "上村一夫"
+start = "1971"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1971-09-02"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作者公式の作品情報で初出誌と開始号を確認。9月2日は号標日であり、発売日としては採用しない。"
+sources = [ "https://kamimurakazuo.com/book/maria/" ]
+
+[works.sources]
+debut_notes = [ "https://kamimurakazuo.com/book/maria/" ]
+start = [ "https://kamimurakazuo.com/book/maria/" ]
+issue_start = [ "https://kamimurakazuo.com/book/maria/" ]
+magazine_label = [ "https://kamimurakazuo.com/book/maria/" ]
+
+[[works]]
+id = "work-006"
+title = "白い部屋のふたり"
+author = "山岸凉子"
+start = "1971-02"
+end = ""
+date_basis = "issue"
+magazine = "mag-27"
+magazine_label = "りぼんコミック"
+issue_start = "1971年2月号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "白い部屋のふたり"
+summary = ""
+notes = "blog blog\n雑誌　「クレア」　の1992年9月号のＴＨＥ少女マンガ！！特集のインタビュー中で、作者　山岸　凉子氏　がちょっと触れています。\nあれもね、実は、男同士のつもりで描いたんですよ。ネーム　(映画で言う絵コンテ)　の段階ではオトコだったが、編集部のＯＫが貰えず女同士にしてやっとＯＫが出たとかどこかで言っていたと思います。\n昔からハッピーエンドが少ない作家さんですね。"
+publication_details = ""
+romance = "O"
+protagonist = "O"
+adult = "X"
+verified = "O"
+scan = "あり"
+owned = "O"
+read = "O"
+cover = "covers/work-006.png"
+cover_source = "https://goido.himegimi.jp/comics/HC-20.html"
+cover_image_url = "https://goido.himegimi.jp/comics/images/HC_20_cover.jpg"
+chapters = []
+cover_edition = "白い部屋のふたり・花とゆめコミックス再刊版（1975）"
+
+[[works.links]]
+url = "https://frostmoon.sakura.ne.jp/diary/archives/5394"
+label = "Frost Moon Project"
+category = "review"
+
+[works.original]
+title = "白い部屋のふたり"
+author = "山岸凉子"
+start = "1971-02"
+date_basis = "issue"
+magazine = "mag-08"
+magazine_label = "りぼん"
+issue_start = "2"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1971-02"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "原表の「りぼん」を「りぼんコミック」に修正。古書店の1971/02/01は号標日との区別がつかないため実売日には採用しない。"
+sources = [ "https://mangaseek.net/work/61301.html", "https://frostmoon.sakura.ne.jp/diary/archives/5394", "https://www.suruga-ya.jp/product/detail/ZNAWO29690" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/61301.html", "https://frostmoon.sakura.ne.jp/diary/archives/5394", "https://www.suruga-ya.jp/product/detail/ZNAWO29690" ]
+start = [ "https://mangaseek.net/work/61301.html" ]
+issue_start = [ "https://mangaseek.net/work/61301.html" ]
+magazine_label = [ "https://mangaseek.net/work/61301.html" ]
+author = [ "https://goido.himegimi.jp/comics/HC-20.html" ]
+
+[[works]]
+id = "work-007"
+title = "ふたりぽっち"
+author = "池田理代子"
+start = "1971"
+end = ""
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "23"
+issue_end = "27"
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = "blog"
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = "電子あり"
+owned = "O"
+read = "O"
+cover = "covers/work-007.png"
+cover_source = "https://www.amazon.co.jp/dp/B0719W9P22"
+cover_image_url = "https://m.media-amazon.com/images/I/9139j9dMCiL._SY385_.jpg"
+chapters = []
+cover_edition = "ふたりぽっち・フェアベルコミックス・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B0719W9P22"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "ふたりぼっち"
+author = "池田理代子"
+start = "1971"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "23"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1971"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "題名は「ふたりぽっち」。原表の濁点を半濁点に修正。週刊マーガレット1971年23〜27号。1971/10/20は単行本の日付であり初出には使わない。実際の発売月日は未確認。"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841" ]
+
+[works.sources]
+debut_notes = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841" ]
+start = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+issue_start = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+magazine_label = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+title = [ "https://www.suruga-ya.com/ja/product/502012841" ]
+
+[[works]]
+id = "work-008"
+title = "摩耶の葬列"
+author = "一条ゆかり"
+start = "1972-07"
+end = ""
+date_basis = "issue"
+magazine = "mag-08"
+magazine_label = "りぼん"
+issue_start = "1972年7月号 別冊付録"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "摩耶の葬列"
+summary = "夏の別荘で一家に相次ぐ死と、謎めいた少女マヤ。レイナはマヤに惹かれながら、家族をめぐる秘密に近づいていく。"
+notes = "blog\n巻末の著者インタビューによると\n当初横溝正史系のミステリーを構想し最後まで考えてみたところ描きたくないようなじめじめした話になったので“ちょっとレズビアンっぽい話”にしてみた"
+publication_details = ""
+romance = "?"
+protagonist = "O"
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-008.png"
+cover_source = "https://mangal-db.com/manga/maya-no-souretsu"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0861/08618393.jpg?_ex=200x200"
+links = []
+chapters = []
+
+[works.original]
+title = "摩耶の葬列"
+author = "一条ゆかり"
+start = "1972-07"
+date_basis = "issue"
+magazine = "mag-08"
+magazine_label = "りぼん"
+issue_start = "7別冊ふろく"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1972-07"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "付録の現物商品情報で掲載号を確認。商品欄の1972/07/01は実売日と断定しない。"
+sources = [ "https://www.suruga-ya.jp/product/detail/WO11107" ]
+
+[works.sources]
+debut_notes = [ "https://www.suruga-ya.jp/product/detail/WO11107" ]
+start = [ "https://www.suruga-ya.jp/product/detail/WO11107" ]
+issue_start = [ "https://www.suruga-ya.jp/product/detail/WO11107" ]
+magazine_label = [ "https://www.suruga-ya.jp/product/detail/WO11107" ]
+summary = [ "https://mangal-db.com/manga/maya-no-souretsu" ]
+
+[[works]]
+id = "work-009"
+title = "ベルサイユのばら"
+author = "池田理代子"
+start = "1972-04"
+end = "1973"
+date_basis = "release"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "1972年21号（5月21日号）"
+issue_end = ""
+volumes = "10"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "？"
+protagonist = "X"
+adult = "X"
+verified = "O"
+scan = "あり"
+owned = "O"
+read = "O"
+cover = "covers/work-009.png"
+cover_source = "https://mangal-db.com/manga/onii-sama-e"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1062/9784088501062_1_2.jpg?_ex=300x300"
+links = []
+chapters = []
+
+[works.original]
+title = "ベルサイユのばら"
+author = "池田理代子"
+start = "1972"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = ""
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1972-05-21"
+release_date = "1972-04"
+checked_at = "2026-12-13"
+notes = "集英社公式の連載期間が1972年4月開始と明記。号標の5月21日と実売月を区別。日までは確認できていない。"
+sources = [ "https://www.shueisha.co.jp/pickup/10362/", "https://mangaseek.net/work/562.html", "https://teapot.lib.ocha.ac.jp/record/40849/files/p.26-33.pdf" ]
+
+[works.sources]
+debut_notes = [ "https://www.shueisha.co.jp/pickup/10362/", "https://mangaseek.net/work/562.html", "https://teapot.lib.ocha.ac.jp/record/40849/files/p.26-33.pdf" ]
+start = [ "https://www.shueisha.co.jp/pickup/10362/" ]
+issue_start = [ "https://mangaseek.net/work/562.html", "https://teapot.lib.ocha.ac.jp/record/40849/files/p.26-33.pdf" ]
+magazine_label = [ "https://mangaseek.net/work/562.html", "https://teapot.lib.ocha.ac.jp/record/40849/files/p.26-33.pdf" ]
+release_date = [ "https://www.shueisha.co.jp/pickup/10362/" ]
+
+[[works]]
+id = "work-010"
+title = "ゆれる早春"
+author = "池田理代子"
+start = "1973"
+end = ""
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "21"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-010.png"
+cover_source = "https://www.amazon.co.jp/dp/B00IHRNJJW"
+cover_image_url = "https://m.media-amazon.com/images/I/71nAEvizhkL._SY385_.jpg"
+chapters = []
+cover_edition = "ゆれる早春・フェアベルコミックス・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B00IHRNJJW"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "ゆれる早春"
+author = "池田理代子"
+start = "1973"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "21"
+
+[works.debut]
+status = "partial"
+issue_date = "1973"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作品と1973年掲載は独立資料で確認。原表の開始21号については現物目次・発売日を引き続き確認する。"
+sources = [ "https://mangaseek.net/work/66692.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/66692.html" ]
+
+[[works]]
+id = "work-011"
+title = "アリエスの乙女たち"
+author = "里中満智子"
+start = "1973"
+end = ""
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = "1973年33号"
+issue_end = ""
+volumes = "8"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-011.png"
+cover_source = "https://www.amazon.co.jp/dp/B0H61QQ5Z6"
+cover_image_url = "https://m.media-amazon.com/images/I/71KwAC7CxwL._SY385_.jpg"
+chapters = []
+cover_edition = "アリエスの乙女たち 第1巻・コルク・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B0H61QQ5Z6"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "アリエスの乙女たち"
+author = "里中満智子"
+start = "1973"
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1973"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作家作品リストと小学館デジタル大辞泉プラスが開始33号で一致。実際の発売月日は未確認。"
+sources = [ "https://blog-imgs-174.fc2.com/s/a/t/satonakamachiko/20240501121749d31.html", "https://kotobank.jp/word/ありえすの乙女たち-693227" ]
+
+[works.sources]
+debut_notes = [ "https://blog-imgs-174.fc2.com/s/a/t/satonakamachiko/20240501121749d31.html", "https://kotobank.jp/word/ありえすの乙女たち-693227" ]
+start = [ "https://blog-imgs-174.fc2.com/s/a/t/satonakamachiko/20240501121749d31.html" ]
+issue_start = [ "https://blog-imgs-174.fc2.com/s/a/t/satonakamachiko/20240501121749d31.html" ]
+magazine_label = [ "https://blog-imgs-174.fc2.com/s/a/t/satonakamachiko/20240501121749d31.html" ]
+
+[[works]]
+id = "work-012"
+title = "青い鳥飛ばそ!"
+author = "福原ヒロ子"
+start = "1973"
+end = "1973"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "28"
+issue_end = "43"
+volumes = "2"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-012.png"
+cover_source = "https://www.amazon.co.jp/dp/B00007CFSI"
+cover_image_url = "https://m.media-amazon.com/images/I/91TvZfcwmlL._SX445_.jpg"
+chapters = []
+cover_edition = "青い鳥飛ばそ! 第1巻「愛と憎しみの出会いの巻」・セブンティーンコミックス／集英社（2冊セット画像の左側）"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B00007CFSI"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "青い鳥飛ばそ!"
+author = "福原ヒロ子"
+start = "1973"
+end = "1973"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "28"
+issue_end = "43"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作品と作者は書誌・作家紹介で確認。原表の1973年28号開始は独立した初出目次が見つからず暫定保持。"
+sources = [ "https://bgm.tv/person/39080" ]
+
+[works.sources]
+debut_notes = [ "https://bgm.tv/person/39080" ]
+
+[[works]]
+id = "work-013"
+title = "花のようなリリベット"
+author = "わたなべまさこ"
+start = "1973"
+end = "1974"
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = "1973年50号"
+issue_end = "2"
+volumes = "短"
+chapter_count = ""
+collection = "花のようなリリベット"
+summary = "寄宿学校の少女エンジェルは、美しい転入生リリベットに心を奪われる。その出会いの後、学園には不穏な出来事が起こり始める。"
+notes = ""
+publication_details = ""
+romance = "O"
+protagonist = "O"
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-013.png"
+cover_source = "https://mangal-db.com/manga/hana-no-youna-lilibeth"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5167/2000012265167.jpg?_ex=300x300"
+chapters = []
+
+[[works.links]]
+url = "http://frostmoon.sakura.ne.jp/diary/archives/1780"
+label = "Frost Moon Project"
+category = "review"
+
+[works.original]
+title = "花のようなリリベット"
+author = "わたなべまさこ"
+start = "1973"
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = "50"
+summary = "http://frostmoon.sakura.ne.jp/diary/archives/1780"
+links = "[\"http://frostmoon.sakura.ne.jp/diary/archives/1780\"]"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1973"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "明治大学米沢嘉博記念図書館の展示資料が1973年50号開始と明記。実際の発売月日は未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/archives/exh-kaikimanga/exh-kaikimanga_archive_0.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/archives/exh-kaikimanga/exh-kaikimanga_archive_0.html" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/archives/exh-kaikimanga/exh-kaikimanga_archive_0.html" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/archives/exh-kaikimanga/exh-kaikimanga_archive_0.html" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/archives/exh-kaikimanga/exh-kaikimanga_archive_0.html" ]
+summary = [ "https://mangal-db.com/manga/hana-no-youna-lilibeth" ]
+
+[[works]]
+id = "work-014"
+title = "従姉ヴァレリア"
+author = "福原ヒロ子"
+start = "1974"
+end = "1974"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "7"
+issue_end = "21"
+volumes = "2"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-014.png"
+cover_source = "https://www.amazon.co.jp/dp/B01EQOZ3CK"
+cover_image_url = "https://m.media-amazon.com/images/I/91CyvhXMrvL._SY425_.jpg"
+chapters = []
+cover_edition = "従姉ヴァレリア 第1巻・ホラーM／ぶんか社・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01EQOZ3CK"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "従姉ヴァレリア"
+author = "福原ヒロ子"
+start = "1974"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "7"
+
+[works.debut]
+status = "conflict"
+issue_date = "1974"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "原表の7号とBangumiの1号が不一致。同名短編と後続編を含む単行本の混同が疑われるが、確定資料がないため原表の7号を暫定保持。発売月は推定しない。"
+sources = [ "https://bgm.tv/subject/360111", "https://eshita.jp/comics/shueisha/stc001/index.html" ]
+
+[works.sources]
+debut_notes = [ "https://bgm.tv/subject/360111", "https://eshita.jp/comics/shueisha/stc001/index.html" ]
+
+[[works]]
+id = "work-015"
+title = "おにいさまへ…"
+author = "池田理代子"
+start = "1974"
+end = "1974"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "12"
+issue_end = "39"
+volumes = "3"
+chapter_count = ""
+collection = ""
+summary = "女子校に入学した奈々子は、選ばれた生徒だけの組織「ソロリティ」に推薦される。周囲の反感や少女たちとの複雑な関係に向き合う学園ドラマ。"
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-015.png"
+cover_source = "https://mangal-db.com/manga/onii-sama-e"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2120/2000002272120.jpg?_ex=300x300"
+links = []
+chapters = []
+
+[works.original]
+title = "おにいさまへ…"
+author = "池田理代子"
+start = "1974"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "12"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1974"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1974年12号開始を確認。12号を12月とは解釈しない。実際の発売月日は未確認。"
+sources = [ "https://www.yominoma.jp/details/544", "https://www.cdjapan.co.jp/product/PIBA-3140" ]
+
+[works.sources]
+debut_notes = [ "https://www.yominoma.jp/details/544", "https://www.cdjapan.co.jp/product/PIBA-3140" ]
+start = [ "https://www.yominoma.jp/details/544" ]
+issue_start = [ "https://www.yominoma.jp/details/544" ]
+magazine_label = [ "https://www.yominoma.jp/details/544" ]
+summary = [ "https://mangal-db.com/manga/onii-sama-e" ]
+
+[[works]]
+id = "work-016"
+title = "裸足のメイ"
+author = "福原ヒロ子"
+start = "1974"
+end = "1974"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "31"
+issue_end = "43"
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-016.png"
+cover_source = "https://www.amazon.co.jp/dp/B0105ZQSZ0"
+cover_image_url = "https://m.media-amazon.com/images/I/A1ug3l13BcL._SY385_.jpg"
+chapters = []
+cover_edition = "裸足のメイ・ぶんか社コミックス・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B0105ZQSZ0"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "裸足のメイ"
+author = "福原ヒロ子"
+start = "1974"
+end = "1974"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "31"
+issue_end = "43"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "週刊セブンティーン掲載を確認。現在の電子配信レーベル「ホラーM」は初出誌とは扱わない。1974年31号開始と発売日は未確認。"
+sources = [ "https://www.yominoma.jp/details/5623", "https://mediaarts-db.artmuseums.go.jp/id/C280150" ]
+
+[works.sources]
+debut_notes = [ "https://www.yominoma.jp/details/5623", "https://mediaarts-db.artmuseums.go.jp/id/C280150" ]
+magazine_label = [ "https://www.yominoma.jp/details/5623" ]
+
+[[works]]
+id = "work-017"
+title = "天使の園"
+author = "庄司陽子"
+start = "1975-06"
+end = ""
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = "6月25日号増刊"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "愛のあらし"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-017.png"
+cover_source = "https://ebookstore.sony.jp/title/00548172/"
+cover_image_url = "https://ebookstore.sony.jp/photo/BT00005481/BT000054817200100101_XLARGE.jpg"
+chapters = []
+cover_edition = "収録短編集「愛のあらし」・講談社電子版"
+
+[[works.links]]
+url = "https://ebookstore.sony.jp/title/00548172/"
+label = "Reader Store"
+category = "shop"
+
+[works.original]
+title = "天使の園"
+author = "庄司陽子"
+start = "1975-06"
+end = ""
+date_basis = "issue"
+magazine = "mag-11"
+magazine_label = "週刊少女フレンド"
+issue_start = "6月25日号増刊"
+issue_end = ""
+chapter_count = ""
+collection = "愛のあらし"
+summary = "悪役として院長とルームメイトで「同性愛」登場"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "電子書店の版元紹介で「愛のあらし」に対象短編「天使の園」が収録されることを確認。同じ本の表題作の初出と対象短編の初出は別で、原表の1975年6月25日号増刊は未確認。"
+sources = [ "https://ebookstore.sony.jp/title/00548172/" ]
+
+[works.sources]
+debut_notes = [ "https://ebookstore.sony.jp/title/00548172/" ]
+collection = [ "https://ebookstore.sony.jp/title/00548172/" ]
+
+[[works]]
+id = "work-018"
+title = "聖アリス帝国"
+author = "美内すずえ"
+start = "1976-07"
+end = "1978"
+date_basis = "release"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1976年9月号（創刊号）"
+issue_end = "7、8"
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "O"
+protagonist = "X"
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-018.png"
+cover_source = "https://mangal-db.com/manga/saint-alice-teikoku"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3623/9784592883623.gif?_ex=200x200"
+links = []
+chapters = []
+cover_edition = "美内すずえ傑作選2・白泉社文庫（1996）"
+
+[works.original]
+title = "聖アリス帝国"
+author = "美内すずえ"
+start = "1976-01"
+date_basis = "issue"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1"
+summary = "コメディ。变化（へんげ）は主人公に恋。裸に赤面する場面ある。男装モチーフ。主人公は男装の变化すき（正体知らず）。"
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1976-09"
+release_date = "1976-07-28"
+checked_at = "2026-12-13"
+notes = "LaLa創刊1976年9月号に第一話「空飛ぶ黄色いリンゴ」を掲載。白泉社公式発表が創刊日1976年7月28日を確認。原表の1月号を修正。"
+sources = [ "https://comich.vivian.jp/mg/lala/1976/lala197609.php", "https://mangaseek.net/work/6880.html", "https://ndlsearch.ndl.go.jp/books/R100000002-I000000029087", "https://prtimes.jp/main/html/rd/p/000001568.000046848.html" ]
+
+[works.sources]
+debut_notes = [ "https://comich.vivian.jp/mg/lala/1976/lala197609.php", "https://mangaseek.net/work/6880.html", "https://ndlsearch.ndl.go.jp/books/R100000002-I000000029087", "https://prtimes.jp/main/html/rd/p/000001568.000046848.html" ]
+start = [ "https://prtimes.jp/main/html/rd/p/000001568.000046848.html" ]
+issue_start = [ "https://comich.vivian.jp/mg/lala/1976/lala197609.php" ]
+magazine_label = [ "https://comich.vivian.jp/mg/lala/1976/lala197609.php" ]
+release_date = [ "https://prtimes.jp/main/html/rd/p/000001568.000046848.html" ]
+
+[[works]]
+id = "work-019"
+title = "孔雀の微笑"
+author = "イケスミチエコ"
+start = "1976"
+end = "1977"
+date_basis = "issue"
+magazine = "mag-01"
+magazine_label = "月刊プリンセス"
+issue_start = ""
+issue_end = ""
+volumes = "3"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-019.png"
+cover_source = "https://www.amazon.co.jp/dp/B00HWMWPSE"
+cover_image_url = "https://m.media-amazon.com/images/I/81PGZ+rW8ML._SY425_.jpg"
+chapters = []
+cover_edition = "孔雀の微笑 第1巻・オフィス漫・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B00HWMWPSE"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "孔雀の微笑"
+author = "イケスミチエコ"
+start = "1976"
+date_basis = "issue"
+magazine = "mag-01"
+magazine_label = "月刊プリンセス"
+issue_start = ""
+
+[works.debut]
+status = "partial"
+issue_date = "1976"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1976年プリンセス掲載は確認できるが、4月号の目次だけでは開始号と断定できない。開始号・発売日は未確認。"
+sources = [ "https://www.yominoma.jp/details/8126", "https://jp.mercari.com/shops/product/2JQbPodSSiFSHTrJVf3axR" ]
+
+[works.sources]
+debut_notes = [ "https://www.yominoma.jp/details/8126", "https://jp.mercari.com/shops/product/2JQbPodSSiFSHTrJVf3axR" ]
+
+[[works]]
+id = "work-020"
+title = "アーちゃんの思い人"
+author = "篠有紀子"
+start = "1978-05"
+end = ""
+date_basis = "release"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1978年7月号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "フレッシュグリーンの季節"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-020.png"
+cover_source = "https://goido.himegimi.jp/comics/HC-177.html"
+cover_image_url = "https://goido.himegimi.jp/comics/images/HC_177_cover.jpg"
+links = []
+chapters = []
+cover_edition = "収録短編集「フレッシュグリーンの季節」・花とゆめコミックス"
+
+[works.original]
+title = "アーちゃんの思い人"
+author = "篠有紀子"
+start = "1978-07"
+date_basis = "issue"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "7"
+summary = "kindle"
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1978-07"
+release_date = "1978-05-24"
+checked_at = "2026-12-13"
+notes = "期次目次で作品と明示された発売日を確認。収録短編集は別作品の表題。"
+sources = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php", "https://comich.vivian.jp/cr/sa/shino_yukiko.php", "https://manba.co.jp/themes/161662" ]
+
+[works.sources]
+debut_notes = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php", "https://comich.vivian.jp/cr/sa/shino_yukiko.php", "https://manba.co.jp/themes/161662" ]
+start = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php" ]
+issue_start = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php" ]
+magazine_label = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php" ]
+release_date = [ "https://comich.vivian.jp/mg/lala/1978/lala197807.php" ]
+collection = [ "https://goido.himegimi.jp/comics/HC-177.html" ]
+
+[[works]]
+id = "work-021"
+title = "真紅に燃ゆ"
+author = "福原ヒロ子"
+start = "1979"
+end = "1979"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "19"
+issue_end = "53"
+volumes = "2"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-021.png"
+cover_source = "https://www.amazon.co.jp/dp/B01EQOZ3SO"
+cover_image_url = "https://m.media-amazon.com/images/I/91Z0QVZH+LL._SY385_.jpg"
+chapters = []
+cover_edition = "真紅に燃ゆ 第1巻・ホラーM／ぶんか社・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01EQOZ3SO"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "真紅に燃ゆ"
+author = "福原ヒロ子"
+start = "1979"
+end = "1979"
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "19"
+issue_end = "53"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1979年7月24日号の現物出品に掲載を確認。ただし途中の掲載号であり、原表の開始19号の根拠にはしない。実売日は未確認。"
+sources = [ "https://jp.mercari.com/item/m95784282484", "https://mediaarts-db.artmuseums.go.jp/id/C280156" ]
+
+[works.sources]
+debut_notes = [ "https://jp.mercari.com/item/m95784282484", "https://mediaarts-db.artmuseums.go.jp/id/C280156" ]
+magazine_label = [ "https://jp.mercari.com/item/m95784282484" ]
+
+[[works]]
+id = "work-022"
+title = "アルトの声の少女"
+author = "篠有紀子"
+start = "1979-09"
+end = "1980-12"
+date_basis = "release"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1979年11月号"
+issue_end = "12"
+volumes = "3"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = "X"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-022.png"
+cover_source = "https://goido.himegimi.jp/comics/HC-203.html"
+cover_image_url = "https://goido.himegimi.jp/comics/images/HC_203_cover.jpg"
+links = []
+chapters = []
+cover_edition = "アルトの声の少女 1・花とゆめコミックス"
+
+[works.original]
+title = "アルトの声の少女"
+author = "篠有紀子"
+start = "1979-04"
+date_basis = "issue"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "4"
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1979-11"
+release_date = "1979-09-22"
+checked_at = "2026-12-13"
+notes = "原表の1979年4月号は「フレッシュグリーンの季節」の開始号。対象作「アルトの声の少女」第一話は同年11月号。期次目次の発売日を採用。"
+sources = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php", "https://comich.vivian.jp/cr/sa/shino_yukiko.php" ]
+
+[works.sources]
+debut_notes = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php", "https://comich.vivian.jp/cr/sa/shino_yukiko.php" ]
+start = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php" ]
+issue_start = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php" ]
+magazine_label = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php" ]
+release_date = [ "https://comich.vivian.jp/mg/lala/1979/lala197911.php" ]
+
+[[works]]
+id = "work-023"
+title = "ひぐらしの森"
+author = "内田善美"
+start = "1979-08"
+end = ""
+date_basis = "issue"
+magazine = "mag-04"
+magazine_label = "ぶ～け"
+issue_start = "8"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-023.png"
+cover_source = "https://www.amazon.co.jp/dp/4088600029"
+cover_image_url = "https://m.media-amazon.com/images/I/41Apu1fOfgL.jpg"
+chapters = []
+cover_edition = "ひぐらしの森・ぶーけコミックス／集英社"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4088600029"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "ひぐらしの森"
+author = "内田善美"
+start = "1979-08"
+date_basis = "issue"
+magazine = "mag-04"
+magazine_label = "ぶ～け"
+issue_start = "8"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1979-08"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "単行本初出表示の転記と作品リストで1979年8月号を確認。実際の発売月日は未確認。"
+sources = [ "https://www.ne.jp/asahi/workshop/ginkichi/list1.html", "https://leonocusto.blog66.fc2.com/blog-entry-573.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.ne.jp/asahi/workshop/ginkichi/list1.html", "https://leonocusto.blog66.fc2.com/blog-entry-573.html" ]
+start = [ "https://www.ne.jp/asahi/workshop/ginkichi/list1.html" ]
+issue_start = [ "https://www.ne.jp/asahi/workshop/ginkichi/list1.html" ]
+magazine_label = [ "https://www.ne.jp/asahi/workshop/ginkichi/list1.html" ]
+
+[[works]]
+id = "work-024"
+title = "スキャンダルムーンは夜の夢"
+author = "森川久美"
+start = "1979-06"
+end = ""
+date_basis = "release"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1979年8月号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "レヴァンテの黒太子"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-024.png"
+cover_source = "https://www.yodobashi.com/product/100000009002596997/"
+cover_image_url = "https://image.yodobashi.com/product/100/000/009/002/596/997/100000009002596997_10204.jpg"
+chapters = []
+cover_edition = "スキャンダルムーンは夜の夢・竹書房文庫 MC1（書影の外側白余白を除去）"
+
+[[works.links]]
+url = "https://www.yodobashi.com/product/100000009002596997/"
+label = "ヨドバシ"
+category = "shop"
+
+[works.original]
+title = "スキャンダルムーンは夜の夢"
+author = "森川久美"
+start = "1979-08"
+date_basis = "issue"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "8"
+summary = "http://www1.linkclub.or.jp/~mya/books/bunko.htm"
+links = "[\"http://www1.linkclub.or.jp/~mya/books/bunko.htm\"]"
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1979-08"
+release_date = "1979-06-23"
+checked_at = "2026-12-13"
+notes = "期次目次の発売日を採用。初出表記は「スキャンダル・ムーンは夜の夢」、ヴァレンチーノシリーズ第1作。"
+sources = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php", "https://comich.vivian.jp/cr/ma/morikawa_kumi.php" ]
+
+[works.sources]
+debut_notes = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php", "https://comich.vivian.jp/cr/ma/morikawa_kumi.php" ]
+start = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php" ]
+issue_start = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php" ]
+magazine_label = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php" ]
+release_date = [ "https://comich.vivian.jp/mg/lala/1979/lala197908.php" ]
+collection = [ "https://comich.vivian.jp/cr/ma/morikawa_kumi.php" ]

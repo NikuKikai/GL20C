@@ -1,0 +1,155 @@
+checked_at = "2026-12-14"
+note = "Corrective source review; precise paths and rejected candidates are recorded in cover-recheck.md."
+
+[[covers]]
+id = "work-055"
+title = "イヴたちの午後"
+collection = "綺麗"
+page = "http://blog.livedoor.jp/yuri_amagasa/archives/50350499.html"
+image = "https://livedoor.blogimg.jp/yuri_amagasa/imgs/6/6/664482a6.jpg?blog_id=123901"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-056"
+title = "GIRLS"
+collection = "綺麗"
+page = "http://blog.livedoor.jp/yuri_amagasa/archives/50350499.html"
+image = "https://livedoor.blogimg.jp/yuri_amagasa/imgs/6/6/664482a6.jpg?blog_id=123901"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-058"
+title = "ありみっくす"
+collection = ""
+page = "https://www.amazon.co.jp/dp/4894210193"
+image = "https://m.media-amazon.com/images/I/71qlhfTqs0L._SY385_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-080"
+title = "にくらしいあなたへ"
+collection = "にくらしいあなたへ"
+page = "https://www.amazon.co.jp/dp/4898294146"
+image = "https://m.media-amazon.com/images/I/51hqj8-6OzL._SY342_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-109"
+title = "時が許す夢の罪"
+collection = "にくらしいあなたへ"
+page = "https://www.amazon.co.jp/dp/4898294146"
+image = "https://m.media-amazon.com/images/I/51hqj8-6OzL._SY342_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-072"
+title = "続けるためのいくつかの方法"
+collection = "最後の初恋"
+page = "https://www.amazon.co.jp/dp/4906011136"
+image = "https://m.media-amazon.com/images/I/41X7jS7CURL.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-083"
+title = "First Kiss"
+collection = ""
+page = "https://www.amazon.co.jp/dp/4812604389"
+image = "https://m.media-amazon.com/images/I/51hhGXy4T1L._SY445_SX342_ML2_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-086"
+title = "リベルラ"
+collection = ""
+page = "https://www.amazon.co.jp/dp/4807831119"
+image = "https://m.media-amazon.com/images/I/51HBaey1hkL._SY445_SX342_ML2_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-088"
+title = "メア"
+collection = ""
+page = "https://fuyuri.seesaa.net/article/MilkMorinaga-Mare.html"
+image = "https://fuyuri.up.seesaa.net/image/MilkMorinaga_mare-1.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-089"
+title = "電波ブギ 1,2"
+collection = "MILK SHELL"
+page = "https://www.amazon.co.jp/dp/487734568X"
+image = "https://m.media-amazon.com/images/I/514Wp0tpoeL._SY342_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-090"
+title = "綺蹟御殿"
+collection = ""
+page = "https://www.amazon.co.jp/dp/4872872851"
+image = "https://m.media-amazon.com/images/I/51ebrnNGdIL._SY342_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-092"
+title = "上級生"
+collection = "Sweet & Bitter"
+page = "https://www.amazon.co.jp/dp/4773005521"
+image = "https://m.media-amazon.com/images/I/51KqUx2h4wL._SY385_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-096"
+title = "恋愛物語"
+collection = "地下鉄の風に吹かれて"
+page = "https://www.amazon.co.jp/dp/4396763441"
+image = "https://m.media-amazon.com/images/I/415TMfYAt2L._SY342_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-100"
+title = "エスケープ"
+collection = ""
+page = "https://www.amazon.co.jp/dp/4883321940"
+image = "https://m.media-amazon.com/images/I/51Y3nK6yXfL._SY385_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-104"
+title = "ガールズ・ガーデン"
+collection = ""
+page = "https://ecs.toranoana.jp/tora/ec/item/200001249418/"
+image = "https://ecdnimg.toranoana.jp/ec/img/20/0001/24/94/200001249418-1p.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-112"
+title = "初恋　～ういらぶ～"
+collection = ""
+page = "https://www.amazon.co.jp/dp/B01ERBQ5PG"
+image = "https://m.media-amazon.com/images/I/41vCrEOCvPL._SY445_SX342_ML2_.jpg"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"
+
+[[covers]]
+id = "work-113"
+title = "バージンショック"
+collection = ""
+page = "https://r18.mangaz.com/series/detail/67671"
+image = "https://mangaz-books.j-comi.jp/Books/67/67671/cover1716818108.webp"
+result = "adopted_after_visual_review"
+checked_at = "2026-12-14"

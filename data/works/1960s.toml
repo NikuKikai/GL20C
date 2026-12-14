@@ -1,0 +1,121 @@
+# Works in the 1960s.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-002"
+title = "ふたりの花物語"
+author = "竹本みつる"
+start = "1963-05"
+end = ""
+date_basis = "issue"
+magazine = "mag-08"
+magazine_label = "りぼん"
+issue_start = "1963年5月号 別冊付録"
+issue_end = ""
+volumes = ""
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "X"
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = "O"
+cover = "covers/work-002.png"
+cover_source = "https://ameblo.jp/manga-bookshelf/image-12450874907-15095113243.html"
+cover_image_url = "https://stat.ameba.jp/user_images/20220330/09/manga-bookshelf/a7/26/j/o0788108615095113243.jpg?caw=1125"
+chapters = []
+cover_edition = "ふたりの花物語・竹本みつる・ブログ掲載の書影（紫色装丁）"
+
+[[works.links]]
+url = "https://ameblo.jp/manga-bookshelf/entry-12450874907.html"
+label = "manga-bookshelf"
+category = "review"
+
+[works.original]
+title = "ふたりの花物語"
+author = "竹本みつる"
+start = "1963"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+summary = "https://ameblo.jp/manga-bookshelf/entry-12450874907.html"
+links = "[\"https://ameblo.jp/manga-bookshelf/entry-12450874907.html\"]"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1963-05"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1963年5月号付録版を対象とする。同名の貸本単行本とは描き直しの別版。実際の発売月日は未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/exh_shoujomanga/gallery.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/exh_shoujomanga/gallery.html" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/exh_shoujomanga/gallery.html" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/exh_shoujomanga/gallery.html" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/exh_shoujomanga/gallery.html" ]
+
+[[works]]
+id = "work-003"
+title = "ガラスの城"
+author = "わたなべまさこ"
+start = "1969-01"
+end = "1970"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = "1969年3号（1月26日号）"
+issue_end = ""
+volumes = "8"
+chapter_count = ""
+collection = ""
+summary = "イギリスで貧しく暮らす姉妹。姉が貴族の娘であると知った妹は、その身分を奪おうとする。"
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-003.png"
+cover_source = "https://mangal-db.com/manga/garasu-no-shiro"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1812/9784834271812.jpg?_ex=300x300"
+links = []
+chapters = []
+
+[works.original]
+title = "ガラスの城"
+author = "わたなべまさこ"
+start = "1969"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット"
+issue_start = ""
+end = "1970"
+issue_end = ""
+chapter_count = ""
+collection = ""
+summary = "kindle ari, suruga:3100"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1969-01-26"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作家作品目録で開始3号の号標日1月26日を確認。発売日は未確認であり、1969年1月の実売とは断定しない。"
+sources = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html", "https://kotobank.jp/word/がらすの城-3225724" ]
+
+[works.sources]
+debut_notes = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html", "https://kotobank.jp/word/がらすの城-3225724" ]
+start = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+issue_start = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+magazine_label = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+summary = [ "https://mangal-db.com/manga/garasu-no-shiro" ]

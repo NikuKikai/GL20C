@@ -1,0 +1,281 @@
+# Actual first-pass queries submitted to both stores; source candidates were verified separately.
+checked_at = "2026-12-14"
+
+[[attempts]]
+ids = [ "work-047" ]
+query = "唇 花村えい子"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E5%94%87%20%E8%8A%B1%E6%9D%91%E3%81%88%E3%81%84%E5%AD%90"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E5%94%87%20%E8%8A%B1%E6%9D%91%E3%81%88%E3%81%84%E5%AD%90"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-047: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-049" ]
+query = "赤 奥浩哉"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E8%B5%A4%20%E5%A5%A5%E6%B5%A9%E5%93%89"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E8%B5%A4%20%E5%A5%A5%E6%B5%A9%E5%93%89"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-049: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-054", "work-057" ]
+query = "花のあるくらし 矢野礼子"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E8%8A%B1%E3%81%AE%E3%81%82%E3%82%8B%E3%81%8F%E3%82%89%E3%81%97%20%E7%9F%A2%E9%87%8E%E7%A4%BC%E5%AD%90"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E8%8A%B1%E3%81%AE%E3%81%82%E3%82%8B%E3%81%8F%E3%82%89%E3%81%97%20%E7%9F%A2%E9%87%8E%E7%A4%BC%E5%AD%90"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-054: 書影を採用（詳細は封面來源一覧）", "work-057: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-055", "work-056" ]
+query = "綺麗 みさと美之"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E7%B6%BA%E9%BA%97%20%E3%81%BF%E3%81%95%E3%81%A8%E7%BE%8E%E4%B9%8B"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E7%B6%BA%E9%BA%97%20%E3%81%BF%E3%81%95%E3%81%A8%E7%BE%8E%E4%B9%8B"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-055: 未採用。未解決項目参照", "work-056: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-058" ]
+query = "ありみっくす 西村有未"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%81%82%E3%82%8A%E3%81%BF%E3%81%A3%E3%81%8F%E3%81%99%20%E8%A5%BF%E6%9D%91%E6%9C%89%E6%9C%AA"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%81%82%E3%82%8A%E3%81%BF%E3%81%A3%E3%81%8F%E3%81%99%20%E8%A5%BF%E6%9D%91%E6%9C%89%E6%9C%AA"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-058: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-062" ]
+query = "プリティ タフ 佐野タカシ"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%20%E3%82%BF%E3%83%95%20%E4%BD%90%E9%87%8E%E3%82%BF%E3%82%AB%E3%82%B7"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%20%E3%82%BF%E3%83%95%20%E4%BD%90%E9%87%8E%E3%82%BF%E3%82%AB%E3%82%B7"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-062: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-063" ]
+query = "STAINLESS NIGHT 亜麻木硅"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=STAINLESS%20NIGHT%20%E4%BA%9C%E9%BA%BB%E6%9C%A8%E7%A1%85"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=STAINLESS%20NIGHT%20%E4%BA%9C%E9%BA%BB%E6%9C%A8%E7%A1%85"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-063: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-065" ]
+query = "モグモグちゅうりっぷ そうめぐみ"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%A2%E3%82%B0%E3%83%A2%E3%82%B0%E3%81%A1%E3%82%85%E3%81%86%E3%82%8A%E3%81%A3%E3%81%B7%20%E3%81%9D%E3%81%86%E3%82%81%E3%81%90%E3%81%BF"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%A2%E3%82%B0%E3%83%A2%E3%82%B0%E3%81%A1%E3%82%85%E3%81%86%E3%82%8A%E3%81%A3%E3%81%B7%20%E3%81%9D%E3%81%86%E3%82%81%E3%81%90%E3%81%BF"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-065: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-069" ]
+query = "2021 SAYAKA 亜麻木硅"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=2021%20SAYAKA%20%E4%BA%9C%E9%BA%BB%E6%9C%A8%E7%A1%85"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=2021%20SAYAKA%20%E4%BA%9C%E9%BA%BB%E6%9C%A8%E7%A1%85"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-069: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-070" ]
+query = "ラブタンバリン 後藤羽矢子"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%A9%E3%83%96%E3%82%BF%E3%83%B3%E3%83%90%E3%83%AA%E3%83%B3%20%E5%BE%8C%E8%97%A4%E7%BE%BD%E7%9F%A2%E5%AD%90"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%A9%E3%83%96%E3%82%BF%E3%83%B3%E3%83%90%E3%83%AA%E3%83%B3%20%E5%BE%8C%E8%97%A4%E7%BE%BD%E7%9F%A2%E5%AD%90"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-070: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-071" ]
+query = "リカって感じ 高嶋りか"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%AA%E3%82%AB%E3%81%A3%E3%81%A6%E6%84%9F%E3%81%98%20%E9%AB%98%E5%B6%8B%E3%82%8A%E3%81%8B"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%AA%E3%82%AB%E3%81%A3%E3%81%A6%E6%84%9F%E3%81%98%20%E9%AB%98%E5%B6%8B%E3%82%8A%E3%81%8B"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-071: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-072" ]
+query = "続けるためのいくつかの方法 山村路"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%81%84%E3%81%8F%E3%81%A4%E3%81%8B%E3%81%AE%E6%96%B9%E6%B3%95%20%E5%B1%B1%E6%9D%91%E8%B7%AF"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%81%84%E3%81%8F%E3%81%A4%E3%81%8B%E3%81%AE%E6%96%B9%E6%B3%95%20%E5%B1%B1%E6%9D%91%E8%B7%AF"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-072: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-080", "work-109" ]
+query = "にくらしいあなたへ 森永みるく"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%81%AB%E3%81%8F%E3%82%89%E3%81%97%E3%81%84%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%81%AB%E3%81%8F%E3%82%89%E3%81%97%E3%81%84%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-080: 未採用。未解決項目参照", "work-109: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-083" ]
+query = "First Kiss 松原香織"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=First%20Kiss%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=First%20Kiss%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-083: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-084" ]
+query = "麗人な女性 小林拓己"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E9%BA%97%E4%BA%BA%E3%81%AA%E5%A5%B3%E6%80%A7%20%E5%B0%8F%E6%9E%97%E6%8B%93%E5%B7%B1"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E9%BA%97%E4%BA%BA%E3%81%AA%E5%A5%B3%E6%80%A7%20%E5%B0%8F%E6%9E%97%E6%8B%93%E5%B7%B1"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-084: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-085" ]
+query = "STUDY AFTER SCHOOL 森永みるく"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=STUDY%20AFTER%20SCHOOL%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=STUDY%20AFTER%20SCHOOL%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-085: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-086" ]
+query = "リベルラ 松原香織"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%AA%E3%83%99%E3%83%AB%E3%83%A9%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%AA%E3%83%99%E3%83%AB%E3%83%A9%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-086: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-088" ]
+query = "メア 森永みるく"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%A1%E3%82%A2%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%A1%E3%82%A2%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-088: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-089" ]
+query = "MILK SHELL 森永みるく"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=MILK%20SHELL%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=MILK%20SHELL%20%E6%A3%AE%E6%B0%B8%E3%81%BF%E3%82%8B%E3%81%8F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-089: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-090" ]
+query = "綺蹟御殿 パピヨン如月"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E7%B6%BA%E8%B9%9F%E5%BE%A1%E6%AE%BF%20%E3%83%91%E3%83%94%E3%83%A8%E3%83%B3%E5%A6%82%E6%9C%88"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E7%B6%BA%E8%B9%9F%E5%BE%A1%E6%AE%BF%20%E3%83%91%E3%83%94%E3%83%A8%E3%83%B3%E5%A6%82%E6%9C%88"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-090: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-091" ]
+query = "Dystopia 桂木すずし"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=Dystopia%20%E6%A1%82%E6%9C%A8%E3%81%99%E3%81%9A%E3%81%97"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=Dystopia%20%E6%A1%82%E6%9C%A8%E3%81%99%E3%81%9A%E3%81%97"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-091: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-092" ]
+query = "Sweet Bitter 咲香里"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=Sweet%20Bitter%20%E5%92%B2%E9%A6%99%E9%87%8C"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=Sweet%20Bitter%20%E5%92%B2%E9%A6%99%E9%87%8C"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-092: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-094" ]
+query = "DIVE 中井芽菜"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=DIVE%20%E4%B8%AD%E4%BA%95%E8%8A%BD%E8%8F%9C"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=DIVE%20%E4%B8%AD%E4%BA%95%E8%8A%BD%E8%8F%9C"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-094: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-096" ]
+query = "恋愛物語 南Q太"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E6%81%8B%E6%84%9B%E7%89%A9%E8%AA%9E%20%E5%8D%97Q%E5%A4%AA"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E6%81%8B%E6%84%9B%E7%89%A9%E8%AA%9E%20%E5%8D%97Q%E5%A4%AA"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-096: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-100" ]
+query = "エスケープ 松原香織"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%82%A8%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%82%A8%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97%20%E6%9D%BE%E5%8E%9F%E9%A6%99%E7%B9%94"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-100: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-103" ]
+query = "ディアマイン 高尾滋"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9E%E3%82%A4%E3%83%B3%20%E9%AB%98%E5%B0%BE%E6%BB%8B"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9E%E3%82%A4%E3%83%B3%20%E9%AB%98%E5%B0%BE%E6%BB%8B"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-103: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-104" ]
+query = "ガールズ ガーデン へっぽこくん"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%20%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%20%E3%81%B8%E3%81%A3%E3%81%BD%E3%81%93%E3%81%8F%E3%82%93"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%20%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%20%E3%81%B8%E3%81%A3%E3%81%BD%E3%81%93%E3%81%8F%E3%82%93"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-104: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-110" ]
+query = "サユリさんの悩み 南Q太"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%82%B5%E3%83%A6%E3%83%AA%E3%81%95%E3%82%93%E3%81%AE%E6%82%A9%E3%81%BF%20%E5%8D%97Q%E5%A4%AA"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%82%B5%E3%83%A6%E3%83%AA%E3%81%95%E3%82%93%E3%81%AE%E6%82%A9%E3%81%BF%20%E5%8D%97Q%E5%A4%AA"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-110: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-111" ]
+query = "シークレットガーデン 江川広実"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-111: 書影を採用（詳細は封面來源一覧）" ]
+
+[[attempts]]
+ids = [ "work-112" ]
+query = "初恋 江川広実"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E5%88%9D%E6%81%8B%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E5%88%9D%E6%81%8B%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-112: 未採用。未解決項目参照" ]
+
+[[attempts]]
+ids = [ "work-113" ]
+query = "バージンショック 江川広実"
+checked_at = "2026-12-14"
+suruga_search = "https://www.suruga-ya.jp/search?category=7&search_word=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+mandarake_search = "https://order.mandarake.co.jp/order/listPage/list?keyword=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF%20%E6%B1%9F%E5%B7%9D%E5%BA%83%E5%AE%9F"
+suruga_note = "検索ページは成年向け商品を除外。該当なしでも書籍や書影の不存在とは判断しない。"
+result = [ "work-113: 未採用。未解決項目参照" ]

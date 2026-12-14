@@ -2,7 +2,9 @@ import { parse } from 'smol-toml'
 import raw from '../data/catalog.toml?raw'
 import type { Catalog, Work } from './types'
 
-export const sourceCatalog = parse(raw) as unknown as Catalog
+const decadeFiles = import.meta.glob<string>('../data/works/*.toml', { eager: true, query: '?raw', import: 'default' })
+const works = Object.values(decadeFiles).flatMap((text) => (parse(text).works || []) as unknown as Work[]).sort((a, b) => a.id.localeCompare(b.id))
+export const sourceCatalog = { ...parse(raw), works } as unknown as Catalog
 export function timelineCatalog(data: Catalog): Catalog {
   return { ...data, works: data.works.map((work) => ({ ...work, start: work.debut?.release_date.slice(0, 7) || work.start, date_basis: work.debut?.release_date ? 'release' : work.date_basis })).filter((work) => !work.start || Number(work.start.slice(0, 4)) <= 2000) }
 }
@@ -21,6 +23,12 @@ export function validateCatalog(data: Catalog) {
     if (ids.has(work.id)) throw new Error(`Duplicate work ID: ${work.id}`)
     ids.add(work.id)
     if (!magazines.has(work.magazine)) throw new Error(`Unknown magazine: ${work.magazine}`)
+    for (const link of work.links) {
+      if (!['shop', 'review', 'reference'].includes(link.category) || !link.label?.trim()) throw new Error(`Invalid related link in ${work.id}`)
+      try {
+        if (!['http:', 'https:'].includes(new URL(link.url).protocol)) throw new Error()
+      } catch { throw new Error(`Invalid related URL in ${work.id}`) }
+    }
     for (const date of [work.start, work.end, ...work.chapters.map((c) => c.date)]) {
       if (date && !/^\d{4}(?:-(?:0[1-9]|1[0-2]))?$/.test(date)) throw new Error(`Invalid date in ${work.id}: ${date}`)
     }

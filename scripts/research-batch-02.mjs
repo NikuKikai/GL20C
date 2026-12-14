@@ -1,10 +1,10 @@
+import { loadCatalog, saveCatalog } from './catalog.mjs'
 import { readFile, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
-import { parse, stringify } from 'smol-toml'
+import { parse } from 'smol-toml'
 
 // Issue labels are evidence for issue dates, never inferred release dates.
-const path = 'data/catalog.toml'
-const data = parse(await readFile(path, 'utf8'))
+const data = await loadCatalog()
 const baseline = parse(execFileSync('git', ['show', 'a187400:data/catalog.toml'], { encoding: 'utf8' }))
 const works = (number) => data.works.find((work) => work.id === `work-${number}`)
 const finding = (number, changes, status, issue_date, notes, urls, fields = {}) => {
@@ -69,5 +69,5 @@ finding('074', { start: '1996-01', magazine: 'mag-38', magazine_label: 'COMICア
 const stairs = 'https://ja.wikipedia.org/wiki/ひみつの階段'
 finding('082', { start: '1995-05', magazine: 'mag-39', magazine_label: 'コミックFantasy', issue_start: '12号（1995年5月刊）' }, 'issue_confirmed', '1995-05', '本編はコミックFantasy12号〜26号（1995〜1998年）。第12号の書誌年月は1995年5月。原表の1997年は単行本年。原表の終了2000年は追加編を含む可能性があり保持。月内の発売日は未確認。', [stairs, 'https://ja.wikipedia.org/wiki/コミックFantasy'], { start: [stairs, 'https://ja.wikipedia.org/wiki/コミックFantasy'], issue_start: [stairs, 'https://ja.wikipedia.org/wiki/コミックFantasy'] })
 
-await writeFile(path, '# Issue labels and actual release dates are recorded separately.\n# Field sources support only the adjacent information.\n\n' + stringify(data))
+await saveCatalog(data)
 console.log(`Researched: ${data.works.filter((work) => work.debut).length}; actual release date/month: ${data.works.filter((work) => work.debut?.release_date).length}`)

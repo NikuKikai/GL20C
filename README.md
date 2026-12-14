@@ -23,11 +23,25 @@ npm.cmd exec --cache .npm-cache vite build
 
 ## 修改数据
 
-唯一页面数据源是 `data/catalog.toml`，保留原表全部 113 条作品。页面按初出年份排除 2001 年及之后的作品，当前显示 109 条；年代不明的作品暂时保留。修改后开发服务器自动刷新；部署前重新构建。
+页面数据由 `data/catalog.toml` 的公共配置与 `data/works/*.toml` 的年代作品文件合并，保留原表全部 113 条作品。页面按初出年份排除 2001 年及之后的作品，当前显示 109 条；年代不明的作品暂时保留。修改后开发服务器自动刷新；部署前重新构建。
 
-文件包含 `[[groups]]`（杂志大类）、`[[magazines]]`（杂志栏目）、`[[works]]`（作品）。ID 用于关联与动画，应保持稳定。杂志的初版分类可直接修改 `group`，并未逐一做历史考证；原始刊物名称保留在作品的 `magazine_label` 中。跨刊作品目前按原记录的首个刊物排布，完整名称仍显示在详情中。
+公共文件包含 `[[groups]]`（杂志大类）、`[[magazines]]`（杂志栏目），各年代文件包含 `[[works]]`（作品）及其来源、各话等子表。ID 用于关联与动画，应保持稳定。杂志的初版分类可直接修改 `group`，并未逐一做历史考证；原始刊物名称保留在作品的 `magazine_label` 中。跨刊作品目前按原记录的首个刊物排布，完整名称仍显示在详情中。
 
-作品示例：
+作品按时间轴日期归档：已核实的 `debut.release_date` 优先，否则使用 `start`；年代不明放在 `unknown.toml`。
+
+| 文件 | 作品数 |
+| --- | ---: |
+| `data/works/1950s.toml` | 1 |
+| `data/works/1960s.toml` | 2 |
+| `data/works/1970s.toml` | 21 |
+| `data/works/1980s.toml` | 25 |
+| `data/works/1990s.toml` | 52 |
+| `data/works/2000s.toml` | 8 |
+| `data/works/unknown.toml` | 4 |
+
+直接编辑对应年代文件。日期更正跨越年代时，将完整作品块及其所有子表移至目标文件，或执行 `node scripts/split-catalog.mjs` 自动重新归档。读入后按稳定ID还原顺序；保留原始值、图片路径及逐字段证据。公共文件不再放 `[[works]]`。维护脚本统一通过 `scripts/catalog.mjs` 读写；历史批次脚本仍遵循下文的重跑限制。
+
+作品示例（放入 `data/works/1990s.toml`）：
 
 ```toml
 [[works]]
@@ -54,7 +68,7 @@ verified = ""
 cover = "covers/work-114.png"
 cover_source = ""
 cover_image_url = ""
-links = ["https://example.com/book"]
+links = [{ category = "shop", label = "Amazon", url = "https://example.com/book" }]
 
 [[works.chapters]]
 date = "1995-06"
@@ -68,6 +82,8 @@ title = "第 1 话"
 `works.debut` 还包含 `status`、`checked_at`、`notes` 和 `sources`。状态包括 `release_confirmed`（发行日／月有明确资料）、`issue_confirmed`（仅期次有依据）、`partial`、`conflict` 和 `not_applicable`（例如贷本单行本）。修正前的导入字段保留在 `works.original`。范围内109部已完成首轮逐项检索，其中8部有实际发行日／月资料、48部仅有首载期次依据、50部只有部分线索、2部来源冲突、1部非杂志初出；并非全部日期已补全。逐项证据、状态和待查队列见 [核对记录](data/research.md)，全部原表字段差异见 [差异清单](data/changes.md)。第三批关键词与检索结果在 `data/research-attempts.toml`，关键词不是逐字查询日志。`research-batch-*.mjs` 是可审阅的批次录入记录，会覆盖该批记录，不用于日常手工维护。`node scripts/research-report.mjs` 按固定初始提交重新生成报告。
 
 详情字段后面的问号使用 `works.sources` 对应字段的来源，允许多个链接。只有查到支持该字段的依据时才填写；例如发行日和杂志期号往往需要不同来源。封面问号另读取 `cover_source`，各话另读 `chapters.sources`。未有依据的原表信息不附无关链接。
+
+收录集名称填写普通文本，详情自动加『』。`summary` 仅填写可读的作品概要，其来源放入 `works.sources.summary`，问号显示在概要文字后。原表阅读随记、价格等保留在 `works.original.summary`，不展示为概要。`links` 使用上例的对象数组，`category` 可填 `shop`（商店）、`review`（评论）、`reference`（资料），`label` 为站点或文章名。只有概要用途的页面放在概要来源，不重复放入链接栏；初出和封面证据也不自动加入相关链接。空栏目自动隐藏。
 
 ```toml
 [works.sources]
@@ -86,7 +102,7 @@ collection = ["https://example.com/collected-edition"]
 
 封面位于 `public/covers/`，每部作品有独立的同名 PNG，空白图是透明 PNG。可以直接覆盖文件，也可以修改 TOML 的 `cover` 路径。覆盖占位图后若要启用封面样式，可填写 `cover_source`（来源页面 URL）；完全本地的自备封面可填 `"local"`，详情只把有效的 HTTP(S) 来源显示为链接。
 
-已找到的34张书影采用现有可取得的单行本／再版封面，不代表初刊装帧。短篇可采用已核实包含该篇的收录集封面，版本说明放在 `cover_edition` 并显示于详情。来源页面、原图地址和缩略图大小记录在 `data/cover-sources.json`，各作品也保留来源。原下载脚本限制尺寸在420×580内；研究批次新增的27张限制在320×448内，原图较小则不放大，新增文件均小于90KB。已目视剔除出版社与电商缺图占位及宣传横图；「ひとりぼっちのパンドラ」采用第2卷书影并明确注明。剩余75部保留独立透明PNG占位。
+已找到的109张书影采用现有可取得的单行本／再版封面，不代表初刊装帧。短篇可采用已核实包含该篇的收录集封面，版本说明放在 `cover_edition` 并显示于详情。来源页面、原图地址和缩略图大小记录在 `data/cover-sources.json`，各作品也保留来源。原下载脚本限制尺寸在420×580内；研究批次新增的102张限制在320×448内，原图较小则不放大，新增文件最大约100KiB。已目视剔除出版社与电商缺图占位及宣传横图；「ひとりぼっちのパンドラ」采用第2卷书影并明确注明。当前范围内109部均已有书影。2026-12-14从日本亚马逊新增35张，逐项核对商品作者、卷次和版本，并目视剔除一张“COVER COMING SOON”占位；详见 [亚马逊封面记录](data/amazon-cover-research.md)。随后按用户提供链接补入6张，见 [指定封面记录](data/user-cover-links.md)；随后按收录集重查两站，再补16部，见 [收录集封面复查](data/collection-cover-research.md)，其中新增《サユリさんの悩み》的收录集来源。候选项可用 `crop = [left, top, width, height]` 保存原图裁切坐标，重下载时保持一致。
 
 新核对的封面清单在 `data/cover-candidates.toml`，可用 `node scripts/fetch-researched-covers.mjs` 重新获取这批已审核图源，也可在命令后指定作品ID只下载这些条目；新增候选必须核对作者、版本和实际图像后再纳入清单。
 
@@ -118,3 +134,11 @@ node scripts/fetch-covers.mjs
 详情没有独立的弹窗卡片副本。现有 `.work-card` 节点通过原生 Popover 顶层显示，原来的 `.card-front` 保留在同一个翻转容器内，背面信息成为该节点的背面。起点采用点击瞬间封面的实际视口矩形，终点是留出边距的视口矩形；展开时同步插值位置、宽高和 0→180° 翻转，收回沿同一条路径反向运行，到进度严格为 0 后才退出顶层。不依赖固定超时提前卸载。
 
 新增横轴在 `src/dimensions.ts` 增加定义，提供分组、栏目、作品对应栏目与中央轴插入位置即可。布局、切换动画和折叠状态共用，不限制为两个维度。
+
+《唇》采用用户提供的彩色跨页扉页：卡片为左半边裁图，详情可通过TOML的 `detail_image` 指向压缩后的完整图，仍等比缩小置于左侧书影栏。完整图不影响卡片正面与淡化背景使用的裁图。该本地来源在清单中标记为 `local:FnMQC0FXEAAni_V.jpg`，重下载脚本会跳过它并保留文件；直接编辑时同时维护封面PNG与详情WebP。
+
+2026-12-14纠漏复查后，当前109部展示作品全部有图，详见[封面纠漏记录](data/cover-recheck.md)。此前缺图数字为历史批次状态。候选可选 `size = [width, height]` 控制更小的缩略图；未指定仍限320×448，均不放大。
+
+作品可设置 `cover_blur = true`，同时模糊卡片、详情书影和淡化背景，文字与角标保持清晰；目前仅電波ブギ1,2、エスケープ、リベルラ启用。`adult = "O"` 的作品在卡片右上角显示红底白字R18，详情在标题后显示并保留成人向来源问号，标签栏不再显示R18；空白、?和X不显示角标。
+
+横向平移范围依据源布局的真实折线坐标、卡片宽度、悬停与避让余量生成稳定范围，左右极限留有空隙。切换横轴、折叠、缩放或窗口变更时更新；持续拖动不会用相机相关的动态避让结果反向重算极限，避免震荡。

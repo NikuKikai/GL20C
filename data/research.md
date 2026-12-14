@@ -1,6 +1,6 @@
 # 初出时间与封面核对
 
-核对日期：2026-12-13。范围内 109 部已逐项首轮检索，不表示全部初出信息已核实。8 部有明确实际发行日或月份资料、48 部仅首载期次有依据、50 部仅有部分线索、2 部存在冲突、1 部非杂志初出。封面共 34 张，版本分别标注。原表差异见 [changes.md](changes.md)。
+记录更新日期：2026-12-14。范围内 109 部已逐项首轮检索，不表示全部初出信息已核实。8 部有明确实际发行日或月份资料、48 部仅首载期次有依据、50 部仅有部分线索、2 部存在冲突、1 部非杂志初出。封面共 109 张，版本分别标注。原表差异见 [changes.md](changes.md)。
 
 实际发行日与杂志号标日期分别记录；不根据刊期、提前月数、周刊期号或单行本出版日倒推实卖日。状态“首载期次已核对”不意味着实际发行日已知；二次资料仍需现物复核。第三批检索结果记录于 research-attempts.toml，关键词列表不是逐字查询日志。
 
@@ -586,7 +586,7 @@ MADB目次由来の一覧で1993年5月号巻頭の第1回を確認。5月1日�
 
 ### work-072 続けるためのいくつかの方法
 
-二次一覧に同題と1995年の記載はあるが、原表と独立した現物初出資料は特定できず。年・期次と実売日は未検証として原表を保持。
+既存の二次資料が「最後の初恋」収録を明記。初出1995年との記載はあるが、雑誌・巻号・実売日は未確認。原表の年を暫定保持。
 
 - [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=20世紀の百合漫画)
 
@@ -835,44 +835,119 @@ MADB由来目次と実物商品目次・作家年譜で藤井みほなの作品�
 
 ## 封面
 
-累计34张已审核书影，均不保证为初刊装帧。第三批新增15张，包含收录集、再版和电子版；「ひとりぼっちのパンドラ」使用第2卷。已剔除LINE宣传横图及电商缺图占位，出版社失效图源改用同作品的配信书影。新增PNG限制320×448内、不放大，最大约90KB。候选清单、来源和压缩结果见 cover-candidates.toml 与 cover-sources.json。
+累计109张已审核书影，均不保证为初刊装帧。第三批新增15张；2026-12-14亚马逊批次新增35张，包含收录集、复刻、再版和Kindle版，见[亚马逊封面记录](amazon-cover-research.md)。随后按用户指定链接再补6张，详见[指定封面记录](user-cover-links.md)。本次按收录集复查缺图的34部，新增16部，范围包括駿河屋与まんだらけ，见[短篇集封面复查](collection-cover-research.md)。本批最大约100KiB。后续纠漏从既有关联资料及指定亚马逊商品补图，再逐项重查剩余12部并全部补入，见[纠漏复查](cover-recheck.md)。072和096新增收录集及对应来源。「ひとりぼっちのパンドラ」使用第2卷。已剔除LINE宣传横图及电商缺图占位，出版社失效图源改用同作品的配信书影。新增PNG限制320×448内、不放大。候选清单、来源和压缩结果见 cover-candidates.toml 与 cover-sources.json。
 
 | 作品 | 版本 | 封面来源 |
 | --- | --- | --- |
+| さくら並木 | 完全復刻版「パリー東京」「さくら並木」・小学館クリエイティブ（2006） | [amazon.co.jp](https://www.amazon.co.jp/dp/4778030230) |
+| ふたりの花物語 | ふたりの花物語・竹本みつる・ブログ掲載の書影（紫色装丁） | [ameblo.jp](https://ameblo.jp/manga-bookshelf/image-12450874907-15095113243.html) |
 | ガラスの城 | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/garasu-no-shiro) |
+| シークレット・ラブ | シークレット・ラブ・サンコミックス／矢代まさこ名作シリーズ（1978） | [amazon.co.jp](https://www.amazon.co.jp/dp/B000J8PYR2) |
+| マリア | マリア 上・マンガの金字塔／グループ・ゼロ・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B00AOJIEC8) |
 | 白い部屋のふたり | 白い部屋のふたり・花とゆめコミックス再刊版（1975） | [goido.himegimi.jp](https://goido.himegimi.jp/comics/HC-20.html) |
+| ふたりぽっち | ふたりぽっち・フェアベルコミックス・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B0719W9P22) |
 | 摩耶の葬列 | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/maya-no-souretsu) |
 | ベルサイユのばら | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/onii-sama-e) |
+| ゆれる早春 | ゆれる早春・フェアベルコミックス・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B00IHRNJJW) |
+| アリエスの乙女たち | アリエスの乙女たち 第1巻・コルク・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B0H61QQ5Z6) |
+| 青い鳥飛ばそ! | 青い鳥飛ばそ! 第1巻「愛と憎しみの出会いの巻」・セブンティーンコミックス／集英社（2冊セット画像の左側） | [amazon.co.jp](https://www.amazon.co.jp/dp/B00007CFSI) |
 | 花のようなリリベット | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/hana-no-youna-lilibeth) |
+| 従姉ヴァレリア | 従姉ヴァレリア 第1巻・ホラーM／ぶんか社・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01EQOZ3CK) |
 | おにいさまへ… | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/onii-sama-e) |
+| 裸足のメイ | 裸足のメイ・ぶんか社コミックス・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B0105ZQSZ0) |
 | 天使の園 | 収録短編集「愛のあらし」・講談社電子版 | [ebookstore.sony.jp](https://ebookstore.sony.jp/title/00548172/) |
 | 聖アリス帝国 | 美内すずえ傑作選2・白泉社文庫（1996） | [mangal-db.com](https://mangal-db.com/manga/saint-alice-teikoku) |
+| 孔雀の微笑 | 孔雀の微笑 第1巻・オフィス漫・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B00HWMWPSE) |
 | アーちゃんの思い人 | 収録短編集「フレッシュグリーンの季節」・花とゆめコミックス | [goido.himegimi.jp](https://goido.himegimi.jp/comics/HC-177.html) |
+| 真紅に燃ゆ | 真紅に燃ゆ 第1巻・ホラーM／ぶんか社・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01EQOZ3SO) |
 | アルトの声の少女 | アルトの声の少女 1・花とゆめコミックス | [goido.himegimi.jp](https://goido.himegimi.jp/comics/HC-203.html) |
+| ひぐらしの森 | ひぐらしの森・ぶーけコミックス／集英社 | [amazon.co.jp](https://www.amazon.co.jp/dp/4088600029) |
+| スキャンダルムーンは夜の夢 | スキャンダルムーンは夜の夢・竹書房文庫 MC1（書影の外側白余白を除去） | [yodobashi.com](https://www.yodobashi.com/product/100000009002596997/) |
+| メデュウサ | メデュウサ・サンコミックス／朝日ソノラマ（1982） | [amazon.co.jp](https://www.amazon.co.jp/dp/4257916974) |
+| 海辺のカイン | 海辺のカイン・樹村みのり作品集 少女編／ヘルスワーク協会（1998） | [amazon.co.jp](https://www.amazon.co.jp/dp/4938844087) |
+| 蜜の味 | わたなべまさこ名作集 悪女シリーズ2「蜜の味」・マーガレットコミックスDIGITAL・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01ANS529C) |
+| 彼女たち | 彼女たち・ビーグリー・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B0753CZ5H2) |
 | アプローズ―喝采 | アプローズ－喝采－1・秋田文庫（2003） | [books.rakuten.co.jp](https://books.rakuten.co.jp/rb/1519217/) |
+| 終止符(ピリオド)の響き | 終止符（ピリオド）の響き・Kissコミックス／講談社・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B0FRRK4N16) |
 | 緑のエリオット | 収録短編集「ダイヤモンド・ゴジラーン」・秋田文庫（2001） | [horie-nobuo.com](https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html) |
+| イブたちの部屋 | イブたちの部屋・GLコミックス／主婦の友社 | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/502019958) |
+| 北側校舎の桃色階段 | 収録集「できそこないの赤毛のアン」・セブンティーン・コミックス／集英社 | [amazon.co.jp](https://www.amazon.co.jp/dp/4088542533) |
 | 白薔薇ロマン | 白薔薇ろまん・電子書籍版 | [mangal-db.com](https://mangal-db.com/manga/shirobara-roman) |
+| フォロー・ミー | 収録集「秋の蝶」・プチフラワーコミックス／小学館 | [amazon.co.jp](https://www.amazon.co.jp/dp/409172101X) |
+| だまし絵の街 | 収録集「熱帯椿」・ビーグリー・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01IEGDVB6) |
 | ひとりぼっちのパンドラ | ひとりぼっちのパンドラ2・ビーグリー電子配信版 | [manga.line.me](https://manga.line.me/product/periodic?id=S141033) |
+| イブたちのバレンタイン | イブたちのバレンタイン・GLコミックス／主婦の友社 | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/502034607?tenpo_cd=) |
 | 櫻の園 | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/sakura-no-sono) |
 | 純愛はジゴロの愉しみ | 純愛はジゴロの愉しみ・小学館電子版 | [e-comi.shogakukan.co.jp](https://e-comi.shogakukan.co.jp/books/091786010000d0000000?rcmd=a3) |
+| 明の明星学院の初夏 | 収録集「バッドコネクション」・YOUNG YOUコミックス／集英社 | [amazon.co.jp](https://www.amazon.co.jp/dp/4088640209) |
 | パロスの剣 | パロスの剣1・電子書籍版 | [mangal-db.com](https://mangal-db.com/manga/paros-no-ken) |
+| 麒麟館グラフィティー | 麒麟館グラフィティー 第1巻・フラワーコミックス／小学館・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B009SHWVXU) |
 | アポローンは嫉妬する | アポローンは嫉妬する・PFビッグコミックス | [shogakukan-comic.jp](https://shogakukan-comic.jp/book?jdcn=091787710000d0000000) |
+| ゆめのかよいじ | ゆめのかよいじ【雑誌掲載版】・Jコミックテラス×ナンバーナイン・Kindle版（2021） | [amazon.co.jp](https://www.amazon.co.jp/dp/B09KH3BKMW) |
+| 天使たちの午後II | 天使たちの午後II・SABE／白夜書房（古書店記載1988年初版） | [oryo-books.shop-pro.jp](https://oryo-books.shop-pro.jp/?pid=40011200) |
+| 唇 | 「唇」・花村えい子・雑誌掲載のカラー扉見開き（カードは左半分、詳細は全体／ユーザー提供画像） | [x.com](https://x.com/FlorsEnversa/status/1617654442043768832/photo/1) |
 | Moonlight Flowers 月下美人 | 津雲むつみ傑作選5 Moonlight Flowers・YOU漫画文庫（2001） | [mangal-db.com](https://mangal-db.com/manga/moonlight-flowers) |
+| 好 SUKI | 収録集「奥浩哉短編集 赤 完全版」・ヤングジャンプコミックス／集英社 | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/503025570) |
+| 夢の降る夜 | 収録集「花がたり」・ぶんか社・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01BVM1798) |
 | 10回目の十戒 | 収録短編集「おだまり！」・小学館電子版 | [e-comi.shogakukan.co.jp](https://e-comi.shogakukan.co.jp/books/091321120000d0000000?rcmd=a3) |
 | 危険な二人 | 危険な二人・KADOKAWA電子配信版 | [manga.line.me](https://manga.line.me/product/periodic?id=S126391) |
 | 美少女戦士セーラームーン | 美少女戦士セーラームーン 完全版1（2013） | [kodansha.co.jp](https://www.kodansha.co.jp/comic/products/0000041607) |
+| オータムラブ | 収録集「花のあるくらし」・JUPITER COMICS／大洋図書 | [order.mandarake.co.jp](https://order.mandarake.co.jp/order/detailPage/item?itemCode=1053011673) |
+| イヴたちの午後 | 収録集「綺麗」・みさと美之・書評掲載の書影（105×149、拡大なし） | [blog.livedoor.jp](http://blog.livedoor.jp/yuri_amagasa/archives/50350499.html) |
+| GIRLS | 収録集「綺麗」・みさと美之・書評掲載の書影（105×149、拡大なし） | [blog.livedoor.jp](http://blog.livedoor.jp/yuri_amagasa/archives/50350499.html) |
+| へ長のメロディ | 収録集「花のあるくらし」・JUPITER COMICS／大洋図書 | [order.mandarake.co.jp](https://order.mandarake.co.jp/order/detailPage/item?itemCode=1053011673) |
+| ありみっくす | ありみっくす・富士美コミックス／ISBN 9784894210196 | [amazon.co.jp](https://www.amazon.co.jp/dp/4894210193) |
+| だから僕はため息をつく | 収録集「うそつきな唇」・マーガレットコミックスDIGITAL・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B07H5D2P8V) |
 | 花井ちゃんのレッスン | 花井ちゃんのレッスン・ビーグリー電子版（2017） | [booklive.jp](https://booklive.jp/product/index/title_id/20014949/vol_no/001) |
 | あなたとスキャンダル | あなたとスキャンダル1・りぼんマスコットコミックス | [mangaseek.net](https://mangaseek.net/work/12831.html) |
+| プリティ・タフ | プリティ・タフ・Hard comics／大都社（2000） | [ishiyuri.com](https://www.ishiyuri.com/entry/20001129/975508200) |
+| STAINLESS NIGHT―2010 LINEAR | STAINLESS NIGHT 2010 LINEAR・プラザコミックス／蒼竜社 | [order.mandarake.co.jp](https://order.mandarake.co.jp/order/detailPage/item?itemCode=1164828560) |
+| わがままジュリエット | わがままジュリエット 前編・KADOKAWA（1994） | [amazon.co.jp](https://www.amazon.co.jp/dp/4049280590) |
+| モグモグちゅうりっぷ | モグモグちゅうりっぷ 第1巻・バーガーSC／スコラ（1994） | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/503048967) |
+| 街角花だより（明石版） | 街角花だより 新装版・ゼノンコミックスDX／コアミックス（2022） | [amazon.co.jp](https://www.amazon.co.jp/dp/486720370X) |
 | ラヴァーズ・キス | ラヴァーズ・キス・小学館文庫（1999、全1巻） | [shogakukan-comic.jp](https://shogakukan-comic.jp/book?isbn=9784091911834) |
 | ハトシェプスト | ハトシェプスト・文春文庫ビジュアル版（1998） | [books.bunshun.jp](https://books.bunshun.jp/ud/book/num/9784168110481) |
+| STAINLESS NIGHT―2021 SAYAKA | STAINLESS NIGHT 2021 SAYAKA・2003年版／ISBN 9784883861927 | [books.rakuten.co.jp](https://books.rakuten.co.jp/rb/10054125/) |
+| ラブタンバリン | ラブタンバリン・フランス書院コミック文庫 | [order.mandarake.co.jp](https://order.mandarake.co.jp/order/detailPage/item?itemCode=1187651191) |
+| リカって感じ！？ | リカって感じ!?・anise別冊／テラ出版（2003） | [suruga-ya.jp](https://www.suruga-ya.jp/kaitori/kaitori_detail/XA23274) |
+| 続けるためのいくつかの方法 | 収録集「最後の初恋」・ジュネコミックス／マガジン・マガジン | [amazon.co.jp](https://www.amazon.co.jp/dp/4906011136) |
+| 小さな願い | 収録集「デイト」・祥伝社コミック文庫／南Q太傑作選2（2006） | [amazon.co.jp](https://www.amazon.co.jp/dp/439638033X) |
 | Blue | blue・講談社復刊版（2020） | [kodansha.co.jp](https://www.kodansha.co.jp/book/products/0000341938) |
+| ラブ・ヴァイブス | シーツの隙間／ラブ・ヴァイブス 合本・祥伝社コミック文庫・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B014J1FA14) |
 | シーツの隙間 | シーツの隙間・FEEL COMICS GOLD（1996） | [mangal-db.com](https://mangal-db.com/manga/sheets-no-sukima) |
+| 君にムラムラ | 収録集「かみさまお願い」・祥伝社コミック文庫／南Q太傑作選1（2005） | [amazon.co.jp](https://www.amazon.co.jp/dp/4396380291) |
+| 楽しい放課後 | 収録集「愚図な女ばかりじゃないぜ」・BUNKA COMICS／ぶんか社（1997） | [amazon.co.jp](https://www.amazon.co.jp/dp/482119631X) |
 | 少女革命ウテナ | 少女革命ウテナ 1・ちゃおフラワーコミックス | [mangaseek.net](https://mangaseek.net/work/21428.html) |
+| にくらしいあなたへ | にくらしいあなたへ・ワニマガジンコミックス／ISBN 9784898294147 | [amazon.co.jp](https://www.amazon.co.jp/dp/4898294146) |
 | エンジェル・ブレス | エンジェル・ブレス・FEEL COMICS（1997） | [mangal-db.com](https://mangal-db.com/manga/angel-bless) |
 | ひみつの階段 | ひみつの階段1・POPLARコミックス Azone（2002） | [poplar.co.jp](https://www.poplar.co.jp/book/search/result/archive/8681001.html) |
+| First Kiss | First Kiss・DOコミックス／東京三世社 | [amazon.co.jp](https://www.amazon.co.jp/dp/4812604389) |
+| 麗人な女性 | 麗人な女性・エメラルドコミックス／宙出版・主婦と生活社 | [order.mandarake.co.jp](https://order.mandarake.co.jp/order/detailPage/item?itemCode=1087317425) |
+| GIRL FRIEND | 収録集「STUDY AFTER SCHOOL」新装版・コアマガジン（2001）／ISBN 9784877344382 | [suruga-ya.jp](https://www.suruga-ya.jp/kaitori/kaitori_detail/XD946) |
+| リベルラ | リベルラ・TOEN COMICS／桃園書房 | [amazon.co.jp](https://www.amazon.co.jp/dp/4807831119) |
+| あたしの女に手を出すな | あたしの女に手を出すな・飛鳥新社（1999） | [amazon.co.jp](https://www.amazon.co.jp/dp/4870313812) |
+| メア | メア・ワニマガジンコミックス／書評掲載の現物カバー写真（下部注記を除去） | [fuyuri.seesaa.net](https://fuyuri.seesaa.net/article/MilkMorinaga-Mare.html) |
+| 電波ブギ 1,2 | 収録集「MILK SHELL（ミルクシェル）」・ホットミルクコミックス148／コアマガジン（2002） | [amazon.co.jp](https://www.amazon.co.jp/dp/487734568X) |
+| 綺蹟御殿 | 綺蹟御殿・WAKO・エメラルドコミックス／宙出版 | [amazon.co.jp](https://www.amazon.co.jp/dp/4872872851) |
+| Dystopia | Dystopia・ガムコミックス／ワニブックス（2001） | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/504005218) |
+| 上級生 | 収録集「Sweet & Bitter」・カルトコミックス／笠倉出版社 | [amazon.co.jp](https://www.amazon.co.jp/dp/4773005521) |
 | 禁断のくちづけ | 収録短編集「いたみ」・講談社コミックスデザート（1998） | [kodansha.co.jp](https://www.kodansha.co.jp/comic/products/0000036484) |
+| トレモロ | 収録集「DIVE」・ぶ〜けマーガレットコミックス／集英社（1998）／ISBN 9784088487786 | [fukkan.com](https://www.fukkan.com/fk/VoteDetail?no=20653) |
+| 天井の下 4話 | 天井の下・フィールコミックスゴールド／祥伝社（1999、第4話収録） | [amazon.co.jp](https://www.amazon.co.jp/dp/439676202X) |
+| 恋愛物語 | 収録集「地下鉄の風に吹かれて」・フィールコミックス344／祥伝社（2004） | [amazon.co.jp](https://www.amazon.co.jp/dp/4396763441) |
+| デッサン | デッサン・近代映画社（1999） | [amazon.co.jp](https://www.amazon.co.jp/dp/4764818892) |
+| 秘密の花園 | 秘密の花園・りぼんマスコットコミックスDIGITAL・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B07SWRHM96) |
 | あずまんが大王 | あずまんが大王 1年生・新装版（2009） | [shogakukan-comic.jp](https://shogakukan-comic.jp/book?isbn=9784091216953) |
+| エスケープ | エスケープ・シュベールコミックス／シュベール出版 | [amazon.co.jp](https://www.amazon.co.jp/dp/4883321940) |
 | ピエタ | 既有书影 | [mangal-db.com](https://mangal-db.com/manga/piet) |
+| 温室舞踏会 | 収録集「ご主人様に甘いりんごのお菓子」第1巻・バーズコミックス デラックス／幻冬舎コミックス・Kindle版 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01G8KG03Q) |
+| 散らない花 | 収録集「ディアマイン」第1巻・花とゆめコミックス／白泉社（2000） | [suruga-ya.jp](https://www.suruga-ya.jp/product/detail/502028526) |
+| ガールズ・ガーデン | ガールズ・ガーデン・ワールドコミックススペシャル／久保書店（とらのあな掲載書影） | [ecs.toranoana.jp](https://ecs.toranoana.jp/tora/ec/item/200001249418/) |
+| 時が許す夢の罪 | 収録集「にくらしいあなたへ」・ワニマガジンコミックス／ISBN 9784898294147 | [amazon.co.jp](https://www.amazon.co.jp/dp/4898294146) |
+| サユリさんの悩み | 収録集「かみさまお願い」・祥伝社コミック文庫／南Q太傑作選1（2005） | [amazon.co.jp](https://www.amazon.co.jp/dp/4396380291) |
+| シークレットガーデン | シークレットガーデン・江川広実／天児鳥子・ぶんか社・電子版 | [cmoa.jp](https://www.cmoa.jp/title/11967/) |
+| 初恋　～ういらぶ～ | 初恋ういらぶ・Jコミックテラス紙版（2016）／初出年とは別 | [amazon.co.jp](https://www.amazon.co.jp/dp/B01ERBQ5PG) |
+| バージンショック | バージンショック・マンガ図書館Z／作者公認電子配信版 | [r18.mangaz.com](https://r18.mangaz.com/series/detail/67671) |
 
 ## 待查队列
 
@@ -906,7 +981,7 @@ MADB由来目次と実物商品目次・作家年譜で藤井みほなの作品�
 - work-066 街角花だより（明石版）：文化庁の作家紹介が1995〜1996年を確認。明石版と後年の日和版を混同しない。原表の開始10号の独立確認・実売日は未了。
 - work-069 STAINLESS NIGHT―2021 SAYAKA：2021 SAYAKAの著者と2003年再版を確認。1995年の初版本・雑誌初出号は未確認。再版年月を初出へ流用しない。
 - work-070 ラブタンバリン：1999年文庫版と2003年復刻版を確認。これらを原表1995年の雑誌初出の根拠には使わない。初出誌・号は未確認。
-- work-072 続けるためのいくつかの方法：二次一覧に同題と1995年の記載はあるが、原表と独立した現物初出資料は特定できず。年・期次と実売日は未検証として原表を保持。
+- work-072 続けるためのいくつかの方法：既存の二次資料が「最後の初恋」収録を明記。初出1995年との記載はあるが、雑誌・巻号・実売日は未確認。原表の年を暫定保持。
 - work-073 小さな願い：読者の収録作品紹介で「デイト」収録を確認。後年の傑作選再録と区別し、原表1995年の雑誌初出号・実売日は未確認。
 - work-075 ラブ・ヴァイブス：集英社刊Love Vibesと後年の合本を確認。合本のFEEL YOUNG表記だけから本作初出誌を推定しない。原表1996年の初出号は未確認。
 - work-078 楽しい放課後：収録作品紹介で「楽しい放課後」2編の収録を確認。1997年の単行本書誌は原表1996年の初出を証明しない。雑誌開始号・実売日は未確認。
@@ -929,10 +1004,10 @@ MADB由来目次と実物商品目次・作家年譜で藤井みほなの作品�
 - work-112 初恋　～ういらぶ～：著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。
 - work-113 バージンショック：著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。
 
-尚缺封面75部，保留独立透明PNG占位。实际发售日有明确资料的仍只有8部；其余需要初刊现物、当年发售公告或馆藏资料，不能视为补全完成。
+尚缺封面0部，保留独立透明PNG占位。实际发售日有明确资料的仍只有8部；其余需要初刊现物、当年发售公告或馆藏资料，不能视为补全完成。
 
 ## 数据维护
 
 详情每个字段的问号只读取对应的 works.sources 字段，封面使用 cover_source；资料缺失时不添加无关的查证链接。各话来源使用 chapters.sources。手动更新数据后无需重新运行批量录入脚本。
 
-初次提交 a187400 保存实现基线；本轮研究仍为工作区变更，未另作提交。
+初次提交 a187400 保存固定对照基线；当前提交状态请查看 git log 和 git status，不在自动生成报告中推断。

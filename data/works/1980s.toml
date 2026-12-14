@@ -1,0 +1,1602 @@
+# Works in the 1980s.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-025"
+title = "メデュウサ"
+author = "山岸涼子"
+start = "1980-01"
+end = ""
+date_basis = "issue"
+magazine = "mag-18"
+magazine_label = "SFマンガ大全集"
+issue_start = "1980年1月号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "メデュウサ"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-025.png"
+cover_source = "https://www.amazon.co.jp/dp/4257916974"
+cover_image_url = "https://m.media-amazon.com/images/I/517PNK3-b+L.jpg"
+chapters = []
+cover_edition = "メデュウサ・サンコミックス／朝日ソノラマ（1982）"
+
+[[works.links]]
+url = "https://frostmoon.sakura.ne.jp/diary/archives/1743"
+label = "Frost Moon Project"
+category = "review"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4257916974"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "メデュウサ"
+author = "山岸涼子"
+start = "1980"
+end = ""
+date_basis = "issue"
+magazine = "mag-18"
+magazine_label = "SFマンガ大全集"
+issue_start = "1"
+issue_end = ""
+chapter_count = ""
+collection = "メデュウサ"
+summary = "恋愛っぽくなく象徴的なベッドシーン"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1980-01"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "サンコミックス収録版の初出表示の転記がSFマンガ大全集1980年1月号と記録。号標年月を記録し、発売日は未確認。"
+sources = [ "https://frostmoon.sakura.ne.jp/diary/archives/1743" ]
+
+[works.sources]
+debut_notes = [ "https://frostmoon.sakura.ne.jp/diary/archives/1743" ]
+start = [ "https://frostmoon.sakura.ne.jp/diary/archives/1743" ]
+issue_start = [ "https://frostmoon.sakura.ne.jp/diary/archives/1743" ]
+magazine_label = [ "https://frostmoon.sakura.ne.jp/diary/archives/1743" ]
+
+[[works]]
+id = "work-026"
+title = "海辺のカイン"
+author = "樹村みのり"
+start = "1980-06"
+end = "1981-03"
+date_basis = "issue"
+magazine = "mag-13"
+magazine_label = "月刊mimi"
+issue_start = "1980年6月号"
+issue_end = "3"
+volumes = "1"
+chapter_count = "5"
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-026.png"
+cover_source = "https://www.amazon.co.jp/dp/4938844087"
+cover_image_url = "https://m.media-amazon.com/images/I/51Vdbu+nXwL._SY385_.jpg"
+cover_edition = "海辺のカイン・樹村みのり作品集 少女編／ヘルスワーク協会（1998）"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4938844087"
+label = "Amazon"
+category = "shop"
+
+[[works.chapters]]
+date = "1980-06"
+title = "第1話"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[[works.chapters]]
+date = "1980-08"
+title = "第2話"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[[works.chapters]]
+date = "1980-11"
+title = "第3話"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[[works.chapters]]
+date = "1981-01"
+title = "第4話"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[[works.chapters]]
+date = "1981-03"
+title = "第5話"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[works.original]
+title = "海辺のカイン"
+author = "樹村みのり"
+start = "1980-06"
+end = "1981-03"
+date_basis = "issue"
+magazine = "mag-13"
+magazine_label = "月刊mimi"
+issue_start = "6"
+issue_end = "3"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1980-06"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作家作品目録がmimi1980年6・8・11月号、1981年1・3月号の全5回を記録。各月は号標年月であり、発売日は未確認。"
+sources = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html", "https://kotobank.jp/word/海辺のかいん-696459" ]
+
+[works.sources]
+debut_notes = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html", "https://kotobank.jp/word/海辺のかいん-696459" ]
+end = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+chapter_count = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+start = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+issue_start = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+magazine_label = [ "https://www.asahi-net.or.jp/~ud4i-ookb/kimura/works.html" ]
+
+[[works]]
+id = "work-027"
+title = "蜜の味"
+author = "わたなべまさこ"
+start = "1980-06"
+end = "1980"
+date_basis = "issue"
+magazine = "mag-19"
+magazine_label = "週刊明星"
+issue_start = "1980年26号（6月29日号）"
+issue_end = "31"
+volumes = "短"
+chapter_count = "6"
+collection = "悪女シリーズ 蜜の味"
+summary = ""
+notes = "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html"
+publication_details = ""
+romance = "O"
+protagonist = "O"
+adult = "?"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-027.png"
+cover_source = "https://www.amazon.co.jp/dp/B01ANS529C"
+cover_image_url = "https://m.media-amazon.com/images/I/71ip4N1zvfL._SY342_.jpg"
+chapters = []
+cover_edition = "わたなべまさこ名作集 悪女シリーズ2「蜜の味」・マーガレットコミックスDIGITAL・Kindle版"
+
+[[works.links]]
+url = "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html"
+label = "図書の家・作品リスト"
+category = "reference"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01ANS529C"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "蜜の味"
+author = "わたなべまさこ"
+start = "1980"
+end = "1980"
+date_basis = "issue"
+magazine = "mag-19"
+magazine_label = "週間明星"
+issue_start = "26"
+issue_end = "31"
+chapter_count = "6"
+collection = "悪女シリーズ 蜜の味"
+summary = "「亜矢　レズを特別視してはだめ（中略）人間には…ね　いろいろ愛のパターンがあるのよ」そう言う先生は実は女を手に入れるために手段選ばない人。←Lがネガティブに書かれた"
+links = "[\"https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html\"]"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1980-06-29"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作品目録が週刊明星1980年26号（6月29日号）〜31号、全6回を記録。原表の誌名「週間」を「週刊」に修正。号標日を実売日には採用しない。"
+sources = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+chapter_count = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+collection = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+start = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+issue_start = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+magazine_label = [ "https://www.toshonoie.net/shojo/05_list/watanabe-works-list00.html" ]
+
+[[works]]
+id = "work-028"
+title = "彼女たち"
+author = "樫みちよ"
+start = "1981"
+end = ""
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "14"
+issue_end = "36"
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-028.png"
+cover_source = "https://www.amazon.co.jp/dp/B0753CZ5H2"
+cover_image_url = "https://m.media-amazon.com/images/I/71+pVujEM+L._SY385_.jpg"
+chapters = []
+cover_edition = "彼女たち・ビーグリー・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B0753CZ5H2"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "彼女たち"
+author = "樫みちよ"
+start = "1981"
+end = ""
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "14"
+issue_end = "36"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "conflict"
+issue_date = "1981"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "原表は1981年14号開始、まんがseekは15〜35号と記録。独立した現物目次が未確認のため原表14号を保持し、15号を候補として記録。"
+sources = [ "https://mangaseek.net/work/108910.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/108910.html" ]
+magazine_label = [ "https://mangaseek.net/work/108910.html" ]
+
+[[works]]
+id = "work-029"
+title = "アプローズ―喝采"
+author = "有吉京子"
+start = "1981"
+end = "1999-02"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット/Eleganceイブ"
+issue_start = "1981年33号（第1部）"
+issue_end = "2月号"
+volumes = "4"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-029.png"
+cover_source = "https://books.rakuten.co.jp/rb/1519217/"
+cover_image_url = "https://tshop.r10s.jp/book/cabinet/2531/25317831.jpg?downsize=600:*"
+chapters = []
+cover_edition = "アプローズ－喝采－1・秋田文庫（2003）"
+
+[[works.links]]
+url = "https://books.rakuten.co.jp/rb/1519217/"
+label = "楽天ブックス"
+category = "shop"
+
+[works.original]
+title = "アプローズ―喝采"
+author = "有吉京子"
+start = "1981"
+end = "1999-02"
+date_basis = "issue"
+magazine = "mag-09"
+magazine_label = "週刊マーガレット/Eleganceイブ"
+issue_start = "33"
+issue_end = "2月号"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1981"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "第1部は週刊マーガレット1981年33号開始。講談社収録作品の初出欄にも同じ番号があるが「秘話」名義のため、作品単体の目録とも照合。後続誌を開始誌と混同しない。実売日未確認。"
+sources = [ "https://mangaseek.net/work/381.html", "https://www.kodansha.co.jp/comic/products/0000031587" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/381.html", "https://www.kodansha.co.jp/comic/products/0000031587" ]
+start = [ "https://mangaseek.net/work/381.html" ]
+issue_start = [ "https://mangaseek.net/work/381.html" ]
+
+[[works]]
+id = "work-030"
+title = "終止符(ピリオド)の響き"
+author = "万里村奈加"
+start = "1981-04"
+end = "1981-05"
+date_basis = "issue"
+magazine = "mag-13"
+magazine_label = "月刊mimi"
+issue_start = "1981年4月号（前編）"
+issue_end = "1981年5月号（後編）"
+volumes = "短"
+chapter_count = "2"
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-030.png"
+cover_source = "https://www.amazon.co.jp/dp/B0FRRK4N16"
+cover_image_url = "https://m.media-amazon.com/images/I/81il--vs00L._SY385_.jpg"
+cover_edition = "終止符（ピリオド）の響き・Kissコミックス／講談社・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B0FRRK4N16"
+label = "Amazon"
+category = "shop"
+
+[[works.chapters]]
+date = "1981-04"
+title = "前編"
+sources = [ "https://mangaseek.net/work/6859.html" ]
+
+[[works.chapters]]
+date = "1981-05"
+title = "後編"
+sources = [ "https://mangaseek.net/work/6859.html" ]
+
+[works.original]
+title = "終止符(ピリオド)の響き"
+author = "万里村奈加"
+start = "1981-05"
+end = ""
+date_basis = "issue"
+magazine = "mag-13"
+magazine_label = "月刊mimi"
+issue_start = "5"
+issue_end = "6"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1981-04"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "mimi1981年4・5月号の前後編。原表の5月開始・6月終了を修正。データベースの別欄の2〜3月を発売日とは断定しない。実売日未確認。"
+sources = [ "https://mangaseek.net/work/6859.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/6859.html" ]
+end = [ "https://mangaseek.net/work/6859.html" ]
+chapter_count = [ "https://mangaseek.net/work/6859.html" ]
+start = [ "https://mangaseek.net/work/6859.html" ]
+issue_start = [ "https://mangaseek.net/work/6859.html" ]
+magazine_label = [ "https://mangaseek.net/work/6859.html" ]
+
+[[works]]
+id = "work-031"
+title = "緑のエリオット"
+author = "木原敏江"
+start = "1981-09"
+end = "1981-09"
+date_basis = "issue"
+magazine = "mag-06"
+magazine_label = "月刊セブンティーン"
+issue_start = "1981年9月号"
+issue_end = "9"
+volumes = "短"
+chapter_count = ""
+collection = "ダイヤモンド・ゴジラーン"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-031.png"
+cover_source = "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html"
+cover_image_url = "https://www.horie-nobuo.com/dozi/ttb/book/akita/gozi.jpg"
+links = []
+chapters = []
+cover_edition = "収録短編集「ダイヤモンド・ゴジラーン」・秋田文庫（2001）"
+
+[works.original]
+title = "緑のエリオット"
+author = "木原敏江"
+start = "1981-09"
+end = "1981-09"
+date_basis = "issue"
+magazine = "mag-06"
+magazine_label = "月刊セブンティーン"
+issue_start = "9"
+issue_end = "9"
+chapter_count = ""
+collection = "ダイヤモンド・ゴジラーン"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1981-09"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "収録作品目録が初出「月刊セブンティーン1981年9月号」と明記。2001年の文庫版刊行と区別。実売日未確認。"
+sources = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+collection = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+start = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+issue_start = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+magazine_label = [ "https://www.horie-nobuo.com/dozi/ttb/book/t26aki-11dai.html" ]
+
+[[works]]
+id = "work-032"
+title = "イブたちの部屋"
+author = "長浜幸子"
+start = "1983-09"
+end = "1984"
+date_basis = "issue"
+magazine = "mag-33"
+magazine_label = "月刊ギャルコミ"
+issue_start = "1983年9月号（前編）"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "O"
+protagonist = "O"
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-032.png"
+cover_source = "https://www.suruga-ya.jp/product/detail/502019958"
+cover_image_url = "https://cdn.suruga-ya.jp/database/pics_webp/game/502019958.jpg.webp"
+cover_edition = "イブたちの部屋・GLコミックス／主婦の友社"
+
+[[works.links]]
+url = "https://www.suruga-ya.jp/product/detail/502019958"
+label = "駿河屋"
+category = "shop"
+
+[[works.chapters]]
+date = "1983-09"
+title = "前編"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+
+[[works.chapters]]
+date = "1983-11"
+title = "後編"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+
+[works.original]
+title = "イブたちの部屋"
+author = "長浜幸子"
+start = "1983"
+end = "1984"
+date_basis = "issue"
+magazine = "mag-24"
+magazine_label = "主婦の友社"
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1983-09"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "当年の雑誌別リスト原頁（印刷頁170、PDF49頁）を目視確認。9月号「前」、11月号「後」。原表の主婦の友社は出版社名なので初出誌を月刊ギャルコミに修正。1984年は単行本年で、原表終了年は別エピソードの有無を未確認のため保持。実売日未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1983_1.pdf#page=49" ]
+
+[[works]]
+id = "work-033"
+title = "北側校舎の桃色階段"
+author = "坂井久仁江"
+start = "1983"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "できそこないの赤毛のアン"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-033.png"
+cover_source = "https://www.amazon.co.jp/dp/4088542533"
+cover_image_url = "https://m.media-amazon.com/images/I/517bL2rEnOL._SY385_.jpg"
+chapters = []
+cover_edition = "収録集「できそこないの赤毛のアン」・セブンティーン・コミックス／集英社"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4088542533"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "北側校舎の桃色階段"
+author = "坂井久仁江"
+start = "1983"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = "できそこないの赤毛のアン"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "「できそこないの赤毛のアン」の著者と書誌は確認。対象短編の題名表記、1983年の初出誌・期次は未確認。類似題名から推測して修正しない。"
+sources = [ "https://mangaseek.net/work/3205.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/3205.html" ]
+
+[[works]]
+id = "work-034"
+title = "白薔薇ロマン"
+author = "美村 あきの"
+start = "1984-01"
+end = ""
+date_basis = "issue"
+magazine = "mag-03"
+magazine_label = "別冊少女フレンド"
+issue_start = "1"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "白薔薇ロマン"
+summary = "高校三年生の千明と親友の由奈。由奈は千明の片思いを知って怒り、二人の友情と恋心が揺れ動く。"
+notes = ""
+publication_details = ""
+romance = "O"
+protagonist = ""
+adult = "X"
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-034.png"
+cover_source = "https://mangal-db.com/manga/shirobara-roman"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3565/2000011033565.jpg?_ex=300x300"
+links = []
+chapters = []
+cover_edition = "白薔薇ろまん・電子書籍版"
+
+[works.original]
+title = "白薔薇ロマン"
+author = "美村 あきの"
+start = "1984-01"
+end = ""
+date_basis = "issue"
+magazine = "mag-03"
+magazine_label = "別冊少女フレンド"
+issue_start = "1"
+issue_end = ""
+chapter_count = ""
+collection = "白薔薇ロマン"
+summary = "片方は性的愛情じゃないと自認。片方は男と思ってたから好きでしたが、女でも変わらないと。「レズ」"
+
+[works.debut]
+status = "partial"
+issue_date = "1984-01"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "作品・著者と1984年刊単行本を確認。原表の1984年1月号は独立した初出資料で未確認のため暫定保持。単行本発売日を初出日には使わない。"
+sources = [ "https://mangaseek.net/work/7031.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/7031.html" ]
+summary = [ "https://mangal-db.com/manga/shirobara-roman" ]
+
+[[works]]
+id = "work-035"
+title = "フォロー・ミー"
+author = "ちばひさと"
+start = "1984-07"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "7"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "秋の蝶―ミステリー・ロマン傑作集"
+summary = ""
+notes = ""
+publication_details = ""
+romance = "△"
+protagonist = "O"
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-035.png"
+cover_source = "https://www.amazon.co.jp/dp/409172101X"
+cover_image_url = "https://m.media-amazon.com/images/I/51yfLS9HZJL._SY385_.jpg"
+chapters = []
+cover_edition = "収録集「秋の蝶」・プチフラワーコミックス／小学館"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/409172101X"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "フォロー・ミー"
+author = "ちばひさと"
+start = "1984-07"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "7"
+issue_end = ""
+chapter_count = ""
+collection = "秋の蝶―ミステリー・ロマン傑作集"
+summary = "運命の繋がり"
+
+[works.debut]
+status = "partial"
+issue_date = "1984-07"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "「秋の蝶」収録とプチフラワー掲載の書評を確認。1984年7月号の独立確認と実売日は未了。原表を暫定保持。"
+sources = [ "https://note.com/sakatarai30/n/ncb7d298e225a" ]
+
+[works.sources]
+debut_notes = [ "https://note.com/sakatarai30/n/ncb7d298e225a" ]
+collection = [ "https://note.com/sakatarai30/n/ncb7d298e225a" ]
+magazine_label = [ "https://note.com/sakatarai30/n/ncb7d298e225a" ]
+
+[[works]]
+id = "work-036"
+title = "だまし絵の街"
+author = "佐伯かよの"
+start = "1984-09"
+end = ""
+date_basis = "issue"
+magazine = "mag-14"
+magazine_label = "エレガンスイブ"
+issue_start = "9"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "熱帯椿(カトレア)"
+summary = ""
+notes = ""
+publication_details = ""
+romance = "△"
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-036.png"
+cover_source = "https://www.amazon.co.jp/dp/B01IEGDVB6"
+cover_image_url = "https://m.media-amazon.com/images/I/710DA5NC5iL._SY385_.jpg"
+chapters = []
+cover_edition = "収録集「熱帯椿」・ビーグリー・Kindle版"
+
+[[works.links]]
+url = "https://blog.livedoor.jp/yuri_amagasa/archives/50892471.html"
+label = "百合な日々"
+category = "review"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01IEGDVB6"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "だまし絵の街"
+author = "佐伯かよの"
+start = "1984-09"
+end = ""
+date_basis = "issue"
+magazine = "mag-14"
+magazine_label = "エレガンスイブ"
+issue_start = "9"
+issue_end = ""
+chapter_count = ""
+collection = "熱帯椿(カトレア)"
+summary = "性的愛情じゃないが、好きな男よりも重要と。モデルとマネージャーで光と影と形容されている"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "対象短編の書評はあるが初出期次の独立確認は未了。原表のエレガンスイブ1984年9月号を暫定保持。"
+sources = [ "https://blog.livedoor.jp/yuri_amagasa/archives/50892471.html" ]
+
+[works.sources]
+debut_notes = [ "https://blog.livedoor.jp/yuri_amagasa/archives/50892471.html" ]
+
+[[works]]
+id = "work-037"
+title = "ひとりぼっちのパンドラ"
+author = "島津郷子"
+start = "1982"
+end = ""
+date_basis = "issue"
+magazine = "mag-10"
+magazine_label = "週刊セブンティーン"
+issue_start = "1982年47号"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = "△"
+protagonist = "O"
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-037.png"
+cover_source = "https://manga.line.me/product/periodic?id=S141033"
+cover_image_url = "https://cdn-manga-static-file-origin.ldf-static.net/0hGSuqkGreGHxICAoRMDFnK31VHhMxZA91Ij5JSDNPEg97b1kpJGoDTThNRkxgPl96IDo/xxlarge"
+chapters = []
+cover_edition = "ひとりぼっちのパンドラ2・ビーグリー電子配信版"
+
+[[works.links]]
+url = "https://manga.line.me/product/periodic?id=S141033"
+label = "LINEマンガ"
+category = "shop"
+
+[works.original]
+title = "ひとりぼっちのパンドラ"
+author = "島津郷子"
+start = "1984"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+summary = "母の愛に飢えて義姉を独り占めしようとして仕掛けで姉の人間関係を破壊していく。"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1982"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1982年度の雑誌別リスト原頁（印刷頁107、PDF20頁）に週刊セブンティーン47号開始と明記。1984年は単行本年。週刊の47号を月に換算しない。実売日未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1982.pdf#page=20", "https://manga.hamaken.site/en/work/39745" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1982.pdf#page=20", "https://manga.hamaken.site/en/work/39745" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1982.pdf#page=20" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1982.pdf#page=20" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1982.pdf#page=20" ]
+
+[[works]]
+id = "work-038"
+title = "イブたちのバレンタイン"
+author = "長浜幸子"
+start = "1985-03"
+end = ""
+date_basis = "issue"
+magazine = "mag-33"
+magazine_label = "月刊ギャルコミ"
+issue_start = "1985年3月号"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-038.png"
+cover_source = "https://www.suruga-ya.jp/product/detail/502034607?tenpo_cd="
+cover_image_url = "https://cdn.suruga-ya.jp/database/pics_webp/game/502034607.jpg.webp"
+cover_edition = "イブたちのバレンタイン・GLコミックス／主婦の友社"
+
+[[works.links]]
+url = "https://www.suruga-ya.jp/product/detail/502034607?tenpo_cd="
+label = "駿河屋"
+category = "shop"
+
+[[works.chapters]]
+date = "1985-03"
+title = "イブたちのバレンタイン"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+
+[[works.chapters]]
+date = "1985-05"
+title = "続・イブたちのバレンタイン"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+
+[works.original]
+title = "イブたちのバレンタイン"
+author = "長浜幸子"
+start = "1985"
+end = ""
+date_basis = "issue"
+magazine = "mag-25"
+magazine_label = "主婦の友社?"
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1985-03"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1985年度作家別リスト原頁（印刷頁131、PDF12頁）を目視確認。3月号に本編、5月号に続編。原表の主婦の友社は出版社名で、初出誌はギャルコミ。実売日未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+
+[[works]]
+id = "work-039"
+title = "櫻の園"
+author = "吉田秋生"
+start = "1985-03"
+end = "1986"
+date_basis = "release"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = "1985年5月号"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = "女子高の演劇部が、創立記念日に向けてチェーホフの「桜の園」を準備する。部員それぞれの日常と心情を描く連作。"
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-039.png"
+cover_source = "https://mangal-db.com/manga/sakura-no-sono"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8602/2000000108602.jpg?_ex=300x300"
+links = []
+chapters = []
+
+[works.original]
+title = "櫻の園"
+author = "吉田秋生"
+start = "1985"
+date_basis = "issue"
+magazine = "mag-07"
+magazine_label = "LaLa"
+issue_start = ""
+
+[works.debut]
+status = "release_confirmed"
+issue_date = "1985-05"
+release_date = "1985-03-23"
+checked_at = "2026-12-13"
+notes = "第一話「花冷え」の掲載号と期次目次の発売日を確認。"
+sources = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php", "https://comich.vivian.jp/cr/ya/yoshida_akimi.php" ]
+
+[works.sources]
+debut_notes = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php", "https://comich.vivian.jp/cr/ya/yoshida_akimi.php" ]
+start = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php" ]
+issue_start = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php" ]
+magazine_label = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php" ]
+release_date = [ "https://comich.vivian.jp/mg/lala/1985/lala198505.php" ]
+summary = [ "https://mangal-db.com/manga/sakura-no-sono" ]
+
+[[works]]
+id = "work-040"
+title = "純愛はジゴロの愉しみ"
+author = "名香智子"
+start = "1985-08"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "8"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "純愛はジゴロの愉しみ"
+summary = ""
+notes = "http://www.naka-tomoko.com/siryoukan/magazine_list.html"
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-040.png"
+cover_source = "https://e-comi.shogakukan.co.jp/books/091786010000d0000000?rcmd=a3"
+cover_image_url = "https://sbc.e-comi.shogakukan.co.jp/contents/091786010000d0000000/thumbnail/thumbnail.webp"
+chapters = []
+cover_edition = "純愛はジゴロの愉しみ・小学館電子版"
+
+[[works.links]]
+url = "http://www.naka-tomoko.com/siryoukan/magazine_list.html"
+label = "名香智子・掲載誌リスト"
+category = "reference"
+
+[[works.links]]
+url = "https://e-comi.shogakukan.co.jp/books/091786010000d0000000?rcmd=a3"
+label = "小学館eコミックストア"
+category = "shop"
+
+[works.original]
+title = "純愛はジゴロの愉しみ"
+author = "名香智子"
+start = "1985-08"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "8"
+issue_end = ""
+chapter_count = ""
+collection = "純愛はジゴロの愉しみ"
+links = "[\"http://www.naka-tomoko.com/siryoukan/magazine_list.html\"]"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1985-08"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1985年度作家別リスト原頁（印刷頁131、PDF12頁）にプチフラワー8月号と明記。原表の1985年8月を確認。単行本1986年とは区別し、実売日は未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12", "https://e-comi.shogakukan.co.jp/books/091786010000d0000000?rcmd=a3" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12", "https://e-comi.shogakukan.co.jp/books/091786010000d0000000?rcmd=a3" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_1985_1.pdf#page=12" ]
+
+[[works]]
+id = "work-041"
+title = "明の明星学院の初夏"
+author = "坂井久仁江"
+start = "1986"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "バッドコネクション"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-041.png"
+cover_source = "https://www.amazon.co.jp/dp/4088640209"
+cover_image_url = "https://m.media-amazon.com/images/I/51x7eGB6njL._SY385_.jpg"
+chapters = []
+cover_edition = "収録集「バッドコネクション」・YOUNG YOUコミックス／集英社"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4088640209"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "明の明星学院の初夏"
+author = "坂井久仁江"
+start = "1986"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = "バッドコネクション"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "収録集「バッドコネクション」の著者は確認。対象短編の正確な題名と初出期次は独立資料を得られず、原表を保持。"
+sources = [ "https://mangaseek.net/work/3206.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/3206.html" ]
+
+[[works]]
+id = "work-042"
+title = "パロスの剣"
+author = "いがらしゆみこ"
+start = "1986-03"
+end = "1987"
+date_basis = "issue"
+magazine = "mag-34"
+magazine_label = "月刊ASUKA"
+issue_start = "1986年3月号"
+issue_end = ""
+volumes = "3"
+chapter_count = ""
+collection = ""
+summary = "王位継承者のエルミニア姫には、成人とともに結婚する定めがある。自らの生き方を求める姫は、一人の娘と出会う。"
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-042.png"
+cover_source = "https://mangal-db.com/manga/paros-no-ken"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2313/2000002272313.jpg?_ex=300x300"
+links = []
+chapters = []
+cover_edition = "パロスの剣1・電子書籍版"
+
+[works.original]
+title = "パロスの剣"
+author = "いがらしゆみこ"
+start = "1986"
+end = "1987"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1986-03"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "連載誌・開始号を二次資料で確認。原作は栗本薫、作画はいがらしゆみこ。原表の作者欄は作画名として保持。実売日と現物目次は引き続き確認。"
+sources = [ "https://en.wikipedia.org/wiki/The_Sword_of_Paros", "https://manga.hamaken.site/ja/work/63436" ]
+
+[works.sources]
+debut_notes = [ "https://en.wikipedia.org/wiki/The_Sword_of_Paros", "https://manga.hamaken.site/ja/work/63436" ]
+start = [ "https://en.wikipedia.org/wiki/The_Sword_of_Paros" ]
+issue_start = [ "https://en.wikipedia.org/wiki/The_Sword_of_Paros" ]
+magazine_label = [ "https://en.wikipedia.org/wiki/The_Sword_of_Paros" ]
+summary = [ "https://mangal-db.com/manga/paros-no-ken" ]
+
+[[works]]
+id = "work-043"
+title = "麒麟館グラフィティー"
+author = "吉村明美"
+start = "1986-04"
+end = "1992"
+date_basis = "issue"
+magazine = "mag-35"
+magazine_label = "プチコミック"
+issue_start = "1986年4月号"
+issue_end = ""
+volumes = "14"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-043.png"
+cover_source = "https://www.amazon.co.jp/dp/B009SHWVXU"
+cover_image_url = "https://m.media-amazon.com/images/I/714jVewFzLL._SY425_.jpg"
+chapters = []
+cover_edition = "麒麟館グラフィティー 第1巻・フラワーコミックス／小学館・Kindle版"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B009SHWVXU"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "麒麟館グラフィティー"
+author = "吉村明美"
+start = "1986"
+end = "1992"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1986-04"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "デジタル大辞泉プラスがプチコミック1986年4月号開始と記録。原表の14巻は版の数え方を未確認のため保持。実売日未確認。"
+sources = [ "https://kotobank.jp/word/麒麟館ぐらふいていー-705049", "https://ritsumei.repo.nii.ac.jp/record/8767/files/arck_2_komatsubara.pdf" ]
+
+[works.sources]
+debut_notes = [ "https://kotobank.jp/word/麒麟館ぐらふいていー-705049", "https://ritsumei.repo.nii.ac.jp/record/8767/files/arck_2_komatsubara.pdf" ]
+start = [ "https://kotobank.jp/word/麒麟館ぐらふいていー-705049" ]
+issue_start = [ "https://kotobank.jp/word/麒麟館ぐらふいていー-705049" ]
+magazine_label = [ "https://kotobank.jp/word/麒麟館ぐらふいていー-705049" ]
+
+[[works]]
+id = "work-044"
+title = "アポローンは嫉妬する"
+author = "名香智子"
+start = "1986-11"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "11"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "アポローンは嫉妬する"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-044.png"
+cover_source = "https://shogakukan-comic.jp/book?jdcn=091787710000d0000000"
+cover_image_url = "https://shogakukan-comic.jp/book-images/w400/books/4091787711.jpg"
+links = []
+chapters = []
+cover_edition = "アポローンは嫉妬する・PFビッグコミックス"
+
+[works.original]
+title = "アポローンは嫉妬する"
+author = "名香智子"
+start = "1986-11"
+end = ""
+date_basis = "issue"
+magazine = "mag-05"
+magazine_label = "プチフラワー"
+issue_start = "11"
+issue_end = ""
+chapter_count = ""
+collection = "アポローンは嫉妬する"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "小学館公式で作品と著者、続編関係を確認。電子書籍日付を初出には使わず、原表のプチフラワー1986年11月号を暫定保持。"
+sources = [ "https://shogakukan-comic.jp/book?jdcn=091787710000d0000000" ]
+
+[works.sources]
+debut_notes = [ "https://shogakukan-comic.jp/book?jdcn=091787710000d0000000" ]
+
+[[works]]
+id = "work-045"
+title = "ゆめのかよいじ"
+author = "大野安之"
+start = "1987-01"
+end = ""
+date_basis = "issue"
+magazine = "mag-36"
+magazine_label = "ヤングキング"
+issue_start = "1987年1月号"
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-045.png"
+cover_source = "https://www.amazon.co.jp/dp/B09KH3BKMW"
+cover_image_url = "https://m.media-amazon.com/images/I/81dQK4yWOJL._SY385_.jpg"
+chapters = []
+cover_edition = "ゆめのかよいじ【雑誌掲載版】・Jコミックテラス×ナンバーナイン・Kindle版（2021）"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B09KH3BKMW"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "ゆめのかよいじ"
+author = "大野安之"
+start = "1987"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1987-01"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "1987年1〜4月号と1988年1〜4月号掲載の初出版を対象とする。2001年の大幅改稿版は初出には使わない。実売日未確認。"
+sources = [ "https://www.yominoma.jp/details/3390" ]
+
+[works.sources]
+debut_notes = [ "https://www.yominoma.jp/details/3390" ]
+start = [ "https://www.yominoma.jp/details/3390" ]
+issue_start = [ "https://www.yominoma.jp/details/3390" ]
+magazine_label = [ "https://www.yominoma.jp/details/3390" ]
+
+[[works]]
+id = "work-046"
+title = "天使たちの午後II"
+author = "SABE"
+start = "1988"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = "O"
+read = ""
+cover = "covers/work-046.png"
+cover_source = "https://oryo-books.shop-pro.jp/?pid=40011200"
+cover_image_url = "https://img08.shop-pro.jp/PA01038/015/product/40011200.jpg?cmsp_timestamp=20251005193420"
+chapters = []
+cover_edition = "天使たちの午後II・SABE／白夜書房（古書店記載1988年初版）"
+
+[[works.links]]
+url = "https://oryo-books.shop-pro.jp/?pid=40011200"
+label = "澱夜書房"
+category = "shop"
+
+[works.original]
+title = "天使たちの午後II"
+author = "SABE"
+start = "1988"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+summary = "12月20日公開　ゲーム改, amz1800"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "SABEのゲーム原作漫画で、1988年12月刊の同名本が存在。ゲーム自体の発売年と混同しない。雑誌初出の有無・期次と実売日は未確認。"
+sources = [ "https://mangaseek.net/work/17227.html", "https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-author=%22S.+ABE%22&size=20" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/17227.html", "https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-author=%22S.+ABE%22&size=20" ]
+
+[[works]]
+id = "work-047"
+title = "唇"
+author = "花村えい子"
+start = "1988"
+end = ""
+date_basis = "issue"
+magazine = "mag-23"
+magazine_label = "ミステリーJour"
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-047.png"
+cover_source = "https://x.com/FlorsEnversa/status/1617654442043768832/photo/1"
+cover_image_url = "local:FnMQC0FXEAAni_V.jpg"
+links = []
+chapters = []
+cover_edition = "「唇」・花村えい子・雑誌掲載のカラー扉見開き（カードは左半分、詳細は全体／ユーザー提供画像）"
+detail_image = "covers/work-047-full.webp"
+
+[works.original]
+title = "唇"
+author = "花村えい子"
+start = "1988"
+end = ""
+date_basis = "issue"
+magazine = "mag-23"
+magazine_label = "ミステリーJour"
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+summary = "http://www.eiko-hanamura.com/works/802/"
+links = "[\"http://www.eiko-hanamura.com/works/802/\"]"
+
+[works.debut]
+status = "partial"
+issue_date = "1988"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "京都精華大学の原画資料目録が「唇」1988年・ミステリーJourと記録。年と掲載誌は確認、開始号と実売日は未確認。"
+sources = [ "https://imrc.jp/report/research_report01.pdf#page=78" ]
+
+[works.sources]
+debut_notes = [ "https://imrc.jp/report/research_report01.pdf#page=78" ]
+start = [ "https://imrc.jp/report/research_report01.pdf#page=78" ]
+magazine_label = [ "https://imrc.jp/report/research_report01.pdf#page=78" ]
+
+[[works]]
+id = "work-048"
+title = "Moonlight Flowers 月下美人"
+author = "津雲むつみ"
+start = "1989-11"
+end = "1990-01"
+date_basis = "issue"
+magazine = "mag-15"
+magazine_label = "OFFICE YOU"
+issue_start = "1989年11月号"
+issue_end = "1"
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = "夫のもとを離れた女性が、学生時代の友人を訪ねる。再会を通して二人の想いを描く。"
+notes = ""
+publication_details = "89/11\n'89/12\n'90/1"
+romance = ""
+protagonist = ""
+adult = "X"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-048.png"
+cover_source = "https://mangal-db.com/manga/moonlight-flowers"
+cover_image_url = "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2196/9784087852196.jpg?_ex=200x200"
+links = []
+cover_edition = "津雲むつみ傑作選5 Moonlight Flowers・YOU漫画文庫（2001）"
+
+[[works.chapters]]
+date = "1989-11"
+title = "第 1 话"
+
+[[works.chapters]]
+date = "1989-12"
+title = "第 2 话"
+
+[[works.chapters]]
+date = "1990-01"
+title = "第 3 话"
+
+[works.original]
+title = "Moonlight Flowers 月下美人"
+author = "津雲むつみ"
+start = "1989-11"
+end = "1990-01"
+date_basis = "issue"
+magazine = "mag-15"
+magazine_label = "OFFICE YOU"
+issue_start = "11"
+issue_end = "1"
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "1989-11"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "Office YOU1989年11月号〜1990年1月号を作品目録で確認。原表の期間を維持。毎話の実売日は未確認。"
+sources = [ "https://mangaseek.net/work/4677.html" ]
+
+[works.sources]
+debut_notes = [ "https://mangaseek.net/work/4677.html" ]
+start = [ "https://mangaseek.net/work/4677.html" ]
+issue_start = [ "https://mangaseek.net/work/4677.html" ]
+magazine_label = [ "https://mangaseek.net/work/4677.html" ]
+end = [ "https://mangaseek.net/work/4677.html" ]
+summary = [ "https://mangal-db.com/manga/moonlight-flowers" ]
+
+[[works]]
+id = "work-049"
+title = "好 SUKI"
+author = "奥浩哉"
+start = "1989"
+end = "1991"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "奥浩哉短編集 赤"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-049.png"
+cover_source = "https://www.suruga-ya.jp/product/detail/503025570"
+cover_image_url = "https://cdn.suruga-ya.jp/database/pics_webp/game/503025570.jpg.webp"
+chapters = []
+cover_edition = "収録集「奥浩哉短編集 赤 完全版」・ヤングジャンプコミックス／集英社"
+
+[[works.links]]
+url = "https://www.suruga-ya.jp/product/detail/503025570"
+label = "駿河屋"
+category = "shop"
+
+[works.original]
+title = "好 SUKI"
+author = "奥浩哉"
+start = "1989"
+end = "1991"
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "集英社公式目次で「好」全7編の収録を確認。「HEN」との関連も公式に明記。1989年の雑誌初出期次・実売日は未確認で、1999年の短編集発売日とは区別。"
+sources = [ "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000028218400" ]
+
+[works.sources]
+debut_notes = [ "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000028218400" ]
+collection = [ "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000028218400" ]
+author = [ "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08X10000000028218400" ]

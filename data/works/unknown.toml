@@ -1,0 +1,243 @@
+# Works with an unknown timeline year.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-109"
+title = "時が許す夢の罪"
+author = "森永みるく"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = "1"
+collection = "にくらしいあなたへ"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-109.png"
+cover_source = "https://www.amazon.co.jp/dp/4898294146"
+cover_image_url = "https://m.media-amazon.com/images/I/51hqj8-6OzL._SY342_.jpg"
+chapters = []
+cover_edition = "収録集「にくらしいあなたへ」・ワニマガジンコミックス／ISBN 9784898294147"
+
+[[works.links]]
+url = "https://www.ishiyuri.com/entry/20081108/1226120367"
+label = "石壁に百合の花咲く"
+category = "review"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4898294146"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "時が許す夢の罪"
+author = "森永みるく"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = "1"
+collection = "にくらしいあなたへ"
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "書評で同名短編が「にくらしいあなたへ」に収録されていることを確認。収録集2000年を短編初出年とは扱わず、原表の年代不明を保持。"
+sources = [ "https://www.ishiyuri.com/entry/20081108/1226120367" ]
+
+[works.sources]
+debut_notes = [ "https://www.ishiyuri.com/entry/20081108/1226120367" ]
+collection = [ "https://www.ishiyuri.com/entry/20081108/1226120367" ]
+
+[[works]]
+id = "work-111"
+title = "シークレットガーデン"
+author = "江川広実"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-111.png"
+cover_source = "https://www.cmoa.jp/title/11967/"
+cover_image_url = "https://cmoa.akamaized.net/data/image/title/title_0000011967/VOLUME/100000119670001.jpg"
+links = []
+chapters = []
+cover_edition = "シークレットガーデン・江川広実／天児鳥子・ぶんか社・電子版"
+
+[works.original]
+title = "シークレットガーデン"
+author = "江川広美"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "公式配信・著者作品一覧で筆名「江川広実」を確認し、原表の「広美」を修正。1995年の同名単行本はあるが、雑誌初出か書き下ろしか未確認のため年代不明を維持。"
+sources = [ "https://www.cmoa.jp/title/11967/", "https://mangaseek.net/work/1272.html" ]
+
+[works.sources]
+debut_notes = [ "https://www.cmoa.jp/title/11967/", "https://mangaseek.net/work/1272.html" ]
+author = [ "https://www.cmoa.jp/title/11967/" ]
+
+[[works]]
+id = "work-112"
+title = "初恋　～ういらぶ～"
+author = "江川広実"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-112.png"
+cover_source = "https://www.amazon.co.jp/dp/B01ERBQ5PG"
+cover_image_url = "https://m.media-amazon.com/images/I/41vCrEOCvPL._SY445_SX342_ML2_.jpg"
+chapters = []
+cover_edition = "初恋ういらぶ・Jコミックテラス紙版（2016）／初出年とは別"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01ERBQ5PG"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "初恋　～ういらぶ～"
+author = "江川広美"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。"
+sources = [ "https://r18.mangaz.com/authors/detail/333" ]
+
+[works.sources]
+debut_notes = [ "https://r18.mangaz.com/authors/detail/333" ]
+author = [ "https://r18.mangaz.com/authors/detail/333" ]
+
+[[works]]
+id = "work-113"
+title = "バージンショック"
+author = "江川広実"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-113.png"
+cover_source = "https://r18.mangaz.com/series/detail/67671"
+cover_image_url = "https://mangaz-books.j-comi.jp/Books/67/67671/cover1716818108.webp"
+chapters = []
+cover_edition = "バージンショック・マンガ図書館Z／作者公認電子配信版"
+
+[[works.links]]
+url = "https://r18.mangaz.com/series/detail/67671"
+label = "マンガ図書館Z"
+category = "shop"
+
+[works.original]
+title = "バージンショック"
+author = "江川広美"
+start = ""
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "著者公認の作品一覧で筆名「江川広実」と作品を確認し、原表の「広美」を修正。電子公開2016年は初出とは扱わず、原表の年代不明を保持。"
+sources = [ "https://r18.mangaz.com/authors/detail/333" ]
+
+[works.sources]
+debut_notes = [ "https://r18.mangaz.com/authors/detail/333" ]
+author = [ "https://r18.mangaz.com/authors/detail/333" ]

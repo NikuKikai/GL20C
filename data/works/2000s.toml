@@ -1,0 +1,392 @@
+# Works in the 2000s.
+# Verified release dates take precedence over provisional issue dates.
+
+[[works]]
+id = "work-100"
+title = "エスケープ"
+author = "松原香織"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-100.png"
+cover_source = "https://www.amazon.co.jp/dp/4883321940"
+cover_image_url = "https://m.media-amazon.com/images/I/51Y3nK6yXfL._SY385_.jpg"
+chapters = []
+cover_edition = "エスケープ・シュベールコミックス／シュベール出版"
+cover_blur = true
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/4883321940"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "エスケープ"
+author = "松原香織"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "2000年当時の書評で、リベルラの後続作品としてエスケープの単行本を確認。対象の雑誌開始号と実売日は未確認。"
+sources = [ "https://hkimoto.sakura.ne.jp/archive/neko_r/nkr_db02.htm" ]
+
+[works.sources]
+debut_notes = [ "https://hkimoto.sakura.ne.jp/archive/neko_r/nkr_db02.htm" ]
+
+[[works]]
+id = "work-102"
+title = "温室舞踏会"
+author = "藤田貴美"
+start = "2000-06"
+end = ""
+date_basis = "issue"
+magazine = "mag-48"
+magazine_label = "きみとぼく"
+issue_start = "2000年6月号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "ご主人様に甘いりんごのお菓子 1"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-102.png"
+cover_source = "https://www.amazon.co.jp/dp/B01G8KG03Q"
+cover_image_url = "https://m.media-amazon.com/images/I/519hwVDwROL._SY445_SX342_QL70_ML2_.jpg"
+chapters = []
+cover_edition = "収録集「ご主人様に甘いりんごのお菓子」第1巻・バーズコミックス デラックス／幻冬舎コミックス・Kindle版"
+
+[[works.links]]
+url = "https://www.ishiyuri.com/entry/20071105/1194253658"
+label = "石壁に百合の花咲く"
+category = "review"
+
+[[works.links]]
+url = "https://www.amazon.co.jp/dp/B01G8KG03Q"
+label = "Amazon"
+category = "shop"
+
+[works.original]
+title = "温室舞踏会"
+author = "藤田貴美"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "2000-06"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "2000年度漫画家作品リストは「温室舞踏会」きみぼく6月号と記録。著者名OCRに誤りがあるため収録集の書評と著者名を照合。実売日未確認。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=33", "https://www.ishiyuri.com/entry/20071105/1194253658" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=33", "https://www.ishiyuri.com/entry/20071105/1194253658" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=33" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=33" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=33" ]
+
+[[works]]
+id = "work-103"
+title = "散らない花"
+author = "高尾滋"
+start = "2000-03"
+end = ""
+date_basis = "issue"
+magazine = "mag-12"
+magazine_label = "ザ・花とゆめ"
+issue_start = "2000年3月1日号"
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = "ディアマイン 1"
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-103.png"
+cover_source = "https://www.suruga-ya.jp/product/detail/502028526"
+cover_image_url = "https://cdn.suruga-ya.jp/database/pics_webp/game/502028526.jpg.webp"
+chapters = []
+cover_edition = "収録集「ディアマイン」第1巻・花とゆめコミックス／白泉社（2000）"
+
+[[works.links]]
+url = "https://www.suruga-ya.jp/product/detail/502028526"
+label = "駿河屋"
+category = "shop"
+
+[works.original]
+title = "散らない花"
+author = "高尾滋"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-12"
+magazine_label = "ザ・花とゆめ3/1号"
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+summary = "『不思議図書館 ～高尾滋作品集～ 1巻』収録。主人公はノンケ。ルームメイトが以前同性愛で心中した亡霊。"
+
+[works.debut]
+status = "issue_confirmed"
+issue_date = "2000-03-01"
+release_date = ""
+checked_at = "2026-12-13"
+notes = "当年作品目録と収録単行本情報でザ・花とゆめ3月1日号掲載を照合。3月1日は号標日で発売日としては未採用。ディアマイン本編とは別の収録短編。"
+sources = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22", "https://manga.hamaken.site/en/work/5359" ]
+
+[works.sources]
+debut_notes = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22", "https://manga.hamaken.site/en/work/5359" ]
+start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22" ]
+magazine_label = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22" ]
+issue_start = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22" ]
+collection = [ "https://www.meiji.ac.jp/manga/yonezawa_lib/pdf/puff_list_2000_1.pdf#page=22" ]
+
+[[works]]
+id = "work-104"
+title = "ガールズ・ガーデン"
+author = "へっぽこくん"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-104.png"
+cover_source = "https://ecs.toranoana.jp/tora/ec/item/200001249418/"
+cover_image_url = "https://ecdnimg.toranoana.jp/ec/img/20/0001/24/94/200001249418-1p.jpg"
+chapters = []
+cover_edition = "ガールズ・ガーデン・ワールドコミックススペシャル／久保書店（とらのあな掲載書影）"
+
+[[works.links]]
+url = "https://ecs.toranoana.jp/tora/ec/item/200001249418/"
+label = "とらのあな"
+category = "shop"
+
+[works.original]
+title = "ガールズ・ガーデン"
+author = "へっぽこくん"
+start = "2000"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+chapter_count = ""
+collection = ""
+
+[works.debut]
+status = "partial"
+issue_date = ""
+release_date = ""
+checked_at = "2026-12-13"
+notes = "2000年刊と2002年刊の書籍情報が混在。初出誌・掲載号が未確認なので、後年の日付で範囲外にせず原表2000年を暫定保持。"
+sources = [ "https://d.hatena.ne.jp/keyword/へっぽこくん", "https://www.maruzenjunkudo.co.jp/products/9784765906791" ]
+
+[works.sources]
+debut_notes = [ "https://d.hatena.ne.jp/keyword/へっぽこくん", "https://www.maruzenjunkudo.co.jp/products/9784765906791" ]
+
+[[works]]
+id = "work-105"
+title = "Honey-honey pie"
+author = "坂井久仁江"
+start = "2001"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-105.png"
+cover_source = ""
+cover_image_url = ""
+links = []
+chapters = []
+
+[works.original]
+[[works]]
+id = "work-106"
+title = "スウィートスキル"
+author = "松原香織"
+start = "2002"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "1"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = "O"
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-106.png"
+cover_source = ""
+cover_image_url = ""
+links = []
+chapters = []
+
+[works.original]
+[[works]]
+id = "work-107"
+title = "お花畑ルララ"
+author = "藤田貴美"
+start = "2002"
+end = ""
+date_basis = "issue"
+magazine = "mag-26"
+magazine_label = ""
+issue_start = ""
+issue_end = ""
+volumes = "短"
+chapter_count = ""
+collection = ""
+summary = ""
+notes = ""
+publication_details = ""
+romance = ""
+protagonist = ""
+adult = ""
+verified = ""
+scan = ""
+owned = ""
+read = ""
+cover = "covers/work-107.png"
+cover_source = ""
+cover_image_url = ""
+links = []
+chapters = []
+
+[works.original]
+[[works]]
+id = "work-108"
+title = "スロウ"
+author = "南Q太"
+start = "2007-09"
+end = "2007-12"
+date_basis = "issue"
+magazine = "mag-17"
+magazine_label = "フィールヤング"
+issue_start = "9"
+issue_end = "12"
+volumes = "1"
+chapter_count = "4"
+collection = ""
+summary = ""
+notes = ""
+publication_details = "9\\10\\11\\12"
+romance = ""
+protagonist = ""
+adult = ""
+verified = "O"
+scan = ""
+owned = "O"
+read = "O"
+cover = "covers/work-108.png"
+cover_source = ""
+cover_image_url = ""
+links = []
+
+[[works.chapters]]
+date = "2007-09"
+title = "第 1 话"
+
+[[works.chapters]]
+date = "2007-10"
+title = "第 2 话"
+
+[[works.chapters]]
+date = "2007-11"
+title = "第 3 话"
+
+[[works.chapters]]
+date = "2007-12"
+title = "第 4 话"
+
+[works.original]

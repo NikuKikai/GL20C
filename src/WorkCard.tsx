@@ -7,6 +7,7 @@ import type { Work } from './types'
 import { useCardExpansion } from './useCardExpansion'
 import { useLocale } from './i18n'
 import Detail from './Detail'
+import AdultBadge from './AdultBadge'
 
 interface Props {
   position: PositionedWork
@@ -57,7 +58,8 @@ export default function WorkCard({ position, cardWidth, cardHeight, cardScale, a
   >
     <div className="card-flipper" style={{ transform: expanded ? undefined : 'rotateY(0rad)' }}>
       <div className="card-front" aria-hidden={expanded ? true : undefined}><div className="card-surface">
-        <img src={assetUrl(work.cover)} alt="" draggable={false} onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} />
+        <img className={work.cover_blur ? 'cover-blurred' : undefined} src={assetUrl(work.cover)} alt="" draggable={false} onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} />
+        <AdultBadge work={work} />
         {!work.cover_source && <span className="placeholder-mark" aria-hidden="true">✳</span>}
         <div className="card-caption" lang="ja"><h2>{work.title}</h2><p>{work.author}</p></div>
         <span className="card-open" aria-hidden="true"><ArrowUpRight size={17} /></span>

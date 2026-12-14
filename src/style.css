@@ -91,6 +91,13 @@ a { color: inherit; }
 .card-surface { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 4px; background: color-mix(in srgb, var(--group-color) 20%, #faf5ed); box-shadow: 0 10px 22px -4px #2a182652, 0 4px 10px -1px #2a182636, 0 0 0 1px #ffffffbb; transition: transform .23s, box-shadow .23s; transform-origin: top center; }
 .work-card.active .card-surface { transform: scale(1.12); box-shadow: 0 18px 36px -4px #24132066, 0 8px 16px -2px #24132040, 0 0 0 2px white; }
 .card-surface > img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.cover-blurred { filter: blur(5px); clip-path: inset(0); }
+.adult-badge { display: inline-block; background: #cf1738; color: #fff; border-radius: 3px; padding: 3px 6px; font-size: 12px; line-height: 1.2; font-weight: 800; letter-spacing: .025em; }
+.card-surface > .adult-label { position: absolute; top: 8px; right: 8px; z-index: 3; pointer-events: none; }
+.card-surface > .adult-label .adult-badge { font-size: calc(12px * var(--card-scale, 1)); padding: calc(3px * var(--card-scale, 1)) calc(6px * var(--card-scale, 1)); }
+.card-surface > .adult-label ~ .card-open { top: 38px; }
+.detail-heading .adult-label { display: inline-flex; align-items: center; gap: 4px; margin-left: 12px; vertical-align: middle; white-space: nowrap; }
+.detail-heading .adult-badge { font-size: 14px; }
 .card-surface::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #140b1910, transparent 30%, #1e0f2422 50%, #201023ec 100%); pointer-events: none; }
 .placeholder .card-surface { background-image: linear-gradient(145deg, #fff9, transparent 65%), repeating-linear-gradient(0deg, #fff2 0, #fff2 1px, transparent 1px, transparent 4px); }
 .placeholder .card-surface::after { background: linear-gradient(180deg, transparent 32%, color-mix(in srgb, var(--group-color) 16%, transparent), color-mix(in srgb, var(--group-color) 72%, #241328) 100%); }
@@ -164,6 +171,7 @@ a { color: inherit; }
 .detail-back { position: absolute; inset: 0; border-radius: 8px; backface-visibility: hidden; box-shadow: 0 18px 80px #1c101d50; transform: rotateY(180deg); background: #f7f3eced; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; user-select: text; -webkit-user-select: text; }
 .detail-back::-webkit-scrollbar { display: none; }
 .detail-ghost { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .085; pointer-events: none; filter: saturate(.7); }
+.detail-ghost.cover-blurred { filter: saturate(.7) blur(5px); }
 .detail-close { position: sticky; top: 17px; float: right; right: 17px; margin: 17px 17px 0 0; z-index: 3; background: #fcf8f3dd; }
 .detail-content { position: relative; z-index: 1; padding: 42px 52px 60px; }
 .detail-heading { padding-bottom: 25px; border-bottom: 1px solid #bb9faf77; margin-bottom: 28px; }
@@ -173,6 +181,8 @@ a { color: inherit; }
 .detail-grid { display: grid; grid-template-columns: 175px minmax(0,1fr); gap: 36px; }
 .detail-book img { display: block; width: 100%; min-height: 200px; background: #c2a7a920; box-shadow: 2px 5px 15px #5f483e18; border-radius: 3px; }
 .detail-book > span { display: block; text-align: center; font-size: 12px; color: #92798a; margin-top: 12px; }
+.detail-book.detail-book-full img { height: auto; min-height: 0; object-fit: contain; }
+@media (max-width: 480px) { .detail-book.detail-book-full { float: left; margin: 0 16px 18px 0; } }
 .metadata { margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; row-gap: 18px; }
 .metadata-wide { grid-column: 1 / -1; }
 .metadata div { min-width: 0; }
@@ -185,6 +195,10 @@ a { color: inherit; }
 .detail-main h2 { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; margin: 0 0 12px; color: var(--accent); }
 .detail-main section p { font-size: 15px; line-height: 1.95; margin: 0; color: #645260; overflow-wrap: anywhere; }
 .preserve-lines { white-space: pre-wrap; }
+.detail-summary { font-size: 15px; line-height: 1.95; color: #645260; overflow-wrap: anywhere; }
+.detail-summary .source-popover { left: auto; right: 0; }
+.detail-link-group + .detail-link-group { margin-top: 16px; }
+.detail-link-group h3 { margin: 0 0 8px; font-size: 13px; font-weight: 650; color: #796473; }
 .chapter-list { margin: 0; padding: 0; list-style: none; }
 .chapter-list li { display: flex; gap: 18px; padding: 10px 0; border-bottom: 1px solid #c2a8b64d; font-size: 14px; line-height: 1.7; }
 .chapter-list time { color: #9b587d; font-size: 13px; font-weight: 600; flex-shrink: 0; }

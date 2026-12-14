@@ -1,4 +1,6 @@
 export interface Chapter { date: string; title: string; release_date?: string; sources?: string[] }
+export type RelatedLinkCategory = 'shop' | 'review' | 'reference'
+export interface RelatedLink { url: string; label: string; category: RelatedLinkCategory }
 export type InformationField = 'title' | 'author' | 'start' | 'release_date' | 'magazine_label' | 'issue_start' | 'end' | 'volumes' | 'chapter_count' | 'collection' | 'summary' | 'publication_details' | 'notes' | 'debut_notes' | 'romance' | 'protagonist' | 'adult' | 'cover'
 export interface Debut {
   status: 'release_confirmed' | 'issue_confirmed' | 'partial' | 'conflict' | 'not_applicable'
@@ -33,10 +35,12 @@ export interface Work {
   cover_source: string
   cover_image_url: string
   cover_edition?: string
+  cover_blur?: boolean
+  detail_image?: string
   debut?: Debut
   original?: Record<string, string>
   sources?: Partial<Record<InformationField, string[]>>
-  links: string[]
+  links: RelatedLink[]
   chapters: Chapter[]
 }
 export interface Group { id: string; label: string; color: string }

@@ -1,6 +1,6 @@
 # 与原表的差异
 
-核对日期：2026-12-13。对照初次导入提交 `a187400`；原 Markdown 未改动。这里列出前后两批全部差异，不把新补全的空白或号标／发行日口径变化视为原表错误。
+记录更新日期：2026-12-14。对照初次导入提交 `a187400`；原 Markdown 未改动。这里列出全部已录入的差异，不把新补全的空白或号标／发行日口径变化视为原表错误。
 
 ## 更正及需要注意的区别
 
@@ -141,6 +141,7 @@
 | ハトシェプスト | 首载期次 | （空白） | 1995年10月号 | [kotobank.jp](https://kotobank.jp/word/はとしぇぷすと-3163467) |
 | リカって感じ！？ | 时间轴起点 | 1995 | 1995-06 | [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=フリーネ) |
 | リカって感じ！？ | 首载期次 | （空白） | フリーネ 第1号（1995年6月15日号） | [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=フリーネ) |
+| 続けるためのいくつかの方法 | 收录集 | （空白） | 最後の初恋 | [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=20%E4%B8%96%E7%B4%80%E3%81%AE%E7%99%BE%E5%90%88%E6%BC%AB%E7%94%BB) |
 | 小さな願い | 收录集 | （空白） | デイト | [tricolour22.hatenablog.com](https://tricolour22.hatenablog.com/entry/2015/12/25/000800) |
 | Blue | 时间轴起点 | 1996 | 1996-01 | [bgm.tv](https://bgm.tv/subject/30309) |
 | Blue | 杂志 | （空白） | COMICアレ！ | [bgm.tv](https://bgm.tv/subject/30309) |
@@ -168,6 +169,7 @@
 | 電波ブギ 1,2 | 杂志 | （空白） | 漫画ホットミルク | [mixi.jp](https://mixi.jp/view_bbs.pl?comm_id=226856&id=1415313) |
 | 電波ブギ 1,2 | 首载期次 | （空白） | 1998年3月号 | [mixi.jp](https://mixi.jp/view_bbs.pl?comm_id=226856&id=1415313) |
 | 電波ブギ 1,2 | 收录集 | （空白） | MILK SHELL | [mixi.jp](https://mixi.jp/view_bbs.pl?comm_id=226856&id=1415313) |
+| 電波ブギ 1,2 | R18 | （空白） | O | [amazon.co.jp](https://www.amazon.co.jp/dp/487734568X) |
 | 綺蹟御殿 | 杂志 | （空白） | 美粋 | [blog.livedoor.jp](https://blog.livedoor.jp/yuri_amagasa/archives/51429730.html) |
 | Dystopia | 杂志 | （空白） | コミックガム | [mangaseek.net](https://mangaseek.net/work/27823.html) |
 | 上級生 | 收录集 | （空白） | Sweet & Bitter | [ishiyuri.com](https://www.ishiyuri.com/entry/20081016/1224126889) |
@@ -183,6 +185,7 @@
 | 恋愛物語 | 时间轴起点 | 1999 | 1999-07 | [mangaseek.net](https://mangaseek.net/work/37927.html) |
 | 恋愛物語 | 杂志 | （空白） | フィールヤング | [mangaseek.net](https://mangaseek.net/work/37927.html) |
 | 恋愛物語 | 首载期次 | （空白） | 1999年7月号（読切版） | [mangaseek.net](https://mangaseek.net/work/37927.html) |
+| 恋愛物語 | 收录集 | （空白） | 地下鉄の風に吹かれて | [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=20%E4%B8%96%E7%B4%80%E3%81%AE%E7%99%BE%E5%90%88%E6%BC%AB%E7%94%BB)、[amazon.co.jp](https://www.amazon.co.jp/dp/4396763441) |
 | 秘密の花園 | 时间轴起点 | 1999 | 1998-03 | [indexindex.net](https://indexindex.net/creator.php?creator_id=4925) |
 | 秘密の花園 | 杂志 | （空白） | りぼん | [indexindex.net](https://indexindex.net/creator.php?creator_id=4925) |
 | 秘密の花園 | 首载期次 | （空白） | 1998年3月号 | [indexindex.net](https://indexindex.net/creator.php?creator_id=4925) |
@@ -203,6 +206,7 @@
 | サユリさんの悩み | 时间轴起点 | （空白） | 1996 | [mangaseek.net](https://mangaseek.net/work/19493.html) |
 | サユリさんの悩み | 杂志 | （空白） | 受付のマリちゃん | [mangaseek.net](https://mangaseek.net/work/19493.html) |
 | サユリさんの悩み | 首载期次 | （空白） | 1996年 Vol.03 | [mangaseek.net](https://mangaseek.net/work/19493.html) |
+| サユリさんの悩み | 收录集 | （空白） | かみさまお願い | [lily.matrix.jp](https://lily.matrix.jp/yuri/index.cgi?page=20%E4%B8%96%E7%B4%80%E3%81%AE%E7%99%BE%E5%90%88%E6%BC%AB%E7%94%BB)、[blog.livedoor.jp](https://blog.livedoor.jp/yuri_amagasa/archives/31139085.html) |
 | シークレットガーデン | 作者 | 江川広美 | 江川広実 | [cmoa.jp](https://www.cmoa.jp/title/11967/) |
 | 初恋　～ういらぶ～ | 作者 | 江川広美 | 江川広実 | [r18.mangaz.com](https://r18.mangaz.com/authors/detail/333) |
 | バージンショック | 作者 | 江川広美 | 江川広実 | [r18.mangaz.com](https://r18.mangaz.com/authors/detail/333) |
@@ -215,4 +219,5 @@
 - 「ひみつの階段」：结束年份与追加篇范围待确认；仍保留原表2000。
 - 「麒麟館グラフィティー」「ラヴァーズ・キス」：不同版本卷数不同，未据此修改原表卷数。
 - 「天井の下 4話」：原表针对第4话，按1999年3月号定位；系列首话1997年12月不用于覆盖该短篇的起点。
+- 「初恋 ～ういらぶ～」：原表年代不明，新找到作者介绍记载《アニース》2002年冬号、夏号；待现物核实，暂未改动世纪过滤。见[封面复查线索](collection-cover-research.md)。
 - 部分记录仅确认作品或收录集，原表的具体期号仍待查。完整状态见 [research.md](research.md)。

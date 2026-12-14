@@ -1,5 +1,5 @@
+import { loadCatalog, saveCatalog } from './catalog.mjs'
 import { readFile, writeFile } from 'node:fs/promises'
-import { parse, stringify } from 'smol-toml'
 
 // Curated findings, not an automatic inference from issue numbering or book dates.
 const findings = [
@@ -30,8 +30,7 @@ const findings = [
   ['101', { start: '1998-04', magazine: 'mag-32', magazine_label: 'YOUNG YOU', issue_start: '1998年4月号' }, 'issue_confirmed', '1998-04', '', '作家作品年譜は前編を1998年4月号と記録。原表の2000年は単行本刊行年。実際の発売月日は未確認。', ['https://www.aiwil.com/~ttl/haruno-alljobs.html', 'https://mangal-db.com/manga/piet']],
 ]
 
-const path = 'data/catalog.toml'
-const data = parse(await readFile(path, 'utf8'))
+const data = await loadCatalog()
 for (const [id, label, group, frequency] of [
   ['mag-27', 'りぼんコミック', 'shojo', 'monthly'],
   ['mag-28', '漫画アクション', 'other', 'weekly'],
@@ -49,5 +48,5 @@ for (const [number, changes, status, issue_date, release_date, notes, sources] o
   work.date_basis = release_date ? 'release' : status === 'not_applicable' ? 'book' : 'issue'
   work.debut = { status, issue_date, release_date, checked_at: '2026-12-13', notes, sources }
 }
-await writeFile(path, '# Issue labels and actual release dates are recorded separately.\n# Timeline start uses release month when verified; otherwise it retains an explicitly labeled provisional date.\n\n' + stringify(data))
+await saveCatalog(data)
 console.log(`Recorded ${findings.length} researched works; ${findings.filter((item) => item[4]).length} release dates/months.`)

@@ -1,9 +1,8 @@
+import { loadCatalog, saveCatalog } from './catalog.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import { parse, stringify } from 'smol-toml'
 import sharp from 'sharp'
 
-const catalogPath = 'data/catalog.toml'
-const data = parse(await readFile(catalogPath, 'utf8'))
+const data = await loadCatalog()
 await mkdir('public/covers', { recursive: true })
 const blank = await sharp({ create: { width: 320, height: 448, channels: 4, background: { r: 255, g: 255, b: 255, alpha: 0 } } }).png().toBuffer()
 for (const work of data.works) {
@@ -58,7 +57,7 @@ await Promise.allSettled(sources.map(async ([title, page]) => {
     }
   } catch (error) { console.log(`${title}: ${error.message}`) }
 }))
-await writeFile(catalogPath, '# Dates use issue year/month; missing values remain unknown.\n# Magazine classifications are provisional and editable.\n\n' + stringify(data))
+await saveCatalog(data)
 const manifest = await Promise.all(data.works.filter((work) => work.cover_source).map(async (work) => {
   const bytes = await readFile(`public/${work.cover}`)
   const metadata = await sharp(bytes).metadata()

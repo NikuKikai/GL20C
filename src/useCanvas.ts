@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PointerEvent as ReactPointerEvent } from 'react'
 import type { Camera } from './types'
 import { dateY, type Layout } from './layout'
+import { clampHorizontalPan } from './panBounds'
 
 type Point = { x: number; y: number }
 export const MIN_ZOOM = 0.35
@@ -33,10 +34,7 @@ export function useCanvas() {
     let x = next.x
     let y = next.y
     if (l) {
-      const spanX = l.maxX - l.minX
-      x = spanX <= s.width
-        ? (s.width - (l.minX + l.maxX)) / 2
-        : Math.min(-l.minX, Math.max(s.width - l.maxX, next.x))
+      x = clampHorizontalPan(next.x, s.width, l)
       const headerOffset = 74
       const minY = Math.min(headerOffset, s.height - l.height)
       y = Math.min(headerOffset, Math.max(minY, next.y))

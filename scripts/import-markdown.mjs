@@ -1,5 +1,5 @@
+import { saveCatalog } from './catalog.mjs'
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
-import { stringify } from 'smol-toml'
 
 const source = process.argv[2]
 if (!source) throw new Error('Usage: node scripts/import-markdown.mjs <source.md>')
@@ -73,12 +73,13 @@ const works = rows.map((line, index) => {
     start: monthDate(year, issueStart, magazine), end: monthDate(endYear, issueEnd, magazine),
     date_basis: 'issue', magazine: magazine.id, magazine_label: magazineLabel,
     issue_start: issueStart, issue_end: issueEnd, volumes, chapter_count: chapterCount,
-    collection, summary: plain(summary), notes: plain(notes), publication_details: plain(details),
+    collection, summary: '', notes: plain(notes), publication_details: plain(details),
+    original: { summary: plain(summary), links: JSON.stringify(urls) },
     romance, protagonist, adult, verified, scan, owned, read,
     cover: `covers/work-${String(index + 1).padStart(3, '0')}.png`,
-    cover_source: '', cover_image_url: '', links: urls, chapters,
+    cover_source: '', cover_image_url: '', links: [], chapters,
   }
 })
 await mkdir('data', { recursive: true })
-await writeFile('data/catalog.toml', '# Dates use issue year/month, not an inferred release day.\n# Empty dates and flags are unknown. Magazine groups are editable provisional classifications.\n\n' + stringify({ schema_version: 1, groups, magazines, works }))
+await saveCatalog({ schema_version: 1, groups, magazines, works })
 console.log(`Imported ${works.length} works, ${magazines.length} magazine columns.`)

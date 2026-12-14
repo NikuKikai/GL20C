@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Calendar, Check, Columns3, Focus, Minus, Plus, Search, X } from 'lucide-react'
 import { catalog, chapterDates } from './data'
@@ -12,8 +12,9 @@ import { projectLayouts, QUARTER_TURN } from './projection'
 import { useLocale } from './i18n'
 import type { Locale } from './i18n'
 import WorkCard from './WorkCard'
-import { adaptLayoutToAxis, avoidTimeAxis } from './axisAvoidance'
+import { adaptLayoutToAxis, avoidTimeAxis, AXIS_CLEARANCE } from './axisAvoidance'
 import { useJumpAnimation } from './useJumpAnimation'
+import { clampHorizontalPan, horizontalPanEnvelope } from './panBounds'
 
 const colorStyle = (color: string): CSSProperties => ({ '--group-color': color } as CSSProperties)
 const toggle = <T,>(set: ReadonlySet<T>, value: T) => { const next = new Set(set); if (next.has(value)) next.delete(value); else next.add(value); return next }
@@ -79,7 +80,6 @@ export default function Timeline() {
   const rotation = useAxisRotation(dimension)
   const layout = layouts[dimension]
   const sceneLayout = { ...layout, minX: Math.min(layouts[rotation.from].minX, layouts[rotation.to].minX), maxX: Math.max(layouts[rotation.from].maxX, layouts[rotation.to].maxX) }
-  canvas.syncLayout(sceneLayout)
   const axisX = size.width / 2 - camera.x
   const adaptedFrom = useMemo(() => adaptLayoutToAxis(layouts[rotation.from], collapsedByDimension[rotation.from], axisX, 1), [layouts, collapsedByDimension, rotation.from, axisX])
   const adaptedTo = useMemo(() => rotation.to === rotation.from ? adaptedFrom : adaptLayoutToAxis(layouts[rotation.to], collapsedByDimension[rotation.to], axisX, 1), [layouts, collapsedByDimension, rotation.from, rotation.to, adaptedFrom, axisX])
@@ -90,6 +90,16 @@ export default function Timeline() {
   const effectiveTo = rotation.running || settledIsFrom ? adaptedTo : animatedSettled
   const projectedWorks = useMemo(() => projectLayouts(effectiveFrom, effectiveTo, rotation.angle), [effectiveFrom, effectiveTo, rotation.angle])
   const displayedWorks = rotation.running ? projectedWorks.map((position) => ({ ...position, x: avoidTimeAxis(position.x, axisX, 1, layout.cardWidth) })) : projectedWorks
+  const panBounds = useMemo(() => horizontalPanEnvelope(
+    rotation.running ? [layouts[rotation.from], layouts[rotation.to]] : [layouts[settledDimension]],
+    layout.cardWidth, AXIS_CLEARANCE,
+  ), [layouts, rotation.running, rotation.from, rotation.to, settledDimension, layout.cardWidth])
+  canvas.syncLayout({ ...sceneLayout, ...panBounds })
+  const boundedX = clampHorizontalPan(camera.x, size.width, panBounds)
+  useLayoutEffect(() => {
+    // Reconcile limits after zoom, folding, dimension changes and viewport resizing.
+    if (Math.abs(boundedX - camera.x) > 0.5) canvas.move({ ...camera, x: boundedX })
+  }, [boundedX, camera, canvas.move])
   const displayMinX = Math.min(sceneLayout.minX, effectiveFrom.minX, effectiveTo.minX, -camera.x)
   const displayMaxX = Math.max(sceneLayout.maxX, effectiveFrom.maxX, effectiveTo.maxX, size.width - camera.x)
   const active = !canvas.dragging && !rotation.running ? displayedWorks.find((p) => p.work.id === activeId) : undefined
@@ -227,7 +237,7 @@ export default function Timeline() {
 
     {searchOpen && <div className="search-panel"><div className="search-field"><Search size={18} /><input ref={searchRef} aria-label={t('search')} placeholder={t('searchPlaceholder')} value={query} onChange={(event) => setQuery(event.target.value)} onKeyDown={(event) => { if (event.key === 'Escape') setSearchOpen(false); if (event.key === 'Enter' && searchResults[0]) focusWork(searchResults[0]) }} /><button className="icon-button small" aria-label={t('clearSearch')} onClick={() => { setQuery(''); searchRef.current?.focus() }}><X size={17} /></button></div>{term && <div className="search-results">{searchResults.length ? searchResults.map((position) => <button key={position.work.id} onClick={() => focusWork(position)}><span lang="ja">{position.work.title}<small>{position.work.author}</small></span><time>{loc.date(position.work.start)}</time></button>) : <p>{t('noResults')}</p>}</div>}</div>}
 
-    <div className={`timeline-viewport ${canvas.dragging ? 'dragging' : ''} ${transitioning ? 'rearranging' : ''} ${rotation.running ? 'axis-rotating' : ''}`} data-rotation-angle={rotation.angle} data-projection="linear" ref={canvas.ref} {...canvas.handlers} onKeyDown={(event) => {
+    <div className={`timeline-viewport ${canvas.dragging ? 'dragging' : ''} ${transitioning ? 'rearranging' : ''} ${rotation.running ? 'axis-rotating' : ''}`} data-rotation-angle={rotation.angle} data-projection="linear" data-pan-min={panBounds.minX} data-pan-max={panBounds.maxX} ref={canvas.ref} {...canvas.handlers} onKeyDown={(event) => {
       if ((event.target as HTMLElement).closest('[data-ui],button,input,select') && event.target !== event.currentTarget) return
       const movement = { ArrowUp: [0, 100], ArrowDown: [0, -100], ArrowLeft: [100, 0], ArrowRight: [-100, 0] }[event.key]
       if (movement) { event.preventDefault(); canvas.move({ ...camera, x: camera.x + movement[0], y: camera.y + movement[1] }) }

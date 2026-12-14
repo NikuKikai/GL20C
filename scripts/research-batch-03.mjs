@@ -1,10 +1,10 @@
+import { loadCatalog, saveCatalog } from './catalog.mjs'
 import { readFile, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
 import { parse, stringify } from 'smol-toml'
 
 // Record evidence limits explicitly; a searched work is not necessarily a verified debut.
-const path = 'data/catalog.toml'
-const data = parse(await readFile(path, 'utf8'))
+const data = await loadCatalog()
 const baseline = parse(execFileSync('git', ['show', 'a187400:data/catalog.toml'], { encoding: 'utf8' }))
 const entries = []
 function record(id, changes, status, issue_date, notes, urls, fields = []) {
@@ -122,5 +122,5 @@ try { previous = parse(await readFile(attemptPath, 'utf8')).attempts } catch { /
 const merged = new Map(previous.map((item) => [item.id, item]))
 for (const attempt of attempts) merged.set(attempt.id, attempt)
 await writeFile(attemptPath, '# Search outcomes are not claims that a debut date was verified.\n\n' + stringify({ attempts: [...merged.values()] }))
-await writeFile(path, '# Issue labels and actual release dates are recorded separately.\n# Field sources support only the adjacent information.\n\n' + stringify(data))
+await saveCatalog(data)
 console.log(`New sourced records: ${entries.length}; searched remaining works: ${attempts.length}; still without sourced debut records: ${data.works.filter((work) => !work.debut && (!work.start || Number(work.start.slice(0, 4)) <= 2000)).length}`)
