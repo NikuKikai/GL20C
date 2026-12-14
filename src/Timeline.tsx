@@ -206,7 +206,7 @@ export default function Timeline() {
         <a className="brand" draggable={false} href="./" onClick={(event) => { event.preventDefault(); resetView() }} aria-label={`${t('title')} — ${t('reset')}`}><strong>{t('title')}</strong></a>
         <span className="archive-count"><b>{term ? matches.size : catalog.works.length}</b> {t('works')}</span>
       </div>
-      <div className="dimension-switch" role="group" aria-label={t('dimensions')}>{dimensions.map((item) => <button key={item.id} disabled={rotation.running && item.id !== rotation.from && item.id !== rotation.to} className={dimension === item.id ? 'selected' : ''} aria-pressed={dimension === item.id} onClick={() => changeDimension(item.id)}>{item.id === 'magazine' ? t('magazine') : item.id === 'relationship' ? t('relationship') : item.label}</button>)}</div>
+      <div className="dimension-switch" role="group" aria-label={t('dimensions')}>{dimensions.filter((item) => item.id !== 'relationship').map((item) => <button key={item.id} disabled={rotation.running && item.id !== rotation.from && item.id !== rotation.to} className={dimension === item.id ? 'selected' : ''} aria-pressed={dimension === item.id} onClick={() => changeDimension(item.id)}>{item.id === 'magazine' ? t('magazine') : item.id === 'relationship' ? t('relationship') : item.label}</button>)}</div>
       <div className="header-actions">
         <button className={`icon-button ${searchOpen ? 'selected' : ''}`} aria-label={t('search')} aria-expanded={searchOpen} onClick={() => { setSearchOpen(!searchOpen); setColumnsOpen(false); setDecadesOpen(false) }}><Search size={17} /></button>
         <div className="columns-control" ref={decadesRef}>

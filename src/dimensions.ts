@@ -20,7 +20,7 @@ export const dimensions: DimensionDefinition[] = [
     columnFor: (work) => work.magazine,
   },
   {
-    id: 'relationship', label: '内容关系', icon: 'layers', axisBefore: 'ambiguous',
+    id: 'relationship', label: '关系分类', icon: 'layers', axisBefore: 'ambiguous',
     groups: () => relationshipGroups,
     columns: () => relationshipGroups.map((group) => ({ ...group, group: group.id })),
     columnFor: relationship,
