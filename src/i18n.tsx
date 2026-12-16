@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 export type Locale = 'zh' | 'en' | 'ja'
 
 const zh = {
+  description: '整理20世纪GL与百合相关漫画的初出时间、刊载杂志、收录集、封面及资料来源。',
   source: '查证来源',
   aboutProject: '关于本项目', closeInfo: '关闭信息面板', profileLinks: '个人链接', homepage: '主页', constructionNotice: '本项目仍在建设中，资料可能存在遗漏或错误，请以所附来源为准。欢迎通过邮件或 Twitter 提供更正与补充。',
   releaseDate: '首载杂志发行日', dateResearch: '初出核对', notApplicable: '不适用',
@@ -13,12 +14,14 @@ type Message = keyof typeof zh
 const messages: Record<Locale, Record<Message, string>> = {
   zh,
   en: {
+    description: 'A research catalog of 20th-century GL and yuri manga, including first appearances, magazines, collected editions, covers, and sources.',
     source: 'Verify source',
     aboutProject: 'About this project', closeInfo: 'Close information panel', profileLinks: 'Profile links', homepage: 'Homepage', constructionNotice: 'This project is under construction. Information may be incomplete or incorrect; please check the cited sources. Corrections and additions are welcome by email or Twitter.',
     releaseDate: 'First issue on sale', dateResearch: 'Publication research', notApplicable: 'Not applicable',
     title: '20th-century GL manga', reset: 'Reset view', dimensions: 'Horizontal dimension', magazine: 'Magazine', relationship: 'Relationship categories', works: 'works', search: 'Search works', columns: 'Browse columns', language: 'Language', searchPlaceholder: 'Title / author / magazine', clearSearch: 'Clear search', noResults: 'No matching works', canvas: 'Manga timeline canvas', firstAppearance: 'Debut', decades: 'Decades', yScale: 'Y scale', unknownDate: 'Date unknown', unknownDecade: 'Undated', zoomIn: 'Zoom in', zoomOut: 'Zoom out', resetZoom: 'Reset zoom', viewControls: 'View controls', collapse: 'Collapse', expand: 'Expand', closeDetails: 'Close details', issueDate: 'issue date', end: 'Last appearance', issueStart: 'First issue', volumes: 'Volumes', chapters: 'Chapters', shortStory: 'Short story', volumeUnit: 'vol.', summary: 'Summary', collection: 'Collected in', chapterDebuts: 'Chapter debuts', publicationRecord: 'Publication record', notes: 'Notes', links: 'Related links', shopLinks: 'Shops', reviewLinks: 'Reviews', referenceLinks: 'References', cover: 'Book cover', missingCover: 'Cover pending', romance: 'Romance', protagonist: 'Protagonist', unknown: 'Unverified', unknownMagazine: 'Magazine unknown', shojo: 'Shōjo manga', josei: 'Josei manga', other: 'Other', main: 'Romance · lead', support: 'Romance · supporting', romanceGroup: 'Romance · role unknown', ambiguous: 'Romance △', no: 'Romance ×', yearSuffix: 's', chapterWord: 'Chapter',
   },
   ja: {
+    description: '20世紀のGL・百合関連漫画の初出、掲載誌、収録作品集、書影と出典を整理する資料集。',
     source: '出典を確認',
     aboutProject: 'このプロジェクトについて', closeInfo: '情報パネルを閉じる', profileLinks: 'プロフィールのリンク', homepage: 'ホームページ', constructionNotice: '本プロジェクトは現在整備中です。情報に不足や誤りがある可能性がありますので、記載の出典をご確認ください。訂正・補足はメールまたは Twitter でお知らせください。',
     releaseDate: '初出誌の発売日', dateResearch: '初出調査', notApplicable: '該当なし',
@@ -48,6 +51,17 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale
     document.title = messages[locale].title
+    const metadata = {
+      'meta[name="description"]': messages[locale].description,
+      'meta[property="og:title"]': messages[locale].title,
+      'meta[property="og:description"]': messages[locale].description,
+      'meta[property="og:locale"]': { zh: 'zh_CN', en: 'en_US', ja: 'ja_JP' }[locale],
+      'meta[name="twitter:title"]': messages[locale].title,
+      'meta[name="twitter:description"]': messages[locale].description,
+    }
+    for (const [selector, content] of Object.entries(metadata)) {
+      document.querySelector(selector)?.setAttribute('content', content)
+    }
   }, [locale])
   return <LocaleContext.Provider value={{ locale, setLocale }}>{children}</LocaleContext.Provider>
 }
