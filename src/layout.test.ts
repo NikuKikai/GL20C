@@ -12,10 +12,16 @@ describe('source integrity', () => {
     expect(catalog.works.filter((w) => !w.start)).toHaveLength(4)
     expect(() => validateCatalog(catalog)).not.toThrow()
   })
-  it('never treats a weekly issue number as a month', () => {
+  it('keeps weekly issue numbers distinct from recorded issue months and actual release dates', () => {
     const work = catalog.works.find((w) => w.id === 'work-007')!
-    expect(work.issue_start).toBe('23')
-    expect(work.start).toBe('1971')
+    expect(work.original?.issue_start).toBe('23')
+    expect(work.original?.start).toBe('1971')
+    expect(work.issue_start).toBe('23（6月6日号）')
+    expect(work.start).toBe('1971-06')
+    expect(work.end).toBe('1971-07')
+    expect(work.date_basis).toBe('issue')
+    expect(work.debut?.release_date).toBe('')
+    expect(work.chapters.map((chapter) => chapter.date)).toEqual(['1971-06', '1971-06', '1971-06', '1971-06', '1971-07'])
   })
   it('preserves all explicitly recorded monthly chapter dates', () => {
     const moonlight = catalog.works.find((w) => w.title === 'Moonlight Flowers 月下美人')!
