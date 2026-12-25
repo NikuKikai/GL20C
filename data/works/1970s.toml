@@ -185,19 +185,19 @@ author = [ "https://goido.himegimi.jp/comics/HC-20.html" ]
 id = "work-007"
 title = "ふたりぽっち"
 author = "池田理代子"
-start = "1971"
-end = ""
+start = "1971-06"
+end = "1971-07"
 date_basis = "issue"
 magazine = "mag-09"
 magazine_label = "週刊マーガレット"
-issue_start = "23"
-issue_end = "27"
+issue_start = "23（6月6日号）"
+issue_end = "27（7月4日号）"
 volumes = "1"
-chapter_count = ""
+chapter_count = "5"
 collection = ""
 summary = ""
 notes = "blog"
-publication_details = ""
+publication_details = "1971年第23号（6月6日号）：第1回・連載開始\n1971年第24号（6月13日号）：第2回\n1971年第25号（6月20日号）：第3回\n1971年第26号（6月27日号）：第4回\n1971年第27号（7月4日号）：第5回・最終回"
 romance = ""
 protagonist = ""
 adult = ""
@@ -208,13 +208,42 @@ read = "O"
 cover = "covers/work-007.png"
 cover_source = "https://www.amazon.co.jp/dp/B0719W9P22"
 cover_image_url = "https://m.media-amazon.com/images/I/9139j9dMCiL._SY385_.jpg"
-chapters = []
 cover_edition = "ふたりぽっち・フェアベルコミックス・Kindle版"
+
+[[works.chapters]]
+date = "1971-06"
+title = "第1回（第23号・6月6日号）"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+
+[[works.chapters]]
+date = "1971-06"
+title = "第2回（第24号・6月13日号）"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+
+[[works.chapters]]
+date = "1971-06"
+title = "第3回（第25号・6月20日号）"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+
+[[works.chapters]]
+date = "1971-06"
+title = "第4回（第26号・6月27日号）"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://auctions.yahoo.co.jp/jp/auction/x1132506510" ]
+
+[[works.chapters]]
+date = "1971-07"
+title = "第5回（第27号・7月4日号）"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
 
 [[works.links]]
 url = "https://www.amazon.co.jp/dp/B0719W9P22"
 label = "Amazon"
 category = "shop"
+
+[[works.links]]
+url = "https://reigh23.blog24.fc2.com/blog-entry-77.html"
+label = "SOPH1STICATED B00M B00M"
+category = "review"
 
 [works.original]
 title = "ふたりぼっち"
@@ -224,21 +253,29 @@ date_basis = "issue"
 magazine = "mag-09"
 magazine_label = "週刊マーガレット"
 issue_start = "23"
+end = ""
+issue_end = "27"
+chapter_count = ""
+publication_details = ""
 
 [works.debut]
 status = "issue_confirmed"
-issue_date = "1971"
+issue_date = "1971-06"
 release_date = ""
-checked_at = "2026-12-13"
-notes = "題名は「ふたりぽっち」。原表の濁点を半濁点に修正。週刊マーガレット1971年23〜27号。1971/10/20は単行本の日付であり初出には使わない。実際の発売月日は未確認。"
-sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841" ]
+checked_at = "2026-12-25"
+notes = "週刊マーガレット1971年23〜27号に全5回掲載。連載範囲は作品解説で確認、26号の出品情報に作者名あり。各号の号標日付は提供情報に基づき記録し、初刊現物での再確認を要する。くだん書房の提示URLは今回404、24号の古書目録は本文を取得できず。号標日付と実際の発売日は区別し、発売日は未確認のため空欄。1971年10月20日は単行本刊行日。"
+sources = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841", "https://auctions.yahoo.co.jp/jp/auction/x1132506510", "http://www.kudan.jp/mrg1971", "https://www.kosho.or.jp/products/detail.php?product_id=434837291" ]
 
 [works.sources]
-debut_notes = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841" ]
+debut_notes = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html", "https://www.suruga-ya.com/ja/product/502012841", "https://auctions.yahoo.co.jp/jp/auction/x1132506510", "http://www.kudan.jp/mrg1971", "https://www.kosho.or.jp/products/detail.php?product_id=434837291" ]
 start = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
 issue_start = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
 magazine_label = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
 title = [ "https://www.suruga-ya.com/ja/product/502012841" ]
+end = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+issue_end = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+chapter_count = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
+publication_details = [ "https://reigh23.blog24.fc2.com/blog-entry-77.html" ]
 
 [[works]]
 id = "work-008"
